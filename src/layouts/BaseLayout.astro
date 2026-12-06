@@ -51,6 +51,14 @@ const organizationSchema = {
   areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
   knowsLanguage: ['English', 'Arabic'],
   founder: { '@type': 'Person', name: 'Aleksi Suon', url: `${SITE}/en/author/aleksi-suon/` },
+  // The public enquiry line already shown in the footer and lead form (WhatsApp).
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    telephone: '+971557344876',
+    availableLanguage: ['English', 'Arabic'],
+    areaServed: 'AE',
+  },
 };
 const websiteSchema = {
   '@context': 'https://schema.org',
