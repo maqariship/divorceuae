@@ -175,7 +175,6 @@ const waBaseText = lang === 'ar'
     <a
       href={`https://wa.me/971557344876?text=${encodeURIComponent(waBaseText)}`}
       class="lead-form__whatsapp"
-      id="waLink"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -186,36 +185,6 @@ const waBaseText = lang === 'ar'
     </a>
   </div>
 </section>
-
-<script>
-  // Update WhatsApp link with form answers when clicked
-  const waLink = document.getElementById('waLink');
-  const form = document.getElementById('leadForm');
-  if (waLink && form) {
-    waLink.addEventListener('click', () => {
-      const phone = (form.querySelector('[name="phone"]') as HTMLInputElement)?.value || '';
-      const name = (form.querySelector('[name="name"]') as HTMLInputElement)?.value || '';
-      const urgency = (form.querySelector('[name="urgency"]') as HTMLSelectElement)?.selectedOptions[0]?.text || '';
-      const caseType = (form.querySelector('[name="case_type"]') as HTMLSelectElement)?.selectedOptions[0]?.text || '';
-      const children = (form.querySelector('[name="children"]') as HTMLSelectElement)?.selectedOptions[0]?.text || '';
-      const situation = (form.querySelector('[name="situation"]') as HTMLTextAreaElement)?.value || '';
-
-      const isAr = document.documentElement.lang === 'ar';
-      const parts = isAr
-        ? ['مرحباً، أحتاج استشارة بشأن الطلاق في الإمارات.']
-        : ['Hello, I need divorce legal advice in UAE.'];
-
-      if (name) parts.push(isAr ? `الاسم: ${name}` : `Name: ${name}`);
-      if (urgency && urgency !== (isAr ? 'اختر...' : 'Select urgency...')) parts.push(isAr ? `الأولوية: ${urgency}` : `Urgency: ${urgency}`);
-      if (caseType && caseType !== (isAr ? 'اختر نوع القضية...' : 'Select case type...')) parts.push(isAr ? `نوع القضية: ${caseType}` : `Case: ${caseType}`);
-      if (children && children !== (isAr ? 'اختر...' : 'Select...')) parts.push(isAr ? `أطفال: ${children}` : `Children: ${children}`);
-      if (situation) parts.push(isAr ? `التفاصيل: ${situation}` : `Details: ${situation}`);
-
-      const msg = parts.join('\n');
-      waLink.href = `https://wa.me/971557344876?text=${encodeURIComponent(msg)}`;
-    });
-  }
-</script>
 
 <style>
   .lead-form { background: #f0f4ff; border-radius: 16px; padding: 40px 32px; }
