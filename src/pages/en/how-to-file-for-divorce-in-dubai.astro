@@ -4,9 +4,9 @@ import LeadForm from '../../components/ui/LeadForm.astro';
 import FAQSection from '../../components/ui/FAQSection.astro';
 import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
-const title = 'How to File for Divorce in Dubai, Step-by-Step Guide (2026)';
+const title = 'How to File for Divorce in Dubai: Steps and Documents';
 const description =
-  'Complete guide to filing for divorce in Dubai. Personal Status Court process, required documents, the Family Guidance stage, timelines, and costs. For Muslim and non-Muslim expats.';
+  'Work out where to start a Dubai divorce application, what paperwork to prepare, which online services to check and how to follow up after filing.';
 
 const canonical = 'https://divorceu.ae/en/how-to-file-for-divorce-in-dubai/';
 
@@ -20,91 +20,45 @@ const breadcrumbItems = [
   { name: 'How to File for Divorce in Dubai' },
 ];
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'What documents do I need to file for divorce in Dubai?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'To file for divorce at the Personal Status Court in Dubai you need: original marriage certificate (attested and translated into Arabic if foreign), copies of both spouses\' passports, Emirates ID cards, proof of UAE residency, and any prenuptial agreement if applicable. For non-Muslim expats, additional documentation confirming your religion may be required.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How long does divorce take in Dubai?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'According to Dubai Personal Status Court procedure, mutual divorce (both parties agree) takes 1 to 3 months. Contested divorce, where one party disputes terms, takes 6 to 24 months. Cases involving complex child custody disputes or significant assets may take longer.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can I file for divorce in Dubai online?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'The Dubai Courts offer some digital services via the Dubai Courts app and website, including initial case registration. However, you should expect to attend Family Guidance sessions (if your case is referred) and hearings. You cannot complete a full divorce entirely online.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Is there a mandatory reconciliation session in UAE divorce?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Not automatically under the current law. Under Federal Decree-Law No. 41 of 2024 (in force since 15 April 2025), the judge may refer Muslim spouses to the Family Guidance and Reconciliation Centre if the judge considers it useful; under the 2005 law referral was mandatory. In practice many contested Muslim cases in Dubai still start there: a family counsellor meets the spouses to try to reconcile them or help them reach a settlement, and sessions usually take a few weeks. Divorces of non-Muslims under Federal Decree-Law No. 41 of 2022 are not referred to Family Guidance and go straight to the court, which can rule at the first hearing.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can an Indian national file for divorce in Dubai?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. Indian nationals residing in Dubai can file for divorce at the Personal Status Court. The resulting divorce decree must then be attested and legalised for recognition in India. Indian courts generally recognise UAE divorce decrees for mutual consent divorces. A divorce lawyer familiar with Indian-UAE cross-border cases is strongly recommended.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the cost of filing for divorce in Dubai?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Dubai Personal Status Court filing fees range from AED 600 to AED 2,000 depending on case type. Lawyer fees are additional: AED 5,000 to 15,000 for uncontested cases, AED 20,000 to 80,000+ for contested. Translation and attestation of documents adds AED 500 to 2,000.',
-      },
-    },
-  ],
-};
+const DC_SERVICES = 'https://www.dc.gov.ae/PublicServices/ServicesDirectory.aspx';
+const DC_CONCILIATION = 'https://www.dc.gov.ae/PublicServices/GessServiceDetails.aspx?lang=en&ServiceCode=A2';
+const DC_CASE_INQUIRY = 'https://www.dc.gov.ae/PublicServices/CaseInquiryByCategories.aspx?lang=en';
 
 const faqItems = [
   {
+    question: 'Where do I file for divorce in Dubai?',
+    answer:
+      'Divorce cases in Dubai go to the <strong>Personal Status Court</strong> of Dubai Courts. You do not have to start at the court building: Dubai Courts lists its website and the Al Adheed service centres as the channels for registering a personal status claim, and many family matters go through its Family Conciliation service first. Whether Dubai is the right place depends on where each of you lives or works and where the marital home is (Article 3 of Federal Decree-Law No. 41 of 2024).',
+  },
+  {
     question: 'What documents do I need to file for divorce in Dubai?',
     answer:
-      'Required documents: <strong>original marriage certificate</strong> (attested and translated into Arabic if foreign), both spouses\' passports, Emirates ID cards, proof of UAE residency, and any prenuptial agreement. For non-Muslim expats, documentation confirming religion may also be required.',
+      'Dubai Courts asks for the <strong>statement of claim</strong> and supporting documents as PDFs, with a legal Arabic translation of anything not in Arabic. Most files include the marriage contract or certificate, Emirates IDs and passports, and the Family Conciliation referral where the matter went there. Children’s birth certificates, proof of income and a power of attorney are needed only where they apply. Documents issued abroad must be legalised before they are translated and used.',
   },
   {
     question: 'How long does divorce take in Dubai?',
     answer:
-      'According to Dubai Personal Status Court procedure, <strong>mutual divorce takes 1 to 3 months</strong>. Contested divorce takes 6 to 24 months. Cases with complex custody or asset disputes may take longer.',
+      'Dubai Courts does not publish average durations, and the length depends on whether you agree, what is disputed and how quickly the other side is served. The law fixes some steps: the fee is due within 3 business days from the day after the payment notice and the defence within 10 business days of service (Articles 47 and 48 of the Civil Procedure Code), and a non-Muslim civil divorce is decided at the first hearing (Article 3 of Federal Decree-Law No. 41 of 2022).',
   },
   {
     question: 'Can I file for divorce in Dubai online?',
     answer:
-      'Dubai Courts offer digital case registration via the Dubai Courts app. However, you should expect to attend Family Guidance sessions (if your case is referred) and hearings. A fully online divorce is not currently possible.',
+      'Largely, yes. Dubai Courts lists its website as a channel for both Family Conciliation and personal status claims, and individuals sign in with UAE PASS. The Civil Procedure Code treats registration, service, hearings and judgments done wholly or partly remotely as valid (Article 330), and any party may ask for a hearing in person (Article 333). The court decides how each step runs, so you may still be asked to attend.',
   },
   {
     question: 'Is there a mandatory reconciliation session?',
     answer:
-      'Not automatically. Under the 2024 Personal Status Law the judge <strong>may</strong> refer Muslim spouses to Family Guidance (it was mandatory under the 2005 law), and in practice many contested Muslim cases in Dubai still start there. Sessions usually take a few weeks. Non-Muslim divorces under Federal Decree-Law No. 41 of 2022 are not referred to Family Guidance and can be decided at the first hearing.',
+      'Not automatically. Under Article 8 of Federal Decree-Law No. 41 of 2024 the supervising judge <strong>may</strong> refer the spouses to Family Guidance if a settlement seems feasible, and urgent and temporary orders are exempt. Non-Muslim divorces under Federal Decree-Law No. 41 of 2022 are not referred (Article 3). The Dubai Courts claim service asks for the Family Conciliation referral with the statement of claim, so expect to start there unless your matter is exempt.',
   },
   {
     question: 'Can an Indian national file for divorce in Dubai?',
     answer:
-      'Yes. Indian nationals in Dubai can file at the Personal Status Court. The decree must be attested and legalised for recognition in India. A lawyer with experience in Indian-UAE cross-border divorces is recommended.',
+      'Yes, if the Dubai court has jurisdiction, which depends on where the spouses live or work and where the marital home is, not on nationality. Which law applies is a separate question under Article 1 of the 2024 and 2022 laws. To use the judgment in India you will normally need a certified copy attested by the UAE Ministry of Foreign Affairs and by the Indian mission in the UAE. Whether an Indian court accepts it is decided under Indian law, so take advice from a lawyer qualified in India.',
   },
   {
     question: 'What is the cost of filing for divorce in Dubai?',
     answer:
-      'Court filing fees: <strong>AED 600 to 2,000</strong>. Lawyer fees: AED 5,000 to 15,000 (uncontested) to AED 20,000 to 80,000+ (contested). Document translation and attestation: AED 500 to 2,000.',
+      'Under Dubai Law No. 21 of 2015 on Dubai Courts judicial fees, a personal status case costs <strong>AED 100 per application, capped at AED 2,000</strong>. Family Conciliation has no fee. Translation, legalisation and any lawyer’s fees come on top and vary from case to case. Confirm the fee when you register.',
   },
 ];
 ---
@@ -116,7 +70,7 @@ const faqItems = [
   lang="en"
   dir="ltr"
   hreflang={hreflang}
-  schema={faqSchema}
+  lastmod="2026-12-20"
 >
   <main>
     <header class="hero">
@@ -124,212 +78,293 @@ const faqItems = [
         <div class="hero__content">
           <Breadcrumb items={breadcrumbItems} lang="en" />
           <h1 class="hero__h1">
-            How to File for Divorce in Dubai: <br />
-            Complete Step-by-Step Guide
+            How to File for Divorce in Dubai: Where to Start, Steps and Documents
           </h1>
           <p class="hero__sub">
-            Filing for divorce in Dubai means submitting a case to the Personal Status Court,
-            attending Family Guidance if the judge refers you (common in Muslim cases), and attending court hearings.
-            This guide covers every step, for both Muslim and non-Muslim expats, including
-            required documents, timelines, and costs.
+            Before starting a Dubai divorce application, check which court service fits your
+            circumstances. Use its document list to prepare your paperwork, then follow the official
+            submission instructions. If you already have a case number, go straight to
+            <a href="#after-heading">case tracking</a>.
           </p>
-          <ul class="hero__trust">
-            <li>✓ Muslim &amp; non-Muslim process</li>
-            <li>✓ Documents checklist</li>
-            <li>✓ Timelines &amp; costs</li>
-            <li>✓ Expat-specific guidance</li>
-          </ul>
+          <nav class="jump-links" aria-label="On this page">
+            <a href="#where-heading">Where to file</a>
+            <a href="#steps-heading">The steps</a>
+            <a href="#papers-heading">Divorce papers</a>
+            <a href="#online-heading">Applying online</a>
+            <a href="#after-heading">After you submit</a>
+          </nav>
         </div>
         <div class="hero__form">
-          <LeadForm lang="en" variant="hero" heading="Need Help Filing? Get Free Advice" />
+          <LeadForm lang="en" variant="hero" heading="Need Help Filing? Ask a Lawyer" />
         </div>
       </div>
     </header>
 
     <div class="container">
 
-      <!-- ===== QUICK ANSWER ===== -->
-      <section class="section" aria-labelledby="overview-heading">
-        <h2 id="overview-heading">Divorce in Dubai, Overview</h2>
+      <!-- ===== WHERE TO FILE ===== -->
+      <section class="section" aria-labelledby="where-heading">
+        <h2 id="where-heading">Where Do I File for Divorce in Dubai?</h2>
         <p>
-          Divorce in Dubai is handled by the <strong>Personal Status Court</strong>, which applies Federal
-          Decree-Law No. 41 of 2024 on Personal Status to Muslim couples (in force since 15 April 2025,
-          replacing Law No. 28 of 2005). Since February 2023, non-Muslim expats have a separate legal pathway
-          under Federal Decree-Law No. 41 of 2022, allowing civil-law divorces without applying Islamic principles.
+          Divorce cases in Dubai are heard by the <strong>Personal Status Court</strong> of Dubai
+          Courts. You do not have to begin at the court building. Dubai Courts lists its website and
+          the Al Adheed service centres as the channels for registering a personal status claim, and
+          its Family Conciliation service as a separate, earlier step for many family disputes.
         </p>
         <p>
-          Regardless of religion or nationality, all divorce proceedings in Dubai follow the same court system.
-          The key difference is which legal rules apply to custody, asset division, and waiting periods.
+          Two questions come before anything else, and they are separate. The first is
+          <strong>whether Dubai is the right place</strong>: UAE courts hear personal status cases
+          against people who live or work in the UAE, and a wife bringing a divorce, khula, alimony or
+          custody claim can file where either spouse lives or works or where the marital home is
+          (Article 3 of Federal Decree-Law No. 41 of 2024). The Dubai Courts claim service also expects
+          one party to be a citizen or resident of Dubai. The second is <strong>which law
+          applies</strong>, under Article 1 of the 2024 law and of Federal Decree-Law No. 41 of 2022.
+          Nationality alone does not settle either question.
         </p>
 
-        <div class="summary-box">
-          <h3>Quick Summary</h3>
-          <div class="summary-grid">
-            <div class="summary-item">
-              <span class="label">Mutual divorce timeline</span>
-              <span class="value">1 to 3 months</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Contested divorce timeline</span>
-              <span class="value">6 to 24 months</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Court filing fees</span>
-              <span class="value">AED 600 to 2,000</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Lawyer fees (uncontested)</span>
-              <span class="value">AED 5,000 to 15,000</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Family Guidance</span>
-              <span class="value">If the judge refers you (not for non-Muslims)</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Court</span>
-              <span class="value">Personal Status Court (Dubai)</span>
-            </div>
-          </div>
+        <div class="doc-table-wrapper">
+          <table class="doc-table">
+            <thead>
+              <tr><th>Your starting point</th><th>What to check first</th><th>Official Dubai Courts service</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>You want a divorce and have not been to Dubai Courts yet</td>
+                <td>That Dubai can hear the case (Article 3), and whether your matter goes to Family Guidance. The judge may refer spouses there if a settlement seems feasible (Article 8)</td>
+                <td><a href={DC_CONCILIATION} target="_blank" rel="noopener noreferrer">Family Conciliation</a> (no fee; online or at a government service centre)</td>
+              </tr>
+              <tr>
+                <td>You and your spouse agree on the divorce, money and children</td>
+                <td>That the terms are complete. A settlement approved by the supervising judge is enforceable and generally cannot be appealed (Article 8(2))</td>
+                <td><a href={DC_CONCILIATION} target="_blank" rel="noopener noreferrer">Family Conciliation</a>, where a settlement can be recorded</td>
+              </tr>
+              <tr>
+                <td>You have a Family Conciliation referral to court, or your matter is exempt</td>
+                <td>Your statement of claim and documents, in PDF with a legal Arabic translation</td>
+                <td>Personal Status Claims, in the <a href={DC_SERVICES} target="_blank" rel="noopener noreferrer">services directory</a> (website or an Al Adheed centre)</td>
+              </tr>
+              <tr>
+                <td>The civil law for non-Muslims applies to you (Federal Decree-Law No. 41 of 2022)</td>
+                <td>That the 2022 law covers your case (Article 1). These divorces are not referred to Family Guidance and are decided at the first hearing (Article 3)</td>
+                <td>Personal Status Claims, in the <a href={DC_SERVICES} target="_blank" rel="noopener noreferrer">services directory</a>. Ask the call centre or an Al Adheed centre what to upload in place of a referral</td>
+              </tr>
+              <tr>
+                <td>You need an urgent or temporary order, such as alimony or custody</td>
+                <td>Urgent and temporary matters are not referred to Family Guidance (Article 8)</td>
+                <td>Order on petition, in the <a href={DC_SERVICES} target="_blank" rel="noopener noreferrer">services directory</a></td>
+              </tr>
+              <tr>
+                <td>You already have a case number</td>
+                <td>The place and time on your notice</td>
+                <td><a href={DC_CASE_INQUIRY} target="_blank" rel="noopener noreferrer">Case inquiry</a></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
+        <p class="table-note">
+          Service names and channels are as Dubai Courts published them in 2025 and early 2026. Confirm
+          the current steps on the Dubai Courts website or with its call centre before you rely on them.
+        </p>
+        <p>
+          For the address, opening hours and phone numbers, see our guide to the
+          <a href="/en/family-court-dubai/">Dubai Personal Status Court (family court)</a>.
+        </p>
       </section>
 
       <!-- ===== STEP BY STEP ===== -->
       <section class="section" aria-labelledby="steps-heading">
         <h2 id="steps-heading">How to File for Divorce in Dubai, Step by Step</h2>
+        <p>
+          This is the general route for a Dubai divorce case, based on the Dubai Courts service pages
+          and the Civil Procedure Code (Federal Decree-Law No. 42 of 2022). Divorces under the 2022
+          civil law skip Step 2.
+        </p>
 
         <ol class="steps">
           <li>
-            <h3>Step 1, Consult a Divorce Lawyer</h3>
+            <h3>Step 1, Confirm the Court and the Law</h3>
             <p>
-              Before filing anything, consult a UAE family lawyer. They will confirm the correct court jurisdiction
-              (based on your emirate of residence), clarify which law applies to your case (Muslim personal status law
-              vs the 2022 civil law for non-Muslims), and advise on realistic outcomes for custody and finances.
-            </p>
-            <p>
-              If you and your spouse agree on all terms, an uncontested divorce can often be completed in under
-              three months with minimal legal fees. If any terms are disputed, a lawyer is essential from day one.
+              Check that Dubai can hear the case under Article 3 of the 2024 law, and which law covers
+              you under Article 1 of the 2024 and 2022 laws. Couples where one spouse is Muslim, and
+              foreigners who want their home-country law applied, should settle this before filing,
+              because it changes what each of you can claim.
             </p>
           </li>
 
           <li>
-            <h3>Step 2, Gather Your Documents</h3>
-            <p>You will need the following documents to file at the Personal Status Court:</p>
-            <ul class="doc-list">
-              <li><strong>Original marriage certificate</strong>, if issued abroad, must be attested by the UAE Embassy in the issuing country, then by the UAE Ministry of Foreign Affairs, and translated into Arabic</li>
-              <li><strong>Passports</strong>, originals and copies for both spouses</li>
-              <li><strong>Emirates ID</strong>, for both spouses</li>
-              <li><strong>Proof of residence</strong>, tenancy contract or utility bill showing Dubai address</li>
-              <li><strong>Children's birth certificates</strong>, if custody is involved (attested and translated)</li>
-              <li><strong>Prenuptial agreement</strong>, if one exists</li>
-            </ul>
+            <h3>Step 2, Family Conciliation, If Your Matter Goes There</h3>
             <p>
-              For non-Muslim expats claiming a civil divorce under the 2022 law: documentation confirming
-              your religion (passport showing non-Muslim faith, or a statutory declaration) may be requested.
-            </p>
-          </li>
-
-          <li>
-            <h3>Step 3, File at the Personal Status Court</h3>
-            <p>
-              Submit your divorce petition at the <strong>Personal Status Court</strong> in the emirate where
-              you reside. In Dubai, this is located in Deira, see our dedicated guide on the
-              <a href="/en/family-court-dubai/">Dubai Family Court</a> for location, opening hours, and what
-              to expect when you arrive. You can also initiate case registration via
-              the Dubai Courts app or website before your in-person visit; our guide to
-              <a href="/en/online-divorce-uae/">online divorce in the UAE</a> explains which steps can be
-              done online and which still need you or your lawyer in person.
+              Dubai Courts calls the service Family Conciliation; the 2024 law calls it Family
+              Guidance. You apply on the Dubai Courts website after registering, or at a government
+              service centre, upload the marriage contract as a PDF, and pay no fee. A file ends in a
+              settlement, a waiver, closure of the file, or referral to court. The law sets no fixed
+              period for this stage.
             </p>
             <p>
-              At filing, you pay the court registration fee (AED 600 to 2,000 depending on case type). You will
-              receive a case number and a date for the next step: a Family Guidance session if the case is
-              referred there, or a hearing. If you cannot afford
-              legal representation, our guide on <a href="/en/divorce-legal-aid-uae/">divorce legal aid in UAE</a>
-              explains the Shoor programme and other free assistance options. If you are serving a divorce notice
-              on your spouse, our <a href="/en/divorce-notice-format-uae/">divorce notice format guide</a>
-              covers the required wording and service rules.
-            </p>
-          </li>
-
-          <li>
-            <h3>Step 4, Family Guidance (If Your Case Is Referred)</h3>
-            <p>
-              Under Federal Decree-Law No. 41 of 2024, the judge may refer Muslim spouses to the Family
-              Guidance and Reconciliation Centre if it seems useful. Referral was mandatory under the 2005
-              law and is now discretionary, but in practice many contested Muslim cases in Dubai still start
-              here. A family counsellor meets both spouses, separately and together, to try to reconcile
-              them or help them agree terms. A settlement reached here can be approved by the court and
-              made binding.
-            </p>
-            <p>
-              If there is no reconciliation, the counsellor records that and the case moves on to the
-              judge. There is no fixed statutory period for this stage; it usually takes a few weeks.
-              Non-Muslim divorces under Federal Decree-Law No. 41 of 2022 skip this step and go straight
-              to the court. See our <a href="/en/family-guidance-section-uae/">Family Guidance guide</a>.
+              Referral is the judge’s decision, not an automatic step (Article 8), but the Dubai
+              Courts claim service asks for the conciliation referral with the statement of claim, so
+              expect to start here unless your matter is exempt. See our
+              <a href="/en/family-guidance-section-uae/">Family Guidance guide</a>.
             </p>
             <div class="callout">
-              <strong>Important:</strong> Prepare carefully for this session with your lawyer.
-              Anything you say can be used in subsequent court hearings, particularly regarding
-              grounds for divorce and parenting arrangements.
+              <strong>Read before you sign.</strong> A settlement signed here and approved by the
+              judge has the force of an execution writ and cannot be appealed unless it contradicts
+              the law (Article 8(2)).
             </div>
           </li>
 
           <li>
-            <h3>Step 5, Court Hearings</h3>
+            <h3>Step 3, Prepare Your Papers</h3>
             <p>
-              After Family Guidance (or straight away, where there is no referral), the case is heard by a judge. For uncontested divorces
-              where both parties have agreed on all terms in writing, a single hearing is often sufficient.
-            </p>
-            <p>
-              For contested cases, where custody, alimony, or assets are disputed, multiple hearings
-              are scheduled, typically 4 to 6 weeks apart. Each hearing allows both sides to present evidence
-              and argument. The judge may order mediation, expert reports, or home visits for custody disputes.
+              Scan everything as PDFs. Anything not in Arabic needs a legal Arabic translation, and
+              documents issued abroad must be legalised first. The full list is in the
+              <a href="#papers-heading">divorce papers section</a> below.
             </p>
           </li>
 
           <li>
-            <h3>Step 6, Divorce Decree Issued</h3>
+            <h3>Step 4, Register the Claim and Pay the Fee</h3>
             <p>
-              Once the court rules, the <strong>divorce decree</strong> is issued. This document legally
-              ends the marriage in the UAE. For expats, the process does not end here.
+              Upload the statement of claim and the Family Conciliation referral through the Dubai
+              Courts website, signing in with UAE PASS, or register at an Al Adheed centre. The
+              personal status fee is <strong>AED 100 per application, capped at AED 2,000</strong>
+              (Dubai Law No. 21 of 2015). Pay within 3 business days, counted from the day after the
+              payment notice, or the registration is void (Article 47(1) of the Civil Procedure Code).
+            </p>
+            <p>
+              If you have no domicile in the UAE, you must name an address for service in the UAE and
+              a legal representative (Article 44(2)(a)). If you cannot afford a lawyer, our guide to
+              <a href="/en/divorce-legal-aid-uae/">divorce legal aid in the UAE</a> explains what help
+              exists. Our <a href="/en/divorce-notice-format-uae/">divorce notice format guide</a>
+              explains what a filing contains.
             </p>
           </li>
 
           <li>
-            <h3>Step 7, Attestation and Legalisation</h3>
+            <h3>Step 5, Service and Hearings</h3>
             <p>
-              To have the divorce recognised in your home country, the decree must be:
+              The court serves the other spouse, which can be by recorded call, SMS, smart
+              applications or email as well as by hand (Article 9 of the Civil Procedure Code). The
+              defendant has 10 business days from service to file a defence (Article 48(2)). In
+              contested discord cases the court appoints two arbitrators, who have up to 60 days
+              (Article 72 of the 2024 law). A non-Muslim civil divorce is decided at the first hearing
+              (Article 3 of the 2022 law).
             </p>
-            <ol class="sub-steps">
-              <li>Issued as a certified copy by the Dubai Courts Personal Status Court</li>
-              <li>Attested by the UAE Ministry of Foreign Affairs (MOFA)</li>
-              <li>Legalised by your home country's embassy or consulate in the UAE, if your country requires it (the UAE is not a party to the Apostille Convention, so it does not issue apostilles)</li>
-              <li>Translated by a certified translator if required</li>
-            </ol>
-            <p>Your lawyer handles this process. Without it, the divorce may not be recognised abroad. Full details: <a href="/en/divorce-certificate-attestation-uae/">UAE divorce certificate attestation</a>.</p>
+          </li>
+
+          <li>
+            <h3>Step 6, Judgment and Appeal</h3>
+            <p>
+              Dubai Courts issues the first-instance judgment electronically. Either side has
+              <strong>30 days</strong> to appeal (Article 9 of the 2024 law), counted from the day after
+              the judgment if they attended, otherwise from the day after notice (Article 10).
+            </p>
+          </li>
+
+          <li>
+            <h3>Step 7, Using the Judgment Abroad</h3>
+            <p>
+              To rely on the divorce in another country you normally need a certified copy, attested
+              by the UAE Ministry of Foreign Affairs and then legalised by that country’s embassy or
+              consulate in the UAE if it requires it. The UAE is not a party to the Apostille
+              Convention, so it does not issue apostilles. Full details:
+              <a href="/en/divorce-certificate-attestation-uae/">UAE divorce certificate attestation</a>.
+            </p>
           </li>
         </ol>
+      </section>
+
+      <!-- ===== DIVORCE PAPERS ===== -->
+      <section class="section" aria-labelledby="papers-heading">
+        <h2 id="papers-heading">What Divorce Papers Should I Prepare?</h2>
+        <p>
+          "Divorce papers" in Dubai means the statement of claim plus the documents that support it.
+          Dubai Courts asks for them as PDFs, with a legal Arabic translation of anything not in Arabic.
+          Some are needed in almost every case; others only if they apply to you.
+        </p>
+        <div class="doc-table-wrapper">
+          <table class="doc-table">
+            <thead>
+              <tr><th>Document</th><th>When it is needed</th><th>Legalisation needed?</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Statement of claim</td><td>Every case; uploaded when you register the claim</td><td>No</td></tr>
+              <tr><td>Marriage contract or certificate</td><td>Every case, including the Family Conciliation application</td><td>Yes, if issued abroad</td></tr>
+              <tr><td>Emirates IDs and passports</td><td>Every case</td><td>No</td></tr>
+              <tr><td>Family Conciliation referral</td><td>Where the matter went through conciliation</td><td>No (issued by Dubai Courts)</td></tr>
+              <tr><td>Children’s birth certificates</td><td>Only where custody, visitation or child maintenance is claimed</td><td>Yes, if issued abroad</td></tr>
+              <tr><td>Proof of income and expenses</td><td>Only for money claims: salary certificate, bank statements, rent and school fees</td><td>Translation if not in Arabic</td></tr>
+              <tr><td>Power of attorney</td><td>Only if a lawyer or agent acts for you</td><td>Yes, if signed abroad</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          For a fuller checklist by case type, see our guide to the
+          <a href="/en/documents-for-divorce-uae/">documents required for divorce in the UAE</a>.
+        </p>
+
+        <h3 id="foreign-certificate-heading">What If My Marriage Certificate Was Issued Abroad?</h3>
+        <p>
+          A foreign marriage certificate has to be legalised before a Dubai court will rely on it. The
+          chain is: the foreign ministry of the country that issued it, then the UAE embassy in that
+          country, then the UAE Ministry of Foreign Affairs, followed by a legal Arabic translation. The
+          same applies to foreign birth certificates and to a power of attorney signed abroad. Start
+          this early, because it depends on offices outside the UAE.
+        </p>
+      </section>
+
+      <!-- ===== ONLINE ===== -->
+      <section class="section" aria-labelledby="online-heading">
+        <h2 id="online-heading">Can I Apply Online?</h2>
+        <p>
+          Largely, yes. Dubai Courts lists its website as a channel for both Family Conciliation and
+          personal status claims, and individuals sign in with UAE PASS. The services are listed in the
+          <a href={DC_SERVICES} target="_blank" rel="noopener noreferrer">Dubai Courts services directory</a>.
+          The Civil Procedure Code treats registration, service, hearings and judgments done wholly or
+          partly remotely as valid (Article 330), and any party may ask the court to hold a hearing in
+          person (Article 333). The court decides how each step runs.
+        </p>
+        <h3>What If the Portal Asks for a Reference I Do Not Have?</h3>
+        <p>
+          The claim service asks for a Family Conciliation referral. If you have not been through
+          conciliation, apply for that service first. If your matter is exempt, for example an urgent
+          order or a divorce under the 2022 civil law, ask the Dubai Courts call centre or an Al Adheed
+          centre what to upload instead. The phone numbers are in our
+          <a href="/en/family-court-dubai/">Dubai family court contact guide</a>, and our guide to
+          <a href="/en/online-divorce-uae/">online divorce in the UAE</a> covers remote filing and
+          hearings across the country.
+        </p>
+      </section>
+
+      <!-- ===== AFTER SUBMITTING ===== -->
+      <section class="section" aria-labelledby="after-heading">
+        <h2 id="after-heading">What Happens After I Submit?</h2>
+        <p>Three things are easy to confuse:</p>
+        <ul class="list">
+          <li><strong>The payment notice.</strong> Registering the claim produces a fee to pay. Pay it within 3 business days from the day after the notice, or the registration is void (Article 47(1) of the Civil Procedure Code). Keep the receipt. Our <a href="/en/divorce-cost-uae/">divorce cost guide</a> covers the costs that come on top of the court fee.</li>
+          <li><strong>Tracking the case.</strong> Once you have a case number, the Dubai Courts <a href={DC_CASE_INQUIRY} target="_blank" rel="noopener noreferrer">case inquiry service</a> lets you look the case up. For hearings, follow the place and time on your notice. Dubai Courts does not publish average durations; our <a href="/en/divorce-timeline-uae/">divorce timeline guide</a> explains what decides the length.</li>
+          <li><strong>The final document.</strong> A registered claim is not a divorce. You are divorced only once the court issues its judgment or records the divorce. For use outside the UAE you need a certified copy and attestation (Step 7 above).</li>
+        </ul>
       </section>
 
       <!-- ===== NON-MUSLIM SPECIFIC ===== -->
       <section class="section" aria-labelledby="nonmuslim-heading">
         <h2 id="nonmuslim-heading">Filing for Divorce in Dubai as a Non-Muslim Expat</h2>
         <p>
-          Since <strong>Federal Law No. 41 of 2022</strong> came into force, non-Muslim expats have a
-          fundamentally different divorce process in the UAE. Under this law:
+          <strong>Federal Decree-Law No. 41 of 2022</strong> on Civil Personal Status, in force since
+          1 February 2023, applies to non-Muslim UAE nationals and non-Muslim foreigners living in the
+          UAE, unless one spouse holds to the law of their home country (Article 1). The case goes to
+          the same Dubai court. Under this law:
         </p>
         <ul class="list">
-          <li><strong>Asset division:</strong> there is no automatic 50/50 split; the court weighs the financial and non-financial contributions of each spouse</li>
-          <li><strong>Joint custody default:</strong> courts default to equal parenting time unless there is a reason not to</li>
-          <li><strong>No iddah waiting period:</strong> the Islamic waiting period does not apply</li>
-          <li><strong>Either spouse can file:</strong> no concept of talaq, either party can initiate</li>
-          <li><strong>No fault required:</strong> divorce does not require grounds of harm or misconduct</li>
+          <li><strong>No fault required:</strong> either spouse’s wish to separate is enough (Articles 7 and 8)</li>
+          <li><strong>No Family Guidance:</strong> the case is not referred and is decided at the first hearing (Article 3)</li>
+          <li><strong>Joint custody:</strong> custody is a joint and equal right of both parents (Article 10)</li>
+          <li><strong>Alimony after the judgment:</strong> the wife applies after the divorce judgment and the judge decides using the factors the law lists (Article 9)</li>
+          <li><strong>No automatic equal split:</strong> the law has no rule that divides property in half</li>
         </ul>
         <p>
-          To use the 2022 law, at least one spouse must be non-Muslim, and you must affirmatively request
-          the civil law pathway at the time of filing.
-        </p>
-        <p>
-          <a href="/en/divorce-for-expats-in-uae/">Full guide: Divorce in UAE for expats →</a>
+          <a href="/en/divorce-for-expats-in-uae/">Full guide: divorce in the UAE for expats</a>
         </p>
       </section>
 
@@ -337,132 +372,69 @@ const faqItems = [
       <section class="section" aria-labelledby="types-heading">
         <h2 id="types-heading">Mutual Divorce vs Contested Divorce in Dubai</h2>
 
-        <h3>Mutual (Uncontested) Divorce</h3>
+        <h3>Agreed Divorce</h3>
         <p>
-          If you and your spouse agree on divorce and have settled all terms, custody, alimony,
-          asset division, you can file a joint divorce petition. A Muslim couple may still be referred to Family Guidance
-          (non-Muslim couples under the 2022 law are not), but the process is significantly faster: typically 1 to 3 months.
-        </p>
-        <p>
-          Even in mutual divorces, it is advisable to have a lawyer review your settlement agreement
-          before filing to ensure it is enforceable and does not inadvertently waive important rights.
+          If you and your spouse agree on the divorce and on money and children, a written settlement
+          narrows what the judge has to decide. A settlement reached in Family Guidance is signed by
+          both spouses and the counsellor and approved by the supervising judge (Article 8(2)). Have a
+          lawyer read it before you sign, because an approved term is hard to undo. See our guide to
+          <a href="/en/mutual-consent-divorce-uae/">mutual consent divorce in the UAE</a>.
         </p>
 
         <h3>Contested Divorce</h3>
         <p>
-          When spouses cannot agree on any term, who gets the children, how much alimony should be paid,
-          who keeps the apartment, the case becomes contested. A judge hears both sides over multiple
-          hearings and makes binding rulings on all disputed issues.
-        </p>
-        <p>
-          Contested divorces in Dubai routinely take 12 to 24 months for complex cases. Legal fees increase
-          significantly with each additional hearing.
+          When you cannot agree, the judge hears both sides and rules on each disputed issue. The court
+          may appoint experts, and in discord cases two arbitrators. How long this takes depends on what
+          is disputed. See <a href="/en/contested-vs-uncontested-divorce-uae/">contested vs uncontested
+          divorce</a>.
         </p>
 
         <div class="cta-inline">
           <p>Unsure which path applies to your case?</p>
-          <a href="#contact" class="btn btn--primary">Get Free Legal Assessment</a>
+          <a href="#contact" class="btn btn--primary">Request a Consultation</a>
         </div>
       </section>
 
-      <!-- ===== DIVORCE PAPERS ===== -->
-      <section class="section" aria-labelledby="papers-heading">
-        <h2 id="papers-heading">Divorce Papers, Documents Required to File in Dubai</h2>
-        <p>
-          "Divorce papers" in the UAE context means the complete set of documents you must prepare
-          and submit to the Personal Status Court. Missing or incorrectly attested documents are the
-          single most common reason for delays. Here is the full checklist:
-        </p>
-        <div class="doc-table-wrapper">
-          <table class="doc-table">
-            <thead>
-              <tr><th>Document</th><th>Who Provides It</th><th>Attestation Required?</th></tr>
-            </thead>
-            <tbody>
-              <tr><td>Original marriage certificate</td><td>Applicant</td><td>Yes, UAE embassy + MOFA + Arabic translation</td></tr>
-              <tr><td>Both spouses' passports (copy)</td><td>Both parties</td><td>No</td></tr>
-              <tr><td>Emirates ID cards</td><td>Both parties</td><td>No</td></tr>
-              <tr><td>Proof of Dubai residency</td><td>Applicant</td><td>No (tenancy contract or utility bill)</td></tr>
-              <tr><td>Children's birth certificates</td><td>Applicant</td><td>Yes, if custody is part of the case</td></tr>
-              <tr><td>Prenuptial agreement (if any)</td><td>Applicant</td><td>Yes, if issued abroad</td></tr>
-              <tr><td>Proof of non-Muslim faith</td><td>Applicant</td><td>Required for 2022 civil law track only</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>
-          Foreign documents must follow the attestation chain: <strong>country of origin notary → UAE Embassy in that country → UAE Ministry of Foreign Affairs → certified Arabic translation</strong>. Your lawyer manages this process.
-        </p>
-      </section>
-
-      <!-- ===== COST TABLE ===== -->
+      <!-- ===== COST ===== -->
       <section class="section" aria-labelledby="costs-heading">
         <h2 id="costs-heading">Cost of Filing for Divorce in Dubai</h2>
         <p>
-          The total cost of a divorce in Dubai depends on whether it is contested and how long it takes.
-          Below is a realistic breakdown:
+          The general court fee for a personal status case is <strong>AED 100 per application, capped
+          at AED 2,000</strong> (Article 28 and Schedule 2, entry 1, of Dubai Law No. 21 of 2015 on Dubai
+          Courts judicial fees). Family Conciliation has no fee. Other steps are charged separately: an
+          appeal costs AED 100, alimony appeals are free, and enforcement and urgent orders have their
+          own fees. A committee can defer or waive court fees for people who cannot pay. The schedule
+          can be amended, so confirm the amount when you register.
         </p>
-        <div class="cost-table-wrapper">
-          <table class="cost-table">
-            <thead>
-              <tr><th>Type</th><th>Court Fees</th><th>Lawyer Fees</th><th>Timeline</th></tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Mutual / uncontested</strong></td>
-                <td>AED 600 to 1,500</td>
-                <td>AED 5,000 to 15,000</td>
-                <td>1 to 3 months</td>
-              </tr>
-              <tr>
-                <td><strong>Contested (no custody dispute)</strong></td>
-                <td>AED 1,000 to 2,000</td>
-                <td>AED 12,000 to 25,000</td>
-                <td>3 to 9 months</td>
-              </tr>
-              <tr>
-                <td><strong>Contested (with custody)</strong></td>
-                <td>AED 1,500 to 2,500</td>
-                <td>AED 20,000 to 50,000+</td>
-                <td>6 to 24 months</td>
-              </tr>
-              <tr>
-                <td><strong>Khul'a (wife-initiated)</strong></td>
-                <td>AED 600 to 1,500</td>
-                <td>AED 6,000 to 15,000</td>
-                <td>2 to 4 months</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="table-note">Court fees are approximate. Document translation and attestation adds AED 500 to 2,000. Many lawyers offer a free initial consultation, costs above are for full representation.</p>
+        <p>
+          Translation, legalisation and a lawyer’s fees come on top and depend on your documents and
+          on what is disputed. Our <a href="/en/divorce-cost-uae/">divorce cost guide</a> and the guide
+          to <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees</a> explain what drives them and
+          what to ask for in writing.
+        </p>
       </section>
 
       <!-- ===== INDIAN EXPATS ===== -->
       <section class="section" aria-labelledby="indian-heading">
         <h2 id="indian-heading">How to File for Divorce in Dubai as an Indian National</h2>
         <p>
-          Indians are the largest expat nationality in the UAE, and many seek divorce at the Dubai
-          Personal Status Court. The process follows the same steps as all UAE residents, with one
-          important additional step: <strong>getting the UAE divorce recognised in India</strong>.
+          The filing steps are the same for every resident. Being an Indian citizen does not decide
+          where you file or which law applies: jurisdiction turns on where you each live or work
+          (Article 3 of the 2024 law), and the applicable law on Article 1 of the 2024 and 2022 laws.
+          The extra question is whether the Dubai judgment will be accepted in India.
         </p>
-        <h3>Will an Indian Court Recognise a UAE Divorce?</h3>
-        <p>
-          Indian courts generally recognise UAE divorce decrees under Section 13 of the Code of Civil
-          Procedure, provided both parties were legally present in Dubai and the divorce was obtained
-          through a proper court process (not just a talaq pronouncement). A <em>mutual consent divorce</em>
-          from Dubai courts is the most straightforward to get recognised in India.
-        </p>
-        <h3>Steps to Get Your Dubai Divorce Recognised in India</h3>
+        <h3>Using a Dubai Divorce Judgment in India</h3>
         <ol class="sub-steps-numbered">
-          <li>Obtain a certified copy of the divorce decree from the Dubai Personal Status Court</li>
-          <li>Get it attested by the UAE Ministry of Foreign Affairs (MOFA)</li>
-          <li>Get it attested by the Indian Embassy or Consulate in the UAE</li>
-          <li>Have it translated into the relevant Indian language by a certified translator</li>
-          <li>File a petition in the relevant Indian family court for recognition (if required)</li>
+          <li>Obtain a certified copy of the judgment from Dubai Courts</li>
+          <li>Have it attested by the UAE Ministry of Foreign Affairs</li>
+          <li>Have it attested by the Indian Embassy or Consulate in the UAE</li>
+          <li>Ask a lawyer qualified in India whether a separate application to an Indian court is needed</li>
         </ol>
         <p>
-          A lawyer experienced in Indian-UAE cross-border divorces can handle steps 2 and 3 on your behalf
-          and advise whether a separate Indian court application is needed for your specific situation.
+          Indian courts decide for themselves whether to treat a foreign judgment as conclusive, under
+          Section 13 of India’s Code of Civil Procedure. That is a question of Indian law. Our guide for
+          <a href="/en/indian-national-divorce-uae/">Indian nationals divorcing in the UAE</a> goes
+          further.
         </p>
       </section>
 
@@ -480,7 +452,7 @@ const faqItems = [
           </a>
           <a href="/en/divorce-lawyer-dubai/" class="related-link">
             <strong>Find a Divorce Lawyer in Dubai</strong>
-            <span>Get matched with a Ministry of Justice-licensed lawyer</span>
+            <span>Find a family lawyer in Dubai</span>
           </a>
           <a href="/en/child-custody-uae/" class="related-link">
             <strong>Child Custody UAE</strong>
@@ -519,7 +491,7 @@ const faqItems = [
       <!-- ===== CTA ===== -->
       <section class="section section--cta" id="contact" aria-labelledby="cta-heading">
         <h2 id="cta-heading">Need Help Filing for Divorce in Dubai?</h2>
-        <p>Speak to a qualified UAE family lawyer. Free consultation. Available in English and Arabic.</p>
+        <p>Send your enquiry in English or Arabic. It comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.</p>
         <LeadForm lang="en" variant="inline" />
       </section>
 
@@ -550,6 +522,14 @@ const faqItems = [
   .hero__sub { font-size: 1.02rem; opacity: 0.9; margin-bottom: 24px; line-height: 1.7; }
   .hero__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.88rem; }
   .hero__trust li { opacity: 0.9; }
+  .hero__sub a { color: #fff; text-decoration: underline; }
+  .jump-links { display: flex; flex-wrap: wrap; gap: 8px; }
+  .jump-links a {
+    padding: 8px 14px; border-radius: 999px; font-size: 0.88rem; font-weight: 600;
+    color: #fff; text-decoration: none; border: 1.5px solid rgba(255,255,255,0.55);
+  }
+  .jump-links a:hover { background: rgba(255,255,255,0.15); }
+  h2[id], h3[id] { scroll-margin-top: 84px; }
 
   .section { padding: 56px 0; border-bottom: 1px solid #f3f4f6; }
   .section h2 { font-size: clamp(1.35rem, 2.8vw, 1.85rem); font-weight: 700; color: #1e3a5f; margin-bottom: 18px; }

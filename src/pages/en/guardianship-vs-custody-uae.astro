@@ -27,7 +27,7 @@ const faqSchema = {
       name: 'What is the difference between custody and guardianship in UAE?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Custody (hadana) is physical care, who the child lives with day to day. Guardianship (wilaya) is legal authority over major decisions: school choice, medical consent, passport renewal, and international travel. Under Federal Decree-Law No. 41 of 2024, these rights are held by different people. The mother typically holds custody; the father always retains guardianship unless a court removes it.',
+        text: 'Custody (hadana) is physical care, who the child lives with day to day. Guardianship (wilaya) is authority over the child\'s affairs, such as passports and consent to travel abroad. Under Federal Decree-Law No. 41 of 2024, these rights are usually held by different people: on separation custody goes to the mother first, and the father, as guardian, looks after the child\'s affairs, discipline, orientation and education. Schooling is the stated exception: a custodian mother holds educational guardianship (Article 112), and the court can transfer it if the child\'s interest requires.',
       },
     },
     {
@@ -83,7 +83,7 @@ const faqSchema = {
       name: 'What decisions require guardian consent in UAE?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Major decisions requiring guardian (father\'s) consent include: changing the child\'s school or education system, consenting to non-emergency surgery, renewing or applying for the child\'s passport, travelling internationally with the child, changing the child\'s religion, and making significant financial decisions on behalf of the child. Routine daily decisions (school pick-up, GP visits, extracurricular activities) are made by the custodial parent without guardian sign-off.',
+        text: 'Schooling is treated separately: under Article 112 of Federal Decree-Law No. 41 of 2024 a custodian mother holds educational guardianship, and a dispute about it goes to the Judge of Summary Matters. Other major decisions requiring guardian (father\'s) consent include: consenting to non-emergency surgery, renewing or applying for the child\'s passport, travelling internationally with the child, changing the child\'s religion, and making significant financial decisions on behalf of the child. Routine daily decisions (school pick-up, GP visits, extracurricular activities) are made by the custodial parent without guardian sign-off.',
       },
     },
     {
@@ -112,7 +112,7 @@ const faqItems = [
   },
   {
     question: 'Does the father always have guardianship even after divorce?',
-    answer: 'Yes, under Federal Decree-Law No. 41 of 2024 for Muslim families. Divorce ends the marriage, it does not remove the father\'s wilaya. Even if the mother has full physical custody, the father must consent to passport renewal, school changes, and international travel.',
+    answer: 'Yes, under Federal Decree-Law No. 41 of 2024 for Muslim families. Divorce ends the marriage, it does not remove the father\'s wilaya. Even if the mother has custody, travel abroad with the child needs the father\'s written approval or a court permit (Article 116), and the guardian may keep the child\'s passport (Article 117). Schooling is the exception: a custodian mother holds educational guardianship (Article 112).',
   },
   {
     question: 'Can a mother have both custody and guardianship?',
@@ -132,7 +132,7 @@ const faqItems = [
   },
   {
     question: 'What does guardianship mean for school enrolment practically?',
-    answer: 'The guardian must sign enrolment forms, consent to changing schools, and is listed on the child\'s school record as the decision-maker for educational matters. Schools in UAE are obligated to give the guardian access to the child\'s academic records, reports, and attend parent meetings, the custodial parent cannot exclude the guardian from school communications.',
+    answer: 'Under Article 112 of Federal Decree-Law No. 41 of 2024 the father, as guardian, looks after the child\'s education, with one stated exception: a mother who has custody holds educational guardianship and exercises it in the child\'s interest. If the parents disagree about what serves the child, either can take the dispute to the Judge of Summary Matters, who decides by an order and takes the guardian\'s means into account. The same judge can transfer educational guardianship to the father or another guardian if the child\'s interest requires. Neither parent\'s authority is absolute, a court order in your own case can say something different, and each school has its own paperwork, so check your order and ask the school what it needs.',
   },
   {
     question: 'How long does a custody case take in UAE?',
@@ -160,7 +160,7 @@ const faqItems = [
       <p class="hero-tag">Child Law Guide, UAE 2025</p>
       <h1>Guardianship vs Custody in UAE: The Critical Difference Expats Miss</h1>
       <p class="hero-desc">
-        Your divorce settled and your children live with you. You assume you are in control. Then your ex refuses to sign the school re-enrolment form, and you discover he does not need to cooperate, he has guardianship and you cannot override it. This guide explains why custody and guardianship are different legal concepts under UAE law, who holds each right, and what you can do when the two come into conflict.
+        Your divorce settled and your children live with you. You assume you are in control. Then a dispute starts over the passport, a trip abroad or a change of school, and you discover that custody and guardianship are separate rights with separate rules. This guide explains why custody and guardianship are different legal concepts under UAE law, who holds each right, and what you can do when the two come into conflict.
       </p>
       <p class="hero-author">By <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant &middot; Updated May 2025</p>
     </div>
@@ -191,7 +191,7 @@ const faqItems = [
           <strong>Custody (hadana / حضانة)</strong> governs who the child lives with and who provides day-to-day physical care. It covers: the home the child sleeps in, who picks them up from school, who takes them to the GP for a cough, who supervises homework, who books extracurricular activities. Custody is about the daily fabric of a child's life.
         </p>
         <p>
-          <strong>Guardianship (wilaya / ولاية)</strong> governs legal authority over the child's major life decisions. It covers: which school the child attends, consent to non-emergency surgery, passport applications, the right to take the child abroad, religious upbringing, and management of any financial assets belonging to the child.
+          <strong>Guardianship (wilaya / ولاية)</strong> governs legal authority over the child's major life decisions. It covers: consent to non-emergency surgery, passport applications, the right to take the child abroad, religious upbringing, and management of any financial assets belonging to the child. Education also sits with the guardian under Article 112, with one stated exception: a mother who has custody holds educational guardianship.
         </p>
         <p>
           Under <strong>Federal Decree-Law No. 41 of 2024</strong> (the Personal Status Law that replaced the 2005 law and took effect 15 April 2025), custody and guardianship are always held separately for Muslim families. The mother is the default primary custodian. The father is always the guardian. These are concurrent, not competing, rights, and the conflict between them is the most common source of post-divorce friction in UAE family courts.
@@ -248,8 +248,8 @@ const faqItems = [
               </tr>
               <tr>
                 <td class="td-bold">School enrolment / school change</td>
-                <td>Guardian (father)</td>
-                <td>Major decision under wilaya</td>
+                <td>Custodian mother, where the mother has custody; otherwise the guardian</td>
+                <td>Article 112: educational guardianship. Disputes go to the Judge of Summary Matters, who can also transfer it</td>
               </tr>
               <tr class="row-alt">
                 <td class="td-bold">Non-emergency surgery</td>
@@ -323,8 +323,8 @@ const faqItems = [
 
         <div class="scenario-list">
           <div class="scenario-card">
-            <p class="scenario-title">You cannot change your child's school without guardian consent</p>
-            <p>Even if the current school is unsuitable, expensive, or too far from your new residence, you need the guardian's agreement or a court order to change schools. Courts will issue specific guardianship orders for school changes if you can demonstrate that the proposed new school is in the child's interests and the father's refusal is unreasonable.</p>
+            <p class="scenario-title">Schooling: you hold educational guardianship, within limits</p>
+            <p>Article 112 of the 2024 law makes schooling an exception to the father's guardianship: a mother who has custody holds educational guardianship and uses it in the child's interest. It is not unlimited. If the father disputes a decision, the Judge of Summary Matters decides by an order, taking the guardian's means into account, and the judge can transfer educational guardianship to the father or another guardian if the child's interest requires. Check what your own order says before you move a child to a different school.</p>
           </div>
           <div class="scenario-card">
             <p class="scenario-title">You cannot renew the child's passport alone</p>
@@ -335,8 +335,8 @@ const faqItems = [
             <p>For elective or non-emergency surgery, the guardian must consent. For genuine medical emergencies where the child's life or health is at immediate risk, medical providers in UAE can and do proceed without guardian consent. Post-emergency, courts will review. The concern arises in the grey zone: significant but non-emergency procedures like tonsillectomy, orthopaedic surgery, or dental procedures under general anaesthesia.</p>
           </div>
           <div class="scenario-card">
-            <p class="scenario-title">The father cannot be excluded from school records or medical records</p>
-            <p>The guardian has the right to access the child's school records, attend parent evenings, and be listed on school emergency contacts. Instructing a school to exclude the father from communications would breach his guardianship rights and could result in a court order compelling you to cooperate.</p>
+            <p class="scenario-title">School information and the father</p>
+            <p>Educational guardianship lets a custodian mother decide schooling. Article 112 does not say that the father, who remains guardian, may be cut off from information about his child. If the parents disagree about what serves the child, the dispute goes to the Judge of Summary Matters.</p>
           </div>
         </div>
 
@@ -360,8 +360,8 @@ const faqItems = [
           <div class="step-card">
             <div class="step-num">01</div>
             <div class="step-body">
-              <h3>You cannot be excluded from educational decisions</h3>
-              <p>The mother cannot change the child's school without your consent. You have the right to be consulted on and to veto major educational decisions, including international school changes, curriculum changes, and decisions about educational therapy or support.</p>
+              <h3>Education: know where the line is</h3>
+              <p>Under Article 112 of the 2024 law a mother who has custody holds educational guardianship, so schooling decisions are hers to make in the child's interest. You are not without a remedy. If you believe a decision is against the child's interest, you can take the dispute to the Judge of Summary Matters, who takes the guardian's means into account, and you can ask for educational guardianship to be transferred to you if the child's interest requires it.</p>
             </div>
           </div>
           <div class="step-card">
@@ -375,7 +375,7 @@ const faqItems = [
             <div class="step-num">03</div>
             <div class="step-body">
               <h3>You can apply to court if your guardianship rights are ignored</h3>
-              <p>If the custodial parent consistently makes major decisions without your consent, enrolling the child in a new school, consenting to significant medical procedures, applying for documents, you can file a guardianship enforcement application. Courts take breaches of guardianship rights seriously and can attach conditions to custody orders requiring the mother to seek consent.</p>
+              <p>If the custodial parent consistently makes major decisions that need your consent without it, such as consenting to significant medical procedures, applying for documents, you can file a guardianship enforcement application. Courts take breaches of guardianship rights seriously and can attach conditions to custody orders requiring the mother to seek consent.</p>
             </div>
           </div>
           <div class="step-card">

@@ -6,12 +6,14 @@ export interface Props {
   source?: string;
 }
 
-const { lang = 'en', variant = 'hero', heading, source = '' } = Astro.props;
+// Pages that do not pass lang get the language of their URL, so Arabic pages show the Arabic form.
+const pageLang = decodeURI(Astro.url.pathname).startsWith('/ar/') ? 'ar' : 'en';
+const { lang = pageLang, variant = 'hero', heading, source = '' } = Astro.props;
 
 const copy = {
   en: {
-    heading: heading ?? 'Get Free Legal Advice Today',
-    sub: 'Speak to a UAE-licensed divorce lawyer. Confidential. No obligation.',
+    heading: heading ?? 'Ask a Family Lawyer to Contact You',
+    sub: 'Tell us about your case. Sending an enquiry does not commit you to anything.',
     name: 'Your Full Name',
     phone: 'Phone Number (WhatsApp)',
     email: 'Email Address',
@@ -46,13 +48,15 @@ const copy = {
       { value: 'yes', label: 'Yes' },
       { value: 'no', label: 'No' },
     ],
-    cta: 'Request Free Consultation',
-    whatsapp: 'Or chat instantly on WhatsApp',
-    privacy: 'Confidential. Your details go only to the lawyer matched to your case.',
+    cta: 'Send My Enquiry',
+    whatsapp: 'Or message us on WhatsApp',
+    privacy: 'Your details are sent to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.',
+    privacyLink: 'Privacy policy',
+    privacyHref: '/en/privacy-policy/',
   },
   ar: {
-    heading: heading ?? 'احصل على استشارة قانونية مجانية اليوم',
-    sub: 'تحدث مع محامي طلاق مرخّص في الإمارات. سري. بدون التزام.',
+    heading: heading ?? 'اطلب أن يتواصل معك محامي أسرة',
+    sub: 'أخبرنا عن قضيتك. إرسال الطلب لا يلزمك بشيء.',
     name: 'الاسم الكامل',
     phone: 'رقم الهاتف (واتساب)',
     email: 'البريد الإلكتروني',
@@ -87,13 +91,17 @@ const copy = {
       { value: 'yes', label: 'نعم' },
       { value: 'no', label: 'لا' },
     ],
-    cta: 'طلب استشارة مجانية',
-    whatsapp: 'أو تحدث فوراً عبر واتساب',
-    privacy: 'معلوماتك سرية، ولا نشاركها إلا مع المحامي الذي نوصلك به.',
+    cta: 'إرسال الطلب',
+    whatsapp: 'أو راسلنا عبر واتساب',
+    privacy: 'تُرسل بياناتك إلى DivorceU وقد تُحال إلى مكتب محاماة ضمن شبكتنا ليتواصل معك محامٍ.',
+    privacyLink: 'سياسة الخصوصية',
+    privacyHref: '/ar/سياسة-الخصوصية/',
   },
 };
 
 const t = copy[lang];
+// The WhatsApp link always opens with this fixed greeting. Nothing typed into the
+// form is ever placed in the link, so form answers cannot reach a URL.
 const waBaseText = lang === 'ar'
   ? 'مرحباً، أحتاج استشارة قانونية بشأن الطلاق في الإمارات'
   : 'Hello, I need divorce legal advice in UAE';
@@ -165,7 +173,7 @@ const waBaseText = lang === 'ar'
 
       <button type="submit" class="lead-form__submit">{t.cta}</button>
 
-      <p class="lead-form__privacy">{t.privacy}</p>
+      <p class="lead-form__privacy">{t.privacy} <a href={t.privacyHref}>{t.privacyLink}</a></p>
     </form>
 
     <div class="lead-form__divider">
@@ -191,8 +199,8 @@ const waBaseText = lang === 'ar'
   .lead-form--hero { background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%); color: #fff; }
   .lead-form__heading { font-size: clamp(1.4rem, 3vw, 1.9rem); font-weight: 700; margin-bottom: 8px; }
   .lead-form__sub { opacity: 0.85; margin-bottom: 24px; font-size: 1rem; }
-  .lead-form__fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
-  .lead-form__label { display: flex; flex-direction: column; gap: 6px; font-size: 0.875rem; font-weight: 500; }
+  .lead-form__fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, max(220px, calc(50% - 8px))), 1fr)); gap: 16px; margin-bottom: 20px; }
+  .lead-form__label { display: flex; flex-direction: column; gap: 6px; font-size: 0.875rem; font-weight: 500; min-width: 0; }
   .lead-form__label--full { grid-column: 1 / -1; }
   .lead-form__label input,
   .lead-form__label textarea,
@@ -202,6 +210,9 @@ const waBaseText = lang === 'ar'
     border-radius: 8px;
     font-size: 1rem;
     font-family: inherit;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
     background: #fff;
     color: #1a1a2e;
     transition: border-color 0.2s;
@@ -228,6 +239,7 @@ const waBaseText = lang === 'ar'
   .lead-form__submit:hover { background: #b8942d; transform: translateY(-1px); }
   .lead-form__privacy { font-size: 0.78rem; color: #6b7280; text-align: center; margin-top: 10px; }
   .lead-form--hero .lead-form__privacy { color: rgba(255,255,255,0.65); }
+  .lead-form__privacy a { color: inherit; text-decoration: underline; }
   .lead-form__divider { display: flex; align-items: center; gap: 12px; margin: 20px 0; color: #9ca3af; font-size: 0.85rem; }
   .lead-form__divider::before,
   .lead-form__divider::after { content: ''; flex: 1; height: 1px; background: #e5e7eb; }
@@ -245,6 +257,7 @@ const waBaseText = lang === 'ar'
 
   @media (max-width: 600px) {
     .lead-form { padding: 28px 20px; }
-    .lead-form__fields { grid-template-columns: 1fr; }
+    .lead-form__fields { grid-template-columns: minmax(0, 1fr); }
+    .lead-form__label input, .lead-form__label textarea, .lead-form__select { width: 100%; min-width: 0; box-sizing: border-box; }
   }
 </style>

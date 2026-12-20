@@ -18,45 +18,6 @@ const breadcrumbs = [
   { name: 'Mutual Consent Divorce UAE' },
 ];
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'How does mutual consent divorce work in UAE?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'In a mutual consent divorce in UAE, both spouses agree to end the marriage and agree on all key terms, alimony, child custody, child support, and property split, before filing. This is presented to the Personal Status Court as an agreed petition. The court reviews the terms, may order a mediation session, and issues the divorce decree. The entire process typically takes 1–3 months and costs a fraction of a contested divorce.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do both spouses need to appear in court for a mutual consent divorce in UAE?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'In most UAE emirate courts, both spouses are required to appear in person at least for the initial filing and the final hearing. If one spouse is abroad, a power of attorney authorising a representative may be accepted in some cases, but procedures vary by emirate. Your lawyer can advise whether a POA approach works for your specific court.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the cost of a mutual consent divorce in UAE?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'A mutual consent divorce in UAE typically costs AED 4,000–10,000 in total, including government court fees of AED 500–1,500 and lawyer fees of AED 3,000–8,000. Document translation and attestation for expats adds AED 500–2,000. This is significantly cheaper than a contested divorce (AED 15,000–45,000+).',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Can non-Muslims get a mutual consent divorce in UAE?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Yes. Non-Muslim expats can obtain a mutual consent divorce in UAE. Under UAE Federal Law amendments (effective 2023), non-Muslim expats can apply their home country\'s civil law to their divorce. This is often simpler if both parties are the same nationality. The DIFC Courts are not an alternative, because they do not hear divorce cases; for an English-language civil process, the Abu Dhabi Civil Family Court is the venue where you have a connection to Abu Dhabi. A lawyer familiar with expat divorce procedures is strongly recommended.',
-      },
-    },
-  ],
-};
-
 const steps = [
   {
     num: 1,
@@ -68,18 +29,18 @@ const steps = [
     num: 2,
     title: 'Gather and Translate Documents',
     desc: 'Both parties collect: original marriage certificate (attested), passports and Emirates IDs, children\'s documents if applicable, and financial documents if alimony or support is involved. Foreign documents must be legally translated to Arabic and attested.',
-    tip: 'Translation costs AED 100–400 per document. Have all documents ready before your first lawyer appointment.',
+    tip: 'Have every document ready before you file. Legalising a foreign certificate depends on offices outside the UAE, so start it early.',
   },
   {
     num: 3,
     title: 'File at the Personal Status Court',
-    desc: 'Your lawyer submits the divorce petition and signed separation agreement to the Personal Status Court in your emirate. Government fees of AED 500 to 1,500 are paid at this stage. The court opens a case file and, for Muslim couples, the judge may refer you to a Family Guidance session.',
-    tip: 'In Dubai, this is handled through the Dubai Courts Family Section.',
+    desc: 'You or your lawyer submit the application and the signed agreement to the court that handles your case. Court fees depend on the emirate and the route: in Dubai the general personal status fee is AED 100 per application, capped at AED 2,000 (Dubai Law No. 21 of 2015), and the court shows the amount when you register. For Muslim couples, the judge may refer you to Family Guidance.',
+    tip: 'The service is rarely called "mutual divorce". Use the table above to find the right one for your court.',
   },
   {
     num: 4,
     title: 'Attend Family Guidance / Mediation',
-    desc: 'Muslim couples are usually referred to at least one Family Guidance session; under the 2024 law the judge decides whether to refer (under the 2005 law it was mandatory), and non-Muslims under the civil law skip this step. For mutual consent cases, this is typically a single brief session confirming both parties freely consent. The mediator issues a certificate allowing the case to proceed.',
+    desc: 'For Muslim couples the judge decides whether to refer the case to Family Guidance (under the 2005 law it was mandatory), and non-Muslims under the civil law skip this step. There is no fixed statutory period for this stage (Article 8 of Federal Decree-Law No. 41 of 2024). If you settle there, the agreement is recorded in a report signed by both of you and the family counsellor, and once the supervising judge approves it, it has the force of an execution writ.',
     tip: 'Attend in good faith. The session is not designed to stop you, it is a procedural step.',
   },
   {
@@ -107,7 +68,7 @@ const checklist = [
 const faqItems = [
   {
     question: 'How long does a mutual consent divorce take in UAE?',
-    answer: 'A well-prepared mutual consent divorce in UAE takes 1–3 months from filing to decree. The timeline depends on how quickly the Family Guidance session is scheduled (usually 2–4 weeks after filing) and court scheduling. If both parties are present and fully agreed, the hearing itself is often 30–60 minutes. Contested issues, even minor ones raised at the hearing, can extend the process to 6 months or more.',
+    answer: 'No law sets an overall period. For Muslim couples, Family Guidance happens only if the judge refers the case and has no statutory time limit (Article 8 of Federal Decree-Law No. 41 of 2024). For non-Muslims under Federal Decree-Law No. 41 of 2022, the case goes straight to court for a judgment at the first hearing (Article 3), and at the Abu Dhabi Civil Family Court that hearing is set at least 30 days after the application is approved. What you control is having the agreement signed and your documents translated and legalised before you file. Our <a href="/en/divorce-timeline-uae/#agreed-divorce">divorce timeline guide</a> shows what happens between signing, the court decision and receiving your documents.',
   },
   {
     question: 'What if we agree on everything except one issue?',
@@ -115,7 +76,7 @@ const faqItems = [
   },
   {
     question: 'Do I need a separate lawyer from my spouse?',
-    answer: 'For a genuinely amicable divorce where both parties trust the arrangement, one lawyer can draft and file the agreement on behalf of both. However, if there is any significant asset, custody dispute, or power imbalance, each party should have independent legal advice. Independent lawyers do not mean adversarial lawyers, they can work cooperatively while ensuring each client\'s interests are properly represented.',
+    answer: 'One lawyer cannot advise both of you. Article 45 of Federal Decree-Law No. 34 of 2022 bars a lawyer from helping a client’s opponent in the same dispute, even with advice. A common arrangement is that one spouse instructs a lawyer to draft the agreement and the other pays for an independent review before signing. Independent does not mean adversarial. See <a href="/en/do-you-need-a-lawyer-for-divorce-uae/#middle-heading">the options between doing it yourself and full representation</a>.',
   },
   {
     question: 'Is a mutual consent divorce valid in our home countries?',
@@ -123,19 +84,19 @@ const faqItems = [
   },
   {
     question: 'What happens to residence visas after a mutual consent divorce?',
-    answer: 'If your UAE residency is tied to your spouse\'s visa sponsorship, you have 30 days from the divorce decree to arrange alternative sponsorship. Options include transferring to employer sponsorship, parental/family sponsorship, investor visa, or freelance permit. Read our full guide: Visa After Divorce UAE.',
+    answer: 'If your residence is sponsored by your spouse, it does not continue indefinitely after the divorce, and the time you have depends on your residence category. The official grace periods differ, and divorced women can have longer than the default. Check your category and the routes to your own residence in our <a href="/en/visa-after-divorce-uae/">visa after divorce guide</a> before you file.',
   },
   {
     question: 'Can a mutual consent divorce be reversed or challenged later?',
-    answer: 'Once a UAE court issues a final divorce decree following a mutual consent process, it is very difficult to reverse. A party who feels they signed under duress or without understanding the terms can appeal within the statutory window (30 days in most cases), but must present strong evidence. This is why having independent legal advice before signing is important, because the agreement you sign becomes binding once the judge approves it.',
+    answer: 'It is difficult. A settlement recorded at Family Guidance and approved by the supervising judge has the force of an execution writ and cannot be appealed unless it contradicts the law (Article 8(2) of Federal Decree-Law No. 41 of 2024). A court judgment can be appealed within 30 days (Article 9). This is why independent advice before signing matters: the agreement binds you once the judge approves it.',
   },
   {
     question: 'Is an amicable divorce cheaper than a contested one in the UAE?',
-    answer: 'Yes, and by a wide margin. An amicable (uncontested) divorce usually totals AED 4,000 to 10,000, while a contested case commonly runs AED 15,000 or more once separate lawyers, multiple hearings and expert reports are involved. The saving comes from the court reviewing an agreement you have already reached rather than deciding a dispute for you. See our UAE divorce cost guide for a full breakdown.',
+    answer: 'Usually, because the court reviews an agreement you have already reached instead of deciding a dispute. That means no evidence stage, no expert reports and less lawyer time. Court fees are set by each emirate, and lawyer fees have no official tariff, so ask for a written quote. See our <a href="/en/divorce-cost-uae/">UAE divorce cost guide</a> for what drives the bill.',
   },
   {
     question: 'Is there a 60-day reconciliation period for Muslim couples?',
-    answer: 'Not for Family Guidance. Under Federal Decree-Law No. 41 of 2024 on personal status, the judge decides whether to refer a Muslim couple to Family Guidance and Reconciliation (under the 2005 law referral was mandatory), and there is no statutory time limit for that stage; sessions usually take a few weeks. The 60-day figure in the 2024 law applies to arbitrators in contested harm cases, not to agreed divorces. In a genuinely uncontested case this stage is usually cleared in a single short session, because both spouses confirm the decision is final and there is nothing to reconcile.',
+    answer: 'Not for Family Guidance. Under Federal Decree-Law No. 41 of 2024 on personal status, the judge decides whether to refer a Muslim couple to Family Guidance and Reconciliation (under the 2005 law referral was mandatory), and there is no statutory time limit for that stage. The 60-day figure in the 2024 law applies to arbitrators in contested harm cases, not to agreed divorces. In a genuinely uncontested case there is little for this stage to resolve, because both spouses confirm the decision is final and there is nothing to reconcile.',
   },
   {
     question: 'Can non-Muslims get a faster divorce at the Abu Dhabi Civil Family Court?',
@@ -155,7 +116,6 @@ const faqItems = [
   lang="en"
   hreflang={hreflang}
 >
-  <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <Breadcrumb items={breadcrumbs} />
 
   <section class="hero-section">
@@ -164,7 +124,7 @@ const faqItems = [
       <h1>Mutual Consent Divorce in UAE 2026, Step-by-Step Guide</h1>
       <p class="hero-sub">If both spouses agree to end the marriage, a mutual consent divorce in UAE is significantly faster and cheaper than a contested case. Here is exactly how the process works, from agreement to decree.</p>
       <div class="hero-meta">
-        <span>Updated: September 2026</span>
+        <span>Updated: December 2026</span>
         <span class="sep">·</span>
         <span>By Aleksi Suon, UAE Expat &amp; Legal Consultant</span>
       </div>
@@ -179,15 +139,15 @@ const faqItems = [
         <div class="at-glance-grid">
           <div class="glance-item">
             <span class="glance-label">Timeline</span>
-            <span class="glance-value">1–3 months</span>
+            <span class="glance-value">No period fixed by law</span>
           </div>
           <div class="glance-item">
-            <span class="glance-label">Total Cost</span>
-            <span class="glance-value">AED 4,000–10,000</span>
+            <span class="glance-label">Court application</span>
+            <span class="glance-value">Depends on your court</span>
           </div>
           <div class="glance-item">
-            <span class="glance-label">Court Hearings</span>
-            <span class="glance-value">1–2 sessions</span>
+            <span class="glance-label">Paperwork</span>
+            <span class="glance-value">Application plus your agreement</span>
           </div>
           <div class="glance-item">
             <span class="glance-label">Key Requirement</span>
@@ -196,7 +156,48 @@ const faqItems = [
         </div>
       </div>
 
-      <section class="content-section">
+      <section class="content-section" id="which-form">
+        <h2>Which form do we need for a mutual divorce in the UAE?</h2>
+        <p>Start with the court handling your application. No UAE court publishes one nationwide "mutual divorce form": each court has its own application or service, and its name is rarely "mutual divorce". Your settlement agreement is a separate document. The application asks the court to act; the agreement records what the two of you have decided.</p>
+
+        <h3 id="case-type">What case type should we select?</h3>
+        <p>Choose by the court and the law your case falls under, not by nationality alone.</p>
+        <div class="route-table-wrap">
+          <table class="route-table">
+            <thead>
+              <tr><th>Court or route</th><th>What to verify</th><th>Official application or service</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Abu Dhabi Civil Family Court (non-Muslims)</td>
+                <td>The eligibility conditions in the court’s divorce section. The court publishes no joint form: one spouse applies and the other answers.</td>
+                <td>"Application for No-Fault Divorce" and "Defendant’s Response", with a separate "Post-Divorce Settlement Agreement" application, on the <a href="https://www.adjd.gov.ae/EN/Pages/CivilFamilyCourt.aspx" target="_blank" rel="noopener noreferrer">Abu Dhabi Civil Family Court page</a>. These are Abu Dhabi forms, not UAE-wide ones.</td>
+              </tr>
+              <tr>
+                <td>Dubai Courts, Muslim couples (2024 law)</td>
+                <td>Whether your matter starts with Family Conciliation, and where the court asks you to provide your agreement.</td>
+                <td>Family Conciliation, then Personal Status Claims if the matter goes to court. Our <a href="/en/how-to-file-for-divorce-in-dubai/">Dubai filing steps</a> show which one to start with.</td>
+              </tr>
+              <tr>
+                <td>Non-Muslims under the federal civil law (Federal Decree-Law No. 41 of 2022)</td>
+                <td>That your case falls under this law. It is not referred to Family Guidance and goes straight to court (Article 3), and either spouse may ask for the divorce without giving reasons (Article 7).</td>
+                <td>The personal status claim service of the court in your emirate. Check the current name on that court’s website.</td>
+              </tr>
+              <tr>
+                <td>Other emirates</td>
+                <td>Which court is competent: it follows where the spouses live or work (Article 3 of Federal Decree-Law No. 41 of 2024).</td>
+                <td>That court’s own list of services. Names differ from one emirate to the next.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="table-source">Checked against the official texts and the Abu Dhabi Judicial Department website in December 2026.</p>
+        <p><strong>If the menu has nothing called "mutual divorce":</strong> that is normal. Look for the service that matches your route in the table, and if you are unsure, ask the court’s call centre or a service centre before you pay. Do not pick a category by guesswork.</p>
+        <p><strong>Example.</strong> Sara and Omar (a fictional couple) both want the divorce and agree about their children, but not about who pays the mortgage. They can record what is agreed and leave the open point for the court or a later agreement. Before signing, they should settle <a href="/en/property-division-divorce-uae/#who-keeps-the-house">who keeps the family home</a>, understand the <a href="/en/divorce-timeline-uae/#agreed-divorce">timing after agreement</a>, and consider an <a href="/en/do-you-need-a-lawyer-for-divorce-uae/#middle-heading">independent agreement review</a>.</p>
+        <p>The consultation form on this page is a private enquiry to Divorce UAE. It is not a court application.</p>
+      </section>
+
+      <section class="content-section" id="steps">
         <h2>Step-by-Step: Mutual Consent Divorce in UAE</h2>
         <div class="steps-list">
           {steps.map(s => (
@@ -210,9 +211,10 @@ const faqItems = [
             </div>
           ))}
         </div>
+        <p>In Dubai, agreed cases go through Dubai Courts. See our guide to the <a href="/en/family-court-dubai/">Personal Status Court in Dubai</a> for how its Family Conciliation service records a settlement and how to contact the court.</p>
       </section>
 
-      <section class="content-section">
+      <section class="content-section" id="agreement-checklist">
         <h2>What to Agree On Before You File</h2>
         <p>A mutual consent divorce succeeds or fails based on how thoroughly you have resolved these issues before walking into court. Any term left unresolved becomes a contested point once proceedings begin.</p>
 
@@ -229,32 +231,32 @@ const faqItems = [
       </section>
 
       <section class="content-section">
-        <h2>Mutual Consent vs. Contested Divorce, Cost Comparison</h2>
+        <h2>Mutual Consent vs. Contested Divorce: What Drives Cost and Time</h2>
         <div class="compare-grid">
           <div class="compare-card compare-card--good">
             <h3>Mutual Consent</h3>
-            <div class="compare-stat">AED 4,000–10,000</div>
+            <div class="compare-stat">Fewer steps</div>
             <ul>
-              <li>1–3 months total</li>
-              <li>1–2 court hearings</li>
-              <li>One lawyer or two cooperative lawyers</li>
+              <li>The court reviews an agreement you reached</li>
+              <li>No evidence stage or expert reports</li>
+              <li>One spouse’s lawyer drafts, the other gets a review</li>
               <li>Private settlement terms</li>
               <li>Lower emotional cost</li>
             </ul>
           </div>
           <div class="compare-card compare-card--warn">
             <h3>Contested Divorce</h3>
-            <div class="compare-stat">AED 15,000–80,000+</div>
+            <div class="compare-stat">More steps</div>
             <ul>
-              <li>6–24 months typical</li>
-              <li>Multiple hearings + expert reports</li>
+              <li>Hearings, evidence and often expert reports</li>
+              <li>A 30-day appeal period at each level</li>
               <li>Each party has separate counsel</li>
               <li>Court-determined outcome</li>
               <li>Higher stress on children and both parties</li>
             </ul>
           </div>
         </div>
-        <p class="compare-note">Even resolving one contested custody or alimony issue before filing can save AED 10,000+ and 6 months of proceedings.</p>
+        <p class="compare-note">Every point you settle before filing is one the court no longer has to decide. For figures and what drives them, see the <a href="/en/divorce-cost-uae/">divorce cost guide</a>.</p>
       </section>
 
       <section class="content-section">
@@ -262,11 +264,11 @@ const faqItems = [
         <div class="expat-cards">
           <div class="expat-card">
             <h3>Choosing Which Country's Law Applies</h3>
-            <p>Non-Muslim expats can elect to apply their home country's civil law to the divorce under UAE Federal Law amendments effective 2023. If both spouses share the same nationality, applying home country law often simplifies the process and ensures the divorce is automatically recognised back home.</p>
+            <p>Federal Decree-Law No. 41 of 2024 applies to non-citizens unless one of them insists on applying their own law, or another law they have agreed, as far as UAE legislation permits (Article 1). Non-Muslims otherwise fall under the civil law, Federal Decree-Law No. 41 of 2022. Which law applies shapes the terms you can agree and may affect recognition at home, so take advice in your home country before you choose.</p>
           </div>
           <div class="expat-card">
             <h3>Visa and Residency Planning</h3>
-            <p>Plan your post-divorce visa before you file, not after. You have 30 days from the divorce decree to transfer sponsorship. Options: employer sponsorship, investor/freelance visa, parent visa if children are UAE citizens. See our full guide: <a href="/en/visa-after-divorce-uae/">Visa After Divorce UAE</a>.</p>
+            <p>Plan your post-divorce visa before you file, not after. How long you have depends on your residence category, and the official grace periods differ. Routes include employer sponsorship and investor or freelance residence. See our full guide: <a href="/en/visa-after-divorce-uae/">Visa After Divorce UAE</a>.</p>
           </div>
           <div class="expat-card">
             <h3>International Recognition of the Decree</h3>
@@ -277,8 +279,8 @@ const faqItems = [
 
       <section class="content-section">
         <h2>Amicable Divorce, Uncontested Divorce: What the Labels Mean</h2>
-        <p>"Mutual consent", "amicable divorce" and "uncontested divorce" describe the same route in practice: both spouses want to end the marriage and neither is asking the court to fight over the terms. The court's job shifts from judging a dispute to checking that the agreement is fair, freely made, and protects any children. That single fact is why this path is the fastest and cheapest way to divorce in the UAE.</p>
-        <p>For Muslim couples the process runs under Federal Decree-Law No. 41 of 2024 on personal status, under which the judge can refer the couple to Family Guidance and Reconciliation (it was mandatory under the 2005 law), with no fixed statutory period for that stage. An uncontested case usually clears it in one session because there is nothing to reconcile: both parties confirm the decision is final. For non-Muslims, a separate civil track applies (covered below). Either way, an amicable filing avoids the evidence, witnesses and expert reports that make contested cases slow. If you are weighing the two, our guide on <a href="/en/contested-vs-uncontested-divorce-uae/">contested vs uncontested divorce in the UAE</a> sets out the practical differences.</p>
+        <p>"Mutual consent", "amicable divorce" and "uncontested divorce" describe the same route in practice: both spouses want to end the marriage and neither is asking the court to fight over the terms. The court's job shifts from judging a dispute to checking that the agreement is fair, freely made, and protects any children. That single fact is why this path usually involves fewer steps and less cost than a contested case.</p>
+        <p>For Muslim couples the process runs under Federal Decree-Law No. 41 of 2024 on personal status, under which the judge can refer the couple to Family Guidance and Reconciliation (it was mandatory under the 2005 law), with no fixed statutory period for that stage. An uncontested case has little to resolve at that stage because there is nothing to reconcile: both parties confirm the decision is final. For non-Muslims, a separate civil track applies (covered below). Either way, an amicable filing avoids the evidence, witnesses and expert reports that make contested cases slow. If you are weighing the two, our guide on <a href="/en/contested-vs-uncontested-divorce-uae/">contested vs uncontested divorce in the UAE</a> sets out the practical differences.</p>
       </section>
 
       <section class="content-section">
@@ -291,10 +293,10 @@ const faqItems = [
       </section>
 
       <section class="content-section">
-        <h2>Timeline and Indicative Cost: The Fastest, Cheapest Route</h2>
-        <p>Because there is no dispute to litigate, a mutual consent divorce is the shortest path through the UAE courts. With documents ready and a signed agreement in hand, most couples move from filing to decree in roughly four to twelve weeks. The main variables are how quickly the Family Guidance session is scheduled and whether either spouse has to travel for a hearing.</p>
-        <p>A typical uncontested timeline: filing and case opening in week one; a Family Guidance or reconciliation session within two to four weeks; a short ratification hearing soon after; and the certified decree issued within days. A contested divorce, by contrast, often runs six months to two years.</p>
-        <p>On cost, an amicable divorce commonly totals AED 4,000 to 10,000, against AED 15,000 or more once a case is contested. Government court fees run from a few hundred dirhams to around AED 1,500; the rest is legal drafting and, for expats, translation and attestation of foreign documents. For a full breakdown of what drives the bill, see our <a href="/en/divorce-cost-uae/">UAE divorce cost guide</a>.</p>
+        <h2 id="timing-and-cost">Timeline and Cost After You Agree</h2>
+        <p>No law fixes how long an agreed divorce takes. What the law does fix is narrower: Family Guidance for Muslim couples happens only if the judge refers the case and has no statutory period (Article 8 of Federal Decree-Law No. 41 of 2024), and a non-Muslim civil divorce is decided at the first hearing (Article 3 of Federal Decree-Law No. 41 of 2022). The rest depends on the court’s diary, on whether your documents are translated and legalised, and on whether either of you has to travel.</p>
+        <p>The order of events is the same in most agreed cases: you submit the application and the agreement, the court accepts the file, a Family Guidance session or hearing takes place where one applies, and the judge approves the settlement or issues the judgment. For what happens between signing and holding the divorce documents, see <a href="/en/divorce-timeline-uae/#agreed-divorce">how long divorce takes when both spouses agree</a>.</p>
+        <p>On cost, the court fee is the small, official part. In Dubai the general personal status fee is AED 100 per application, capped at AED 2,000. The rest is legal drafting or review and, for expats, translation and legalisation of foreign documents, none of which has an official tariff. For what drives the bill, see our <a href="/en/divorce-cost-uae/">UAE divorce cost guide</a>.</p>
       </section>
 
       <section class="content-section">
@@ -314,17 +316,14 @@ const faqItems = [
         <h2>Mutual Divorce for Indian and Expat Couples: Recognition Back Home</h2>
         <p>Ending a marriage in the UAE is only half the picture for expat couples, because the decree also has to be recognised in your country of nationality so you are treated as divorced there too. The rules differ sharply by country, and this is where many couples get caught out.</p>
         <p>For Indian couples, a UAE divorce is not automatically registered in India. A decree granted by mutual consent that both spouses genuinely took part in is generally treated as valid under Indian law, whereas a divorce imposed on an absent spouse can be challenged. Most couples get the UAE decree attested and translated, and take advice on whether any further step is needed at home before remarriage or property matters. Filipino nationals face a harder position, since the Philippines does not generally recognise foreign divorce for its citizens, so specialist advice is essential there.</p>
-        <p>As a general rule for any nationality: choose the route your home country will accept (for many non-Muslims that is the civil track), keep both spouses demonstrably involved, and get the decree attested by the UAE Ministry of Foreign Affairs (plus embassy legalisation if your country requires it) and registered at home. When both spouses share one nationality and elect their home law, recognition is usually smoothest.</p>
+        <p>As a general rule for any nationality: choose the route your home country will accept (for many non-Muslims that is the civil track), keep both spouses demonstrably involved, and get the decree attested by the UAE Ministry of Foreign Affairs (plus embassy legalisation if your country requires it) and registered at home.</p>
       </section>
 
-      <section class="content-section">
-        <h2>Frequently Asked Questions</h2>
-        <FAQSection items={faqItems} />
-      </section>
+      <FAQSection items={faqItems} />
 
       <div class="cta-box">
-        <h2>Ready to Start? Get a Free Consultation</h2>
-        <p>An experienced UAE divorce lawyer can review your draft agreement, flag any terms that could cause problems at the hearing, and file everything correctly the first time. Most mutual consent cases complete within 2 months with proper preparation.</p>
+        <h2>Ready to Start? Request a Consultation</h2>
+        <p>A UAE divorce lawyer can review your draft agreement, flag any terms that could cause problems at the hearing, and file everything correctly the first time.</p>
         <LeadForm source="mutual-consent-divorce-uae" />
       </div>
 
@@ -334,7 +333,7 @@ const faqItems = [
           {[
             { title: 'How to File for Divorce in Dubai', href: '/en/how-to-file-for-divorce-in-dubai/', desc: 'Full step-by-step filing guide for Dubai courts.' },
             { title: 'Divorce Cost in UAE', href: '/en/divorce-cost-uae/', desc: 'Court fees, lawyer fees, and what drives your total bill.' },
-            { title: 'Visa After Divorce UAE', href: '/en/visa-after-divorce-uae/', desc: 'The 30-day rule and your 7 visa pathways.' },
+            { title: 'Visa After Divorce UAE', href: '/en/visa-after-divorce-uae/', desc: 'Grace periods and the routes to your own residence.' },
             { title: 'Child Custody UAE', href: '/en/child-custody-uae/', desc: 'UAE custody rules, age limits, and how judges decide.' },
             { title: 'Property Division in UAE Divorce', href: '/en/property-division-divorce-uae/', desc: 'Who keeps the family home and how assets are split.' },
           ].map(link => (
@@ -367,6 +366,14 @@ const faqItems = [
   .container { max-width: 56rem; margin: 0 auto; }
   .content-section { margin-bottom: 3.5rem; }
   .content-section h2 { font-size: 1.5rem; font-weight: 800; color: #0a1628; margin-bottom: 0.75rem; }
+  .content-section h3 { font-size: 1.15rem; font-weight: 700; color: #0a1628; margin: 1.25rem 0 0.5rem; }
+  .content-section[id], h2[id], h3[id] { scroll-margin-top: 84px; }
+  .route-table-wrap { overflow-x: auto; margin: 1rem 0 0.5rem; border: 1px solid #e2e8f0; border-radius: 8px; }
+  .route-table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 0.95rem; }
+  .route-table th { background: #0a1628; color: #fff; text-align: left; padding: 0.7rem 0.85rem; }
+  .route-table td { padding: 0.7rem 0.85rem; border-top: 1px solid #e2e8f0; vertical-align: top; line-height: 1.55; }
+  .route-table a { color: #1d4ed8; text-decoration: underline; }
+  .table-source { font-size: 0.85rem; color: #64748b; margin-bottom: 1rem; }
   .content-section p { color: #445; line-height: 1.75; margin-bottom: 1rem; }
 
   .highlight-box { background: #f9f4e8; border: 1px solid #e8d89a; border-radius: 1rem; padding: 1.5rem; margin-bottom: 3rem; }

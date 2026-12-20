@@ -22,7 +22,7 @@ const faqItems = [
   {
     question: "What financial rights does a wife have after divorce in UAE?",
     answer:
-      "A Muslim wife is entitled to: unpaid mahr (dowry), which falls due on irrevocable separation (Article 46 of Federal Decree-Law No. 41 of 2024); the right to live in the marital home during the iddah, plus iddah maintenance after a revocable divorce, or after an irrevocable one only if she is pregnant (Article 101); child support if she has custody; and mutaa where Article 102 applies. Under the 2022 civil law for non-Muslims there is no automatic 50/50 split of assets.",
+      "A Muslim wife is entitled to: unpaid mahr (dowry), which falls due on irrevocable separation (Article 46 of Federal Decree-Law No. 41 of 2024); the right to live in the marital home during the iddah, plus iddah maintenance after a revocable divorce, or after an irrevocable one only if she is pregnant (Article 101); maintenance for the children, which is a separate claim (Article 106); and mutaa where Article 102 applies. Under the 2022 civil law there is no automatic 50/50 split of assets, and alimony is decided on application after the divorce judgment (Article 9 of Federal Decree-Law No. 41 of 2022).",
   },
   {
     question: "How long does a husband pay alimony in UAE?",
@@ -32,7 +32,7 @@ const faqItems = [
   {
     question: "Can a wife stay in the marital home after divorce in UAE?",
     answer:
-      "During the iddah, yes, in every type of divorce: she may live in the marital home, or in a suitable home if it is unsuitable (Article 101 of Federal Decree-Law No. 41 of 2024). After the iddah, a wife with child custody is entitled to suitable housing for herself and the children during the custody period, and the court can order the husband to provide or pay for accommodation. After custody ends, that housing entitlement also ends.",
+      "During the iddah, yes, in every type of divorce: she may live in the marital home, or in a suitable home if it is unsuitable (Article 101 of Federal Decree-Law No. 41 of 2024). After the iddah the question is who pays for housing, not who owns the home: whoever owes the children's maintenance pays the rent of the custodian's residence, unless she owns a home she lives in or one is set aside for her (Article 119). None of this changes whose name is on the title deed or the lease.",
   },
   {
     question: "What is mutaa in UAE divorce?",
@@ -42,7 +42,7 @@ const faqItems = [
   {
     question: "Does a non-Muslim wife get half the assets in UAE divorce?",
     answer:
-      "Not automatically. Under Federal Decree-Law No. 41 of 2022 for non-Muslim expats there is no default 50/50 split; the court assesses each spouse's financial and non-financial contributions and any agreement between them. This applies unless a prenuptial agreement specifies otherwise.",
+      "Not automatically. Federal Decree-Law No. 41 of 2022 has no default 50/50 split of assets. After the divorce judgment a divorced woman can apply for alimony and add her other financial claims, and where the marriage contract does not settle them the judge decides on the factors listed in Article 9. Ownership of a particular asset is a separate question: see our property division guide.",
   },
 ];
 ---
@@ -60,19 +60,20 @@ const faqItems = [
         <Breadcrumb items={breadcrumbs} lang="en" />
         <h1 class="hero__h1">Wife's Rights After Divorce in UAE</h1>
         <p class="hero__sub">
-          If you are going through a divorce in the UAE, it is critical to understand your full
-          financial and legal entitlements. These rights differ significantly depending on whether
-          you are Muslim or non-Muslim, and the circumstances of the divorce.
+          A wife's rights after a UAE divorce are a set of separate claims: mahr, maintenance,
+          housing, the children's costs and property. Which ones apply depends on the law your case
+          runs under and on how the marriage ended. Use the checklist below to find your question
+          and the record to check first.
         </p>
         <ul class="hero__trust">
           <li>✓ Muslim &amp; non-Muslim rights</li>
           <li>✓ Alimony, mahr &amp; housing</li>
           <li>✓ 2022 civil law changes</li>
-          <li>✓ Free legal consultation</li>
+          <li>✓ No obligation to proceed</li>
         </ul>
       </div>
       <div class="hero__form">
-        <LeadForm lang="en" variant="hero" heading="Know Your Rights, Free Consultation" />
+        <LeadForm lang="en" variant="hero" heading="Know Your Rights, Request a Consultation" />
       </div>
     </div>
   </header>
@@ -82,36 +83,47 @@ const faqItems = [
     <!-- Quick summary -->
     <section class="section" aria-labelledby="summary-heading">
       <h2 id="summary-heading">Summary of Wife's Rights After Divorce in UAE</h2>
+      <p>
+        Each card gives the short answer, the record to check and where to read more. The article
+        numbers are from Federal Decree-Law No. 41 of 2024; the 2022 civil law has its own section
+        <a href="#nonmuslim-heading">further down</a>.
+      </p>
       <div class="rights-grid">
         <div class="right-card right-card--green">
           <span class="right-icon">💍</span>
           <h3>Mahr (Dowry)</h3>
           <p>Unpaid mahr, including any deferred part, falls due once the separation is irrevocable (Article 46). Divorced before intercourse or valid seclusion: half the named mahr (Article 47(3)).</p>
+          <p class="right-check"><strong>Check:</strong> the marriage contract and any payment receipts. <a href="#mahr-heading">Mahr, below</a> · <a href="/en/mahr-divorce-uae/">Mahr guide</a></p>
         </div>
         <div class="right-card right-card--blue">
           <span class="right-icon">🏠</span>
           <h3>Housing</h3>
-          <p>Every divorced wife may live in the marital home during the iddah (Article 101). After that, a wife with custody is entitled to suitable housing for herself and the children.</p>
+          <p>Every divorced wife may live in the marital home during the iddah (Article 101). After that, whoever owes the children's maintenance pays the custodian's rent, unless she owns her home (Article 119).</p>
+          <p class="right-check"><strong>Check:</strong> the title deed or lease, and any order about the home. <a href="#housing-heading">Housing, below</a></p>
         </div>
         <div class="right-card right-card--gold">
           <span class="right-icon">💰</span>
           <h3>Iddah Maintenance</h3>
           <p>Owed for the iddah after a revocable divorce; after an irrevocable one only if she is pregnant; none after khula (Article 101).</p>
+          <p class="right-check"><strong>Check:</strong> the divorce document, which shows the type of divorce. <a href="/en/alimony-uae/">Alimony guide</a></p>
         </div>
         <div class="right-card right-card--purple">
           <span class="right-icon">👶</span>
           <h3>Child Support</h3>
-          <p>The father pays child support (nafaqat al-awlad) covering food, education, medical care, and housing.</p>
+          <p>The father maintains a child who has no money of their own; a solvent mother pays only if he is missing or unable (Article 106). It covers food, clothing, housing, medical treatment and education (Article 95).</p>
+          <p class="right-check"><strong>Check:</strong> invoices and receipts for the children's costs. <a href="/en/child-support-uae/">Child support guide</a></p>
         </div>
         <div class="right-card right-card--teal">
           <span class="right-icon">🎁</span>
           <h3>Mutaa</h3>
           <p>Compensation of up to one year's maintenance where the husband divorced her by his own will, without her request or cause (Article 102).</p>
+          <p class="right-check"><strong>Check:</strong> who ended the marriage and how, as recorded in the divorce document. <a href="#alimony-heading">Maintenance, below</a></p>
         </div>
         <div class="right-card right-card--orange">
           <span class="right-icon">⚖️</span>
-          <h3>Asset Division (Non-Muslims)</h3>
-          <p>There is no automatic 50/50 split under the 2022 law. Assets are dealt with case by case.</p>
+          <h3>Property and Assets</h3>
+          <p>Each spouse owns their own property (Article 51). There is no automatic 50/50 split under either federal law. A spouse who helped develop the other's property can claim a share.</p>
+          <p class="right-check"><strong>Check:</strong> whose name is on the title, account or contract. <a href="/en/property-division-divorce-uae/">Property division guide</a></p>
         </div>
       </div>
     </section>
@@ -126,14 +138,14 @@ const faqItems = [
 
     <!-- Mahr -->
     <section class="section" aria-labelledby="mahr-heading">
-      <h2 id="mahr-heading">Mahr (Dowry), Your Most Important Financial Right</h2>
+      <h2 id="mahr-heading">Mahr (Dowry): What the Marriage Contract Promises</h2>
       <p>
-        Mahr is the mandatory gift specified in the Islamic marriage contract, payable by the husband
-        to the wife. It consists of two parts:
+        Mahr is the property the husband pays the wife under the marriage contract, and it belongs to
+        her (Article 45 of Federal Decree-Law No. 41 of 2024). A contract can split it into two parts:
       </p>
       <ul class="list">
         <li><strong>Prompt mahr (muqaddam):</strong> Paid at the time of marriage contract</li>
-        <li><strong>Deferred mahr (muakhar):</strong> Agreed to be paid upon divorce or death</li>
+        <li><strong>Deferred mahr (muakhar):</strong> Payable at the time or on the condition the contract names, and in all cases on irrevocable separation or the death of either spouse (Article 46)</li>
       </ul>
       <p>
         Any unpaid mahr, including the deferred part, becomes due once the separation is
@@ -141,8 +153,8 @@ const faqItems = [
         without a take back (Article 46 of Federal Decree-Law No. 41 of 2024). If the divorce came
         before intercourse or valid seclusion, she is entitled to half the named mahr (Article 47(3)).
         The wife has the right to pursue this through the Personal Status Court if the husband
-        refuses to pay. The mahr amount is specified in the marriage contract and forms part of the
-        divorce financial settlement.
+        refuses to pay. Our <a href="/en/mahr-divorce-uae/">mahr guide</a> covers proof, disputes
+        over the amount and how a claim is made.
       </p>
       <p>
         <strong>Important:</strong> If the wife initiates khul'a (wife-initiated divorce), the mahr is
@@ -171,89 +183,121 @@ const faqItems = [
         <li>Medical expenses</li>
       </ul>
 
-      <h3>Extended Alimony</h3>
+      <h3>After the Iddah</h3>
       <p>
-        Under UAE Islamic personal status law, the wife's right to maintenance from her ex-husband
-        generally ends with the iddah. The main payment beyond it is mut'a: where the husband
+        Under Federal Decree-Law No. 41 of 2024, the maintenance in Article 101 is tied to the iddah. The main payment beyond it is mut'a: where the husband
         divorced a consummated wife by his own will, without her request or cause, the court can
         award compensation according to his means, up to one year's maintenance for women of her
         standing (Article 102).
       </p>
       <p>
-        Under the 2022 civil law for non-Muslim expats, the court can award alimony on application
+        Under the 2022 civil law, the court can award alimony on application
         after the divorce judgment, weighing factors listed in Article 9 of Federal Decree-Law No. 41
         of 2022, such as the years of marriage, the wife's age, each spouse's finances, the husband's
-        fault and any harm.
+        fault and any harm. That alimony lapses if she remarries or if her custody of the children ends.
+        For temporary support, amounts and enforcement, see our
+        <a href="/en/alimony-uae/">alimony guide</a>.
       </p>
 
       <h3>Child Support, Separate From Alimony</h3>
       <p>
-        Child support (nafaqa) is separate from the wife's alimony. The father is obligated to pay
-        child support regardless of who has custody. This includes:
+        Child support (nafaqa) is separate from the wife's own maintenance. Under Article 106 the
+        father maintains a child who has no money of their own, whoever the child lives with; a
+        solvent mother pays only if he is missing or unable to provide. Maintenance covers food,
+        clothing, housing, medical treatment and education according to custom (Article 95). Keep
+        the children's invoices apart from your own expenses, and see our
+        <a href="/en/child-support-uae/">child support guide</a> for how a claim is made.
       </p>
-      <ul class="list">
-        <li>Education fees and school supplies</li>
-        <li>Medical and healthcare costs</li>
-        <li>Food and clothing for the children</li>
-        <li>Housing for the custodial parent</li>
-      </ul>
 
       <div class="cta-inline">
         <p>Not sure what you're entitled to?</p>
-        <a href="#contact" class="btn btn--primary">Get Free Legal Advice</a>
+        <a href="#contact" class="btn btn--primary">Request a Consultation</a>
       </div>
     </section>
 
     <!-- Housing Rights -->
     <section class="section" aria-labelledby="housing-heading">
       <h2 id="housing-heading">Housing Rights After Divorce</h2>
+      <h3 id="home-in-spouse-name">Can I stay in the home if it is in my spouse's name?</h3>
       <p>
-        During the iddah, every divorced wife may live in the marital home, or in a suitable home if
-        it is unsuitable (Article 101 of Federal Decree-Law No. 41 of 2024). After the iddah, a
-        divorced wife who has custody of the children is entitled to suitable housing, either within
-        the marital home or in alternative accommodation provided or paid for by the father.
+        There are three separate questions. Who owns the home? Who can live there now? Who is
+        expected to pay for housing? Check the title deed or lease, any agreement about living
+        arrangements and the exact wording of any court order.
       </p>
+      <div class="q-wrap" tabindex="0" role="region" aria-label="Three questions about the home">
+        <table class="q-table">
+          <thead>
+            <tr><th>Question</th><th>What Federal Decree-Law No. 41 of 2024 says</th><th>Record to check</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Who owns it?</td>
+              <td>Each spouse has separate property. A spouse who took part in developing property or building a house can claim their share from the other (Article 51). The law does not fix what that share is.</td>
+              <td>Title deed, sale contract, proof of what each of you paid</td>
+            </tr>
+            <tr>
+              <td>Who can live there now?</td>
+              <td>During the iddah the wife may live in the marital home, or in a suitable home if it is unsuitable (Article 101).</td>
+              <td>The divorce document and its date; any order about the home</td>
+            </tr>
+            <tr>
+              <td>Who pays for housing?</td>
+              <td>Whoever owes the child's maintenance pays the rent of the custodian's residence, unless she owns a home she lives in or one is set aside for her (Article 119).</td>
+              <td>Lease, rent receipts, the maintenance order</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        The post-iddah housing right is tied to custody. Under the 2024 law custody runs until the
-        child is 18 (Article 123), and from 15 a child may choose which parent to live with unless
-        the child's interest requires otherwise (Article 122). When custody ends or moves to the
-        father, the custodial housing entitlement ends.
+        A right to live in a home or to have rent paid does not transfer ownership, and having paid
+        towards a home does not by itself create a fixed share. The rent duty in Article 119 follows
+        the child's custody, which runs to 18 (Article 123); from 15 a child may choose which parent
+        to live with unless the child's interest requires otherwise (Article 122).
+      </p>
+      <div class="example-box">
+        <p><strong>Example (fictional).</strong> A family stays in a rented flat after the divorce, and the lease is in the husband's name only. Two documents answer two different questions. The lease, and any order about the home, deal with who may occupy the flat. The maintenance order deals with who pays the rent. Read each for what it actually says before assuming one settles the other.</p>
+      </div>
+      <p>
+        Ownership disputes, sales and buy-outs are covered in our guide to
+        <a href="/en/property-division-divorce-uae/">property division in a UAE divorce</a>. In Abu
+        Dhabi Civil Family Court cases, housing support is dealt with separately in the 2022
+        Regulation under Abu Dhabi Law No. 14 of 2021 (Articles 19 and 20).
       </p>
 
       <div class="info-box">
         <h3>Important: Visa Status After Divorce</h3>
         <p>
-          If you were on your spouse's visa, you have only a <strong>limited grace period</strong>
-          after the divorce is finalised to change your visa status; check the current period with
-          the immigration authority. You can apply for:
+          If your residence permit was sponsored by your husband, check your position early. The UAE
+          Government portal's <a href="https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/general-provisions-for-the-residence-visa" rel="noopener" target="_blank">residence visa page</a> (read on 20 December 2026) says:
         </p>
         <ul>
-          <li>Employment visa (if you have or find a job)</li>
-          <li>Investor visa</li>
-          <li>1-year divorce/custody visa (if you have children in UAE)</li>
+          <li>A woman living in the UAE on her husband's visa who is divorced is granted a one-year extension of her residence visa, starting on the date of the divorce. It can be renewed one time only and needs no substitute sponsor.</li>
+          <li>The extension covers her children if they were on their father's visa when the parents divorced, and the visas must have been valid at that time.</li>
+          <li>After a residence permit is cancelled or expires, residents get a grace period of up to 6 months, depending on the resident category. It is not the same for everyone.</li>
+          <li>Other routes are a permit through your own employment or another category you qualify for.</li>
         </ul>
-        <p>Our full guide on <a href="/en/divorce-employer-visa-uae/">UAE residency and divorce</a> covers
-        the grace period, the residence options for divorced women, and your visa position during active
-        proceedings. Speak to a lawyer immediately to protect your residency status.</p>
+        <p>Conditions and fees are set by ICP and, in Dubai, GDRFA, and they change, so confirm with the
+        authority before you rely on them. Our guide on <a href="/en/visa-after-divorce-uae/">your visa after divorce</a>
+        covers the options in detail.</p>
       </div>
     </section>
 
     <!-- Non-Muslim specific -->
     <section class="section" aria-labelledby="nonmuslim-heading">
-      <h2 id="nonmuslim-heading">Rights for Non-Muslim Wives (2022 Civil Law)</h2>
+      <h2 id="nonmuslim-heading">Rights Under the 2022 Civil Law</h2>
       <p>
-        The 2022 UAE Personal Status Law for non-Muslims introduced significantly stronger financial
-        protections for wives compared to the Islamic law framework:
+        Federal Decree-Law No. 41 of 2022 on civil personal status works differently from the 2024
+        law. It has no mahr or iddah rules, and money after divorce is decided on application:
       </p>
 
       <div class="two-col">
         <div class="info-box info-box--blue">
-          <h3>Asset Division Based on Contributions</h3>
-          <p>There is no automatic 50/50 split. Each spouse generally keeps what is held in their own name, and the court weighs each spouse's financial and non-financial contributions (including raising the children and running the home), the length of the marriage and the children's needs. A wife who paid towards assets held in her husband's name can ask the court to take that into account.</p>
+          <h3>Alimony and Financial Claims on Application</h3>
+          <p>There is no automatic 50/50 split. After the divorce judgment a divorced woman can apply for alimony and add her other financial claims. Where the marriage contract does not settle them, the judge decides on the factors in Article 9: the years of marriage, her age, each spouse's finances as reported by an accounting expert, the husband's part in the divorce and any harm.</p>
         </div>
         <div class="info-box info-box--gold">
           <h3>No-Fault Divorce</h3>
-          <p>Either spouse can initiate divorce without proving harm or fault. The wife does not need to return any dowry (as there is no mahr requirement under civil law). The divorce proceeds on equal terms.</p>
+          <p>Either spouse can ask the court for a divorce without giving a reason (Article 7). The civil law has no mahr rules, so nothing is returned as the price of the divorce.</p>
         </div>
       </div>
 
@@ -312,8 +356,8 @@ const faqItems = [
     <FAQSection items={faqItems} lang="en" />
 
     <section class="section section--cta" aria-labelledby="bottom-cta-heading" id="contact">
-      <h2 id="bottom-cta-heading">Protect Your Rights, Free Legal Consultation</h2>
-      <p>Speak to a qualified divorce lawyer within 24 hours. Completely confidential. English and Arabic support.</p>
+      <h2 id="bottom-cta-heading">Protect Your Rights, Request a Consultation</h2>
+      <p>Send your enquiry in English or Arabic. It comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.</p>
       <LeadForm lang="en" variant="inline" />
     </section>
 
@@ -332,6 +376,16 @@ const faqItems = [
 </BaseLayout>
 
 <style>
+  h2[id], h3[id] { scroll-margin-top: 90px; }
+  .right-check { margin-top: 10px; font-size: 0.88rem; line-height: 1.6; }
+  .right-check a { display: inline-block; padding: 3px 0; text-decoration: underline; }
+  .q-wrap { overflow-x: auto; margin: 18px 0; border: 1.5px solid #e5e7eb; border-radius: 12px; }
+  .q-table { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 0.95rem; }
+  .q-table th, .q-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top; line-height: 1.5; }
+  .q-table th { background: #f8faff; font-weight: 700; }
+  .q-table tr:last-child td { border-bottom: 0; }
+  .example-box { background: #f8faff; border-left: 4px solid #2563eb; border-radius: 8px; padding: 16px 18px; margin: 18px 0; }
+  .example-box p { margin: 0; }
   .article-img { width: 100%; height: 320px; object-fit: cover; border-radius: 12px; margin-bottom: 2rem; display: block; }
   .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
   .hero { background: linear-gradient(rgba(10,22,40,0.68), rgba(10,22,40,0.68)), url('/images/hero-dubai-office.webp') center/cover no-repeat; color: #fff; padding: 80px 0 60px; }

@@ -196,10 +196,22 @@ const sourcesHtml = sourceKeys.length
       })
       .join('')}</ol></section>`
   : '';
-const pageHtml =
+const mergedHtml =
   sourcesHtml && bodyHtml.includes('</main>')
     ? bodyHtml.replace(/<\/main>(?![\s\S]*<\/main>)/, `${sourcesHtml}</main>`)
     : bodyHtml;
+
+// A page can carry more than one enquiry form, and some pages wrap a form in their
+// own id="contact" section. Keep the first occurrence of each id so #contact links
+// still land where they did, and number the rest (contact-2, leadForm-2, ...).
+const uniqueIds = (html, id) => {
+  let seen = 0;
+  return html.replace(new RegExp(`\\sid="${id}"`, 'g'), () => {
+    seen += 1;
+    return seen === 1 ? ` id="${id}"` : ` id="${id}-${seen}"`;
+  });
+};
+const pageHtml = ['contact', 'leadForm'].reduce(uniqueIds, mergedHtml);
 ---
 
 <!doctype html>
@@ -294,7 +306,7 @@ const pageHtml =
   </head>
 
   <body>
-    <Header lang={lang} hreflang={hreflang} />
+    <Header lang={lang} hreflang={hreflang} ctaHref={pageHtml.includes('id="contact"') ? '#contact' : `/${lang}/#contact`} />
 
     <!-- Sticky WhatsApp CTA (visible without scrolling) -->
     <a
@@ -313,6 +325,8 @@ const pageHtml =
     <Fragment set:html={pageHtml} />
 
     <Footer lang={lang} />
+    <!-- Keeps the end of the page clear of the WhatsApp bar on small screens -->
+    <div class="whatsapp-spacer" aria-hidden="true"></div>
 
     <style is:global>
       .site-sources {
@@ -336,6 +350,13 @@ const pageHtml =
         color: #4b5563;
       }
       .site-sources a { color: #2563eb; text-decoration: underline; }
+      /* Keep a focused field or a scrolled-to target clear of the WhatsApp bar, and take the bar
+         away while someone is typing in the enquiry form or has the menu open. */
+      @media (max-width: 1359px) {
+        html { scroll-padding-bottom: 60px; }
+        body:has(.lead-form input:focus, .lead-form select:focus, .lead-form textarea:focus) .whatsapp-sticky,
+        body:has(.mobile-menu.is-open) .whatsapp-sticky { display: none; }
+      }
     </style>
 
     <style>
@@ -361,9 +382,33 @@ const pageHtml =
         right: auto;
         left: 24px;
       }
+      .whatsapp-spacer { display: none; }
       .whatsapp-sticky:hover {
         transform: translateY(-2px);
         box-shadow: 0 6px 24px rgba(37,211,102,0.5);
+      }
+      /* Up to 1359px the widest page content reaches the screen edge, so a floating button sits on
+         the last column of full-width tables. There the button is a slim bar along the bottom
+         edge, and the page reserves room for it. */
+      @media (max-width: 1359px) {
+        .whatsapp-sticky,
+        [dir="rtl"] .whatsapp-sticky {
+          left: 0;
+          right: 0;
+          bottom: 0;
+          justify-content: center;
+          border-radius: 0;
+          padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+          box-shadow: 0 -2px 12px rgba(0,0,0,0.12);
+        }
+        .whatsapp-sticky svg { width: 22px; height: 22px; }
+        .whatsapp-spacer { display: block; height: calc(44px + env(safe-area-inset-bottom, 0px)); background: #0a1628; }
+        .whatsapp-sticky:hover { transform: none; box-shadow: 0 -2px 12px rgba(0,0,0,0.12); }
+      }
+      /* Mid-size desktops: icon only, so the button stays in the page margin. The link keeps
+         its aria-label. */
+      @media (min-width: 1360px) and (max-width: 1599px) {
+        .whatsapp-sticky { font-size: 0; gap: 0; padding: 14px; border-radius: 50%; }
       }
     </style>
   </body>

@@ -4,9 +4,9 @@ import LeadForm from '../../components/ui/LeadForm.astro';
 import FAQSection from '../../components/ui/FAQSection.astro';
 import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
-const title = 'Personal Status Court Dubai (Family Court): Location, Hours';
+const title = 'Personal Status Court Dubai (Family Court): Phone, Location, Hours';
 const description =
-  'Where Dubai’s Personal Status Court (the family court) is, opening hours, phone and WhatsApp, what it handles and how to file a case, per Dubai Courts.';
+  'Dubai family court contact number, Al Garhoud address and opening hours as Dubai Courts lists them, plus the official case lookup and where to start a new case.';
 
 const canonical = 'https://divorceu.ae/en/family-court-dubai/';
 
@@ -54,7 +54,7 @@ const faqItems = [
   {
     question: 'Can I file and attend a Dubai family case online?',
     answer:
-      'Largely, yes. Dubai Courts lists its website and the Al Adheed centres as channels for personal status claims, and individuals sign in with UAE PASS (check the current sign-in options on the Dubai Courts website).The Civil Procedure Code (Federal Decree-Law No. 42 of 2022) treats registration, service, hearings, judgments and appeals done wholly or partly remotely as valid (Article 330), and any party may ask at a hearing for the trial to be held in person (Article 333). The court decides how each step runs.',
+      'Largely, yes. Dubai Courts lists its website and the Al Adheed centres as channels for personal status claims, and individuals sign in with UAE PASS (check the current sign-in options on the Dubai Courts website). The Civil Procedure Code (Federal Decree-Law No. 42 of 2022) treats registration, service, hearings, judgments and appeals done wholly or partly remotely as valid (Article 330), and any party may ask at a hearing for the trial to be held in person (Article 333). The court decides how each step runs.',
   },
   {
     question: 'What documents do I need for a case at Dubai Personal Status Court?',
@@ -81,7 +81,7 @@ const faqItems = [
   lang="en"
   dir="ltr"
   hreflang={hreflang}
-  lastmod="2026-11-13"
+  lastmod="2026-12-20"
 >
   <main>
     <header class="hero">
@@ -89,15 +89,22 @@ const faqItems = [
         <div class="hero__content">
           <Breadcrumb items={breadcrumbItems} lang="en" />
           <h1 class="hero__h1">
-            Dubai Personal Status Court (Family Court): Location, Hours and How to File
+            Dubai Personal Status Court (Family Court): Contact Number, Location and Hours
           </h1>
-          <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated November 2026</p>
+          <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated December 2026</p>
+          <div class="gov-actions" aria-label="Dubai Courts official contact options">
+            <p class="gov-actions__label">Dubai Courts (government)</p>
+            <a class="gov-btn" href="tel:+97143347777">Call Dubai Courts: 04 334 7777</a>
+            <a class="gov-btn gov-btn--ghost" href="https://www.dc.gov.ae/PublicServices/ContactUs.aspx?lang=en" target="_blank" rel="noopener noreferrer">Official contact page</a>
+            <a class="gov-btn gov-btn--ghost" href="#location-heading">Address and hours</a>
+          </div>
           <p class="hero__sub">
-            In Dubai, the "family court" is the <strong>Personal Status Court</strong>
-            (محكمة الأحوال الشخصية), part of Dubai Courts. It sits in Al Garhoud, Deira, not in the
-            main Dubai Courts building. Below: the address, hours and contact numbers as Dubai Courts
-            lists them, what the court handles for Muslims and non-Muslims, how to file, what to bring
-            and how appeals work.
+            Looking for Dubai’s family court? Its official name is the <strong>Personal Status
+            Court</strong> (محكمة الأحوال الشخصية), part of Dubai Courts, and it sits in Al Garhoud,
+            Deira, not in the main Dubai Courts building. Start with the contact details below. For an
+            existing case, check the location on your notice before travelling. For a new divorce
+            application, use the <a href="/en/how-to-file-for-divorce-in-dubai/">filing guide</a> to
+            check which service you need.
           </p>
           <ul class="hero__trust">
             <li>✓ Address and hours from Dubai Courts</li>
@@ -107,7 +114,7 @@ const faqItems = [
           </ul>
         </div>
         <div class="hero__form">
-          <LeadForm lang="en" variant="hero" heading="Free Legal Consultation" />
+          <LeadForm lang="en" variant="hero" heading="Request a Consultation" />
         </div>
       </div>
     </header>
@@ -121,12 +128,13 @@ const faqItems = [
           The Dubai Personal Status Court shares its address with the Inheritance Court:
           <strong>Deira, Al Garhoud Area, Street 5, next to the RTA main building</strong>
           (Makani 3427491952). Dubai Courts lists its hours as <strong>Monday to Thursday, 8:00am to
-          3:00pm, and Friday, 8:00am to 11:30am</strong>. For questions, call or WhatsApp Dubai Courts on
-          <strong>+971 4 334 7777</strong> or email info@dc.gov.ae.
+          3:00pm, and Friday, 8:00am to 11:30am</strong>. Dubai Courts publishes these details on its
+          <a href="https://www.dc.gov.ae/PublicServices/ContactUs.aspx?lang=en" target="_blank" rel="noopener noreferrer">contact page</a>,
+          which also shows the court on a map.
         </p>
 
         <div class="summary-box">
-          <h3>Contact Details at a Glance</h3>
+          <h3>Address and Hours at a Glance</h3>
           <div class="summary-grid">
             <div class="summary-item">
               <span class="label">Address</span>
@@ -141,21 +149,17 @@ const faqItems = [
               <span class="value">Mon to Thu 8:00am to 3:00pm; Fri 8:00am to 11:30am</span>
             </div>
             <div class="summary-item">
-              <span class="label">Call centre and WhatsApp</span>
-              <span class="value">+971 4 334 7777</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Email</span>
-              <span class="value">info@dc.gov.ae</span>
-            </div>
-            <div class="summary-item">
-              <span class="label">Al Adheed service centres</span>
-              <span class="value">600 523 433</span>
+              <span class="label">Ramadan hours</span>
+              <span class="value">Mon to Thu 9:00am to 2:00pm; Fri 9:00am to 11:30am</span>
             </div>
           </div>
         </div>
 
-        <p style="margin-top: 24px;">
+        <h3 id="building-heading">Which Building Should I Visit?</h3>
+        <p>
+          If you have a hearing or appointment, go to the address on your notice. If you are registering
+          a new claim or paying a fee in person, Dubai Courts lists the Al Adheed service centres for
+          that, and its website for doing it online, so you may not need to visit the court at all.
           Two other Dubai Courts sites matter in family cases. The <strong>main Dubai Courts
           building</strong> is in Bur Dubai, Umm Hurair 2, Riyadh Street, next to Al Maktoum Bridge
           (Makani 3089993465). Many older guides give it as the family court address, but Dubai Courts
@@ -203,10 +207,80 @@ const faqItems = [
         <div class="callout">
           <strong>Check before you go.</strong> These details come from the Dubai Courts contact page
           (last updated 28 February 2026). The courts are closed at weekends and on public holidays, and
-          hours can change, especially in Ramadan and around public holidays, so call +971 4 334 7777 or
-          use the instant chat on the Dubai Courts website before you travel. Many steps, including
-          registering a claim, can be done online instead (see below).
+          hours can change, especially in Ramadan and around public holidays, so call
+          <a href="tel:+97143347777">+971 4 334 7777</a> or use the instant chat on the Dubai Courts
+          website before you travel. Many steps, including registering a claim, can be done online
+          instead (see below).
         </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" aria-labelledby="contact-courts-heading">
+        <h2 id="contact-courts-heading">How Do I Contact Dubai Courts?</h2>
+        <p>
+          The Dubai Courts contact page gives no separate phone line for the Personal Status Court. The number below
+          is the general Dubai Courts call centre, which answers questions about every court, so have
+          your case number ready if you have one.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-list__label">Dubai Courts call centre (all courts)</span>
+            <a href="tel:+97143347777">+971 4 334 7777</a>
+          </li>
+          <li>
+            <span class="contact-list__label">WhatsApp, Dubai Courts</span>
+            <span>The same number, +971 4 334 7777</span>
+          </li>
+          <li>
+            <span class="contact-list__label">Al Adheed service centres (registering a claim, paying fees)</span>
+            <a href="tel:600523433">600 523 433</a>
+          </li>
+          <li>
+            <span class="contact-list__label">Email</span>
+            <a href="mailto:info@dc.gov.ae">info@dc.gov.ae</a>
+          </li>
+          <li>
+            <span class="contact-list__label">Instant chat and all office locations</span>
+            <a href="https://www.dc.gov.ae/PublicServices/ContactUs.aspx?lang=en" target="_blank" rel="noopener noreferrer">Dubai Courts contact page</a>
+          </li>
+        </ul>
+        <p class="private-note">
+          <strong>These are government contacts, not ours.</strong> Divorce UAE is a private referral
+          service. The WhatsApp button and enquiry form on this page reach Divorce UAE, not the court,
+          and we cannot see or update your court file.
+        </p>
+      </section>
+
+      <!-- NEW OR EXISTING CASE -->
+      <section class="section" aria-labelledby="newcase-heading">
+        <h2 id="newcase-heading">Are You Filing a New Case or Checking an Existing One?</h2>
+        <div class="compare-grid">
+          <div class="compare-card">
+            <h3>I already have a case</h3>
+            <p>
+              Dubai Courts runs a public
+              <a href="https://www.dc.gov.ae/PublicServices/CaseInquiryByCategories.aspx?lang=en" target="_blank" rel="noopener noreferrer">case inquiry service</a>
+              where you can look a case up by its number. For a hearing, follow the place and time on
+              your notice. If the notice is unclear, ask the call centre before you travel.
+            </p>
+          </div>
+          <div class="compare-card">
+            <h3>I want to start a new case</h3>
+            <p>
+              You do not have to start at the court counter. Dubai Courts lists its website and the Al
+              Adheed centres as the channels for registering a claim, and many family matters go to
+              Family Conciliation first. Our guide on
+              <a href="/en/how-to-file-for-divorce-in-dubai/">how to file for divorce in Dubai</a>
+              sets out which service to use, the papers to prepare and what happens after you submit.
+              The full list of services is in the
+              <a href="https://www.dc.gov.ae/PublicServices/ServicesDirectory.aspx" target="_blank" rel="noopener noreferrer">Dubai Courts services directory</a>.
+            </p>
+          </div>
+        </div>
+        <p>
+          <strong>Looking for Sharjah?</strong> Sharjah has its own courts and its own judiciary. See our
+          guide to the <a href="/en/divorce-lawyer-sharjah/">Sharjah family court and divorce lawyers</a>.
+        </p>
       </section>
 
       <!-- WHAT THE COURT HANDLES -->
@@ -532,7 +606,10 @@ const faqItems = [
           </table>
         </div>
         <p class="table-note">
-          Fees change from time to time; confirm the current amount when you register. Translation,
+          AED 100 per application, capped at AED 2,000, is the general personal status fee (Article 28 and
+          Schedule 2, entry 1, of Dubai Law No. 21 of 2015). The other rows are separate charges. Alimony
+          appeals carry no fee, and a committee can defer or waive court fees for people who cannot pay.
+          The schedule can be amended, so confirm the current amount when you register. Translation,
           legalisation and lawyer fees are separate.
         </p>
         <p>
@@ -728,8 +805,8 @@ const faqItems = [
         </p>
 
         <div class="cta-inline">
-          <p>Ask to be matched with a UAE-licensed family lawyer.</p>
-          <a href="#contact" class="btn btn--primary">Free Legal Consultation</a>
+          <p>Ask to be put in touch with a family lawyer.</p>
+          <a href="#contact" class="btn btn--primary">Request a Consultation</a>
         </div>
       </section>
 
@@ -869,8 +946,8 @@ const faqItems = [
       <section class="section section--cta" id="contact" aria-labelledby="cta-heading">
         <h2 id="cta-heading">Need Help With Dubai Personal Status Court?</h2>
         <p>
-          Ask to be matched with a UAE-licensed family lawyer for a free initial consultation, in English
-          or Arabic. Divorce UAE is a referral service, not a law firm, and does not handle court files.
+          Send your enquiry in English or Arabic. It comes to DivorceU and may be passed to a family law firm
+          in our network so that a lawyer can contact you. Divorce UAE is a referral service, not a law firm, and does not handle court files.
         </p>
         <LeadForm lang="en" variant="inline" />
       </section>
@@ -907,6 +984,25 @@ const faqItems = [
   .hero__sub { font-size: 1.02rem; opacity: 0.9; margin-bottom: 24px; line-height: 1.7; }
   .hero__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.88rem; }
   .hero__trust li { opacity: 0.9; }
+  .hero__sub a { color: #fff; text-decoration: underline; }
+  .gov-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 24px; }
+  .gov-actions__label { flex-basis: 100%; margin: 0; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.85; }
+  .gov-btn {
+    display: inline-block; padding: 11px 18px; border-radius: 8px;
+    background: #fff; color: #1e3a5f; font-weight: 700; font-size: 0.95rem; text-decoration: none;
+    border: 1.5px solid #fff;
+  }
+  .gov-btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.6); }
+  .gov-btn:hover { opacity: 0.9; }
+  .contact-list { list-style: none; margin: 18px 0; padding: 0; border: 1.5px solid #e5e7eb; border-radius: 12px; }
+  .contact-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 14px 20px; border-bottom: 1px solid #e5e7eb; color: #374151; }
+  .contact-list li:last-child { border-bottom: none; }
+  .contact-list__label { color: #6b7280; font-size: 0.92rem; }
+  .contact-list a { font-weight: 700; overflow-wrap: anywhere; display: inline-block; padding: 10px 0; }
+  .contact-list li { align-items: center; }
+  .private-note { background: #fff8e6; border-left: 4px solid #c9a84c; padding: 14px 18px; border-radius: 0 8px 8px 0; font-size: 0.93rem; }
+  .compare-card p { margin-bottom: 0; }
+  h2[id], h3[id] { scroll-margin-top: 84px; }
 
   .section { padding: 56px 0; border-bottom: 1px solid #f3f4f6; }
   .section h2 { font-size: clamp(1.35rem, 2.8vw, 1.85rem); font-weight: 700; color: #1e3a5f; margin-bottom: 18px; }

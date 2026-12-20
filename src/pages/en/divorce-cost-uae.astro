@@ -4,9 +4,9 @@ import LeadForm from '../../components/ui/LeadForm.astro';
 import FAQSection from '../../components/ui/FAQSection.astro';
 import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
-const title = 'Divorce Cost in UAE 2026: Court Fees by Route, Dubai and Abu Dhabi';
+const title = 'How Much Does Divorce Cost in the UAE? Court & Legal Fees';
 const description =
-  'UAE divorce cost in 2026: official court fees by route (Dubai AED 100 per application, max AED 2,000; Abu Dhabi civil AED 5,000), lawyer fee drivers, DLD fees.';
+  'Plan a UAE divorce budget: official court fees (Abu Dhabi civil divorce AED 5,000), legal work, translation and document costs, and what a quote leaves out.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/divorce-cost-uae/',
@@ -21,7 +21,7 @@ const breadcrumbs = [
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Divorce Cost in UAE 2026: Court Fees by Route, Dubai and Abu Dhabi',
+  headline: 'How Much Does a Divorce Cost in the UAE? Court and Legal Fees (2026)',
   description:
     'What a divorce costs in the UAE in 2026: official Dubai Courts and Abu Dhabi Civil Family Court fees by route, what drives lawyer fees under the Legal Profession Law, translation and expert costs, and Dubai Land Department property-transfer fees.',
   author: {
@@ -36,27 +36,36 @@ const articleSchema = {
     url: 'https://divorceu.ae',
   },
   datePublished: '2025-01-15',
-  dateModified: '2026-10-12',
+  dateModified: '2026-12-19',
   mainEntityOfPage: 'https://divorceu.ae/en/divorce-cost-uae/',
   inLanguage: 'en',
 };
 
 const routeFees = [
-  { route: 'Dubai: Muslim divorce, agreed (including documenting a talaq)', fee: 'AED 100 per application, max AED 2,000', notes: 'Dubai Courts family-case fee, Schedule 2 of Dubai Law No. 21 of 2015. Federal Decree-Law No. 41 of 2024 applies; Family Guidance referral is at the judge’s discretion.' },
-  { route: 'Dubai: contested divorce (custody, alimony, property)', fee: 'AED 100 per application, max AED 2,000', notes: 'Same first-instance schedule. Appeal of a family judgment AED 100 (alimony appeals free), cassation AED 2,000. Expert reports are extra.' },
+  { route: 'Dubai: Muslim divorce, agreed (including documenting a talaq)', fee: 'Per application, up to a cap', notes: 'Dubai Courts family-case fee, Schedule 2 of Dubai Law No. 21 of 2015; the court shows the amount at registration. Federal Decree-Law No. 41 of 2024 applies; Family Guidance referral is at the judge’s discretion.' },
+  { route: 'Dubai: contested divorce (custody, alimony, property)', fee: 'Per application, up to a cap', notes: 'Same first-instance schedule. Appeals and cassation carry their own fees, and expert reports are extra.' },
   { route: 'Non-Muslim civil divorce (Federal Decree-Law No. 41 of 2022)', fee: 'Dubai: family schedule above', notes: 'No Family Guidance stage; judgment at the first hearing. Confirm the fee for a civil case at registration, and in other emirates check the competent court’s fee page before filing.' },
   { route: 'Abu Dhabi Civil Family Court (non-Muslims)', fee: 'AED 5,000', notes: 'Fixed civil divorce application fee, Article 13 of the 2022 Regulation under Abu Dhabi Law No. 14 of 2021. Proceedings can run in English.' },
   { route: 'Abu Dhabi: Muslim divorce (ADJD Personal Status Court)', fee: 'Shown at registration', notes: 'ADJD says fees depend on the case type and are shown before you complete registration; it lists alimony and family mediation and guidance cases as fee-exempt.' },
 ];
 
+const budgetItems = [
+  { item: 'Court fee', setBy: 'The court, by law', amount: 'Abu Dhabi Civil Family Court: AED 5,000. Dubai: per application, up to a cap', ask: 'Is the court fee inside your quote, or paid by you on top?', href: '#court-fees' },
+  { item: 'Lawyer’s work', setBy: 'Your written fee agreement', amount: 'Agreed fee; not set by law', ask: 'Which stages does the fee cover: drafting, hearings, appeal, enforcement?', href: '#lawyer-fees' },
+  { item: 'Certified Arabic translation', setBy: 'The translator', amount: 'Quote-based, per document', ask: 'Does the firm arrange translation, and is it billed separately?', href: '#court-fees' },
+  { item: 'Legalisation and attestation of foreign documents', setBy: 'Each authority', amount: 'Per-document official fees', ask: 'Who handles it, and is a handling charge added to the official fees?', href: '#court-fees' },
+  { item: 'Expert, valuation or welfare reports', setBy: 'The court, case by case', amount: 'Only if money or custody is disputed', ask: 'Are expert deposits included or passed on to you?', href: '#court-fees' },
+  { item: 'Court interpreter', setBy: 'The court', amount: 'ADJD: AED 100 per hour', ask: 'Only if you need one at a hearing.', href: '#court-fees' },
+  { item: 'Property transfer (Dubai Land Department)', setBy: 'DLD', amount: '0.125% as a gift between spouses, or 2% + 2% as a sale, plus fixed fees', ask: 'Only if a home changes hands. Paid to the DLD, not to the court.', href: '#property-transfer' },
+  { item: 'Private mediation', setBy: 'The mediator', amount: 'Optional', ask: 'Your choice; Family Guidance at court is a separate, official stage.', href: '' },
+];
+
 const courtFees = [
-  { item: 'Family case or application (Dubai Courts)', cost: 'AED 100 each, max AED 2,000', notes: 'Schedule 2, item 1 of Dubai Law No. 21 of 2015 (family affairs). The case is heard only once the fee is paid in full (Article 3).' },
-  { item: 'Appeal of a family judgment (Dubai)', cost: 'AED 100', notes: 'Schedule 3, item 5. Appeals of alimony judgments carry no fee (Article 8).' },
-  { item: 'Cassation appeal (Dubai)', cost: 'AED 2,000', notes: 'Flat fee for any cassation appeal (Article 32).' },
-  { item: 'Travel ban application or order on petition (Dubai family court)', cost: 'AED 100', notes: 'Schedule 2, items 20 and 22. A grievance against either costs AED 50.' },
-  { item: 'Enforcing a family judgment (Dubai)', cost: 'AED 50', notes: 'Schedule 4, item 10, except alimony judgments. Challenging enforcement costs AED 300.' },
+  { item: 'Family case or application (Dubai Courts)', cost: 'Per application, up to a cap', notes: 'Set by the family fee schedule of Dubai Law No. 21 of 2015. Dubai Courts shows the amount when you register, and the case goes ahead once it is paid.' },
+  { item: 'Appeal or cassation appeal (Dubai)', cost: 'Separate fee per stage', notes: 'Each stage has its own fee under the same law, and a deposit can be required for a cassation appeal. Appeals of alimony judgments carry no fee.' },
+  { item: 'Travel ban, order on petition or enforcement (Dubai family court)', cost: 'Separate fee per application', notes: 'Each interim application and each enforcement request is charged on its own. Enforcing an alimony judgment is exempt.' },
   { item: 'Civil divorce application (Abu Dhabi Civil Family Court)', cost: 'AED 5,000', notes: 'Article 13 of the 2022 Regulation. Post-divorce financial and custody applications are separate.' },
-  { item: 'Interim personal status order (ADJD)', cost: 'AED 100', notes: 'Alimony requests are exempt. A travel ban costs AED 400 (ADJD court FAQ).' },
+  { item: 'Interim personal status order (ADJD)', cost: 'AED 100', notes: 'Alimony requests are exempt. The same ADJD list shows AED 400 for a travel ban and does not say whether that is the family-case amount, so confirm it at registration (ADJD court FAQ).' },
   { item: 'Court interpreter (ADJD)', cost: 'AED 100 per hour', notes: 'Paid by SMS link before the hearing (ADJD court FAQ).' },
   { item: 'Certified Arabic translation of foreign documents', cost: 'Quote-based', notes: 'Needed in Arabic-language proceedings. Not required of you for English documents at the Abu Dhabi Civil Family Court (Article 44 of the 2022 Regulation).' },
   { item: 'Legalisation of a foreign marriage certificate', cost: 'Per-document official fees', notes: 'Authentication in the issuing country, UAE embassy legalisation there, then UAE Ministry of Foreign Affairs attestation. The UAE is not in the Apostille Convention.' },
@@ -76,7 +85,7 @@ const dldFees = [
 const faqItems = [
   {
     question: 'How much does it cost to file for divorce in Dubai?',
-    answer: 'The court fee is small. Under Schedule 2 of Dubai Law No. 21 of 2015 on judicial fees, Dubai Courts charge AED 100 per family case or application, capped at AED 2,000. Appealing a family judgment costs AED 100 (alimony appeals are free) and a cassation appeal costs AED 2,000. The large costs sit elsewhere: the lawyer, whose fee is agreed in a written contract, certified Arabic translation of foreign documents, and any expert reports. Check the current fee on the Dubai Courts service page before you pay, as the court shows the amount at registration.',
+    answer: 'The court fee is the small part of the bill. Dubai Courts charge family cases a fee per application, up to a cap, under the family fee schedule of Dubai Law No. 21 of 2015, with separate fees for an appeal, a cassation appeal and enforcement; appeals of alimony judgments carry no fee. Dubai Courts shows the exact amount when you register the case, so confirm it there. The large costs sit elsewhere: the lawyer, whose fee is agreed in a written contract, certified Arabic translation of foreign documents, any expert reports the court orders, and Dubai Land Department fees if a property changes hands.',
   },
   {
     question: 'How much does a divorce cost in Abu Dhabi?',
@@ -104,7 +113,7 @@ const faqItems = [
   },
   {
     question: 'What hidden costs should I budget for in a UAE divorce?',
-    answer: 'The usual surprises are: certified Arabic translation of foreign documents for Arabic-language courts; legalisation of a foreign marriage certificate (the UAE is not in the Apostille Convention, so it goes through the issuing country, the UAE embassy and the UAE Ministry of Foreign Affairs); court-appointed expert or welfare reports in disputed cases; court interpreters (AED 100 per hour at the ADJD); Dubai Land Department fees if a home changes hands; and enforcement if your former spouse does not comply (AED 50 per enforcement application in Dubai, plus lawyer time).',
+    answer: 'The usual surprises are: certified Arabic translation of foreign documents for Arabic-language courts; legalisation of a foreign marriage certificate (the UAE is not in the Apostille Convention, so it goes through the issuing country, the UAE embassy and the UAE Ministry of Foreign Affairs); court-appointed expert or welfare reports in disputed cases; court interpreters (AED 100 per hour at the ADJD); Dubai Land Department fees if a home changes hands; and enforcement if your former spouse does not comply (a separate court fee per application in Dubai, plus lawyer time).',
   },
 ];
 ---
@@ -116,16 +125,16 @@ const faqItems = [
   <section class="hero-section">
     <div class="container">
       <p class="overline">Cost Guide · UAE 2026</p>
-      <h1>Divorce Cost in UAE 2026: Court Fees by Route, Dubai and Abu Dhabi</h1>
-      <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated October 2026</p>
-      <p class="hero-sub">Official court fees for a UAE divorce are low (Dubai Courts charge AED 100 per family application, capped at AED 2,000, and the Abu Dhabi Civil Family Court charges AED 5,000 for a civil divorce), so what you really pay depends on the lawyer, translation, expert reports and, if a home changes hands, Dubai Land Department fees.</p>
+      <h1>How Much Does a Divorce Cost in the UAE? Court and Legal Fees (2026)</h1>
+      <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated December 2026</p>
+      <p class="hero-sub">Start with the court fee for your route: a fixed AED 5,000 at the Abu Dhabi Civil Family Court, or the Dubai Courts family schedule, which charges per application up to a cap. Add the legal work you plan to use, then any document costs. Before you add translation or other expenses, check whether your lawyer’s quote already covers them.</p>
       <div class="hero-meta">
-        <span>Updated: October 2026</span>
+        <span>Updated: December 2026</span>
         <span class="sep">·</span>
-        <span>Official fees checked against the Dubai fees law, the Abu Dhabi 2022 Regulation and DLD service pages</span>
+        <span>Abu Dhabi court fees and Dubai Land Department fees checked 19 December 2026</span>
       </div>
       <div class="hero-cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
-        <a href="#contact" style="display:inline-block;padding:13px 28px;background:#c9a84c;color:#fff;border-radius:8px;text-decoration:none;font-weight:700;">Request a Free Consultation</a>
+        <a href="#contact" style="display:inline-block;padding:13px 28px;background:#c9a84c;color:#fff;border-radius:8px;text-decoration:none;font-weight:700;">Request a Consultation</a>
         <a href="https://wa.me/971557344876?text=Hello%2C%20I%20need%20divorce%20legal%20advice%20in%20UAE" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:8px;padding:13px 28px;background:#25d366;color:#fff;border-radius:8px;text-decoration:none;font-weight:700;">Chat on WhatsApp</a>
       </div>
     </div>
@@ -136,8 +145,8 @@ const faqItems = [
 
       <!-- Answer-first: official fees by route -->
       <section class="summary-box" id="quick-answer">
-        <h2>How Much Does a Divorce Cost in the UAE? Official Court Fees by Route</h2>
-        <p class="summary-lead">A UAE divorce costs AED 100 per application in Dubai court fees (capped at AED 2,000) or a flat AED 5,000 at the Abu Dhabi Civil Family Court, plus whatever you agree with a lawyer, plus translation, experts and any property-transfer fees.</p>
+        <h2>Official Court Fees by Route</h2>
+        <p class="summary-lead">The court fee is the small, official part of a UAE divorce: a flat AED 5,000 at the Abu Dhabi Civil Family Court, or a per-application fee up to a cap under the Dubai Courts family schedule. On top come whatever you agree with a lawyer, translation, experts and any property-transfer fees.</p>
         <div class="table-wrapper">
           <table class="cost-table">
             <thead>
@@ -158,7 +167,43 @@ const faqItems = [
             </tbody>
           </table>
         </div>
-        <p class="summary-note-footer">Sources: Dubai Law No. 21 of 2015 on judicial fees (Dubai Legal Portal text), Abu Dhabi Regulation No. 8 of 2022 and the Abu Dhabi Judicial Department court FAQ. Courts can amend fees and show the amount before you pay, so confirm it at registration. Lawyer fees are not set by law and are covered <a href="#lawyer-fees">below</a>.</p>
+        <p class="summary-note-footer">Sources: Dubai Law No. 21 of 2015 on judicial fees (Dubai Legal Portal text), Abu Dhabi Regulation No. 8 of 2022 and the Abu Dhabi Judicial Department court FAQ. Courts can amend fees and show the amount before you pay, so confirm it at registration. How Dubai fees are set is in the <a href="#court-fees">fee table</a>. Lawyer fees are not set by law and are covered <a href="#lawyer-fees">below</a>.</p>
+      </section>
+
+      <section class="content-section" id="budget">
+        <h2>Your Divorce Budget, Item by Item</h2>
+        <p>No single figure covers a UAE divorce. The total is a short list of separate items, and only the first is fixed by law. Use the table to build your own budget, and use the last column when you read a lawyer’s quote, so you can see which items it covers and which it leaves to you.</p>
+        <div class="table-wrapper">
+          <table class="cost-table">
+            <thead>
+              <tr>
+                <th>Cost item</th>
+                <th>Who sets it</th>
+                <th>Amount</th>
+                <th>Check before you add it</th>
+              </tr>
+            </thead>
+            <tbody>
+              {budgetItems.map((row, i) => (
+                <tr class={i % 2 === 0 ? '' : 'row-alt'}>
+                  <td class="td-label">{row.href ? <a href={row.href}>{row.item}</a> : row.item}</td>
+                  <td class="td-notes">{row.setBy}</td>
+                  <td class="td-cost">{row.amount}</td>
+                  <td class="td-notes">{row.ask}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="table-note">Official amounts are sourced in the sections below. Lawyer fees are private and agreed in writing; to compare two quotes for the same work, see <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees in the UAE</a>.</p>
+        <nav class="jump-links" aria-label="On this page">
+          <a href="#court-fees">Court and document fees</a>
+          <a href="#lawyer-fees">Lawyer fees</a>
+          <a href="#abu-dhabi-cost">Abu Dhabi</a>
+          <a href="#property-transfer">Property transfer (DLD)</a>
+          <a href="#examples">Worked examples</a>
+          <a href="#contact">Ask a lawyer</a>
+        </nav>
       </section>
 
       <section class="content-section">
@@ -176,9 +221,9 @@ const faqItems = [
       />
 
       <!-- Court fees table -->
-      <section class="content-section">
+      <section class="content-section" id="court-fees">
         <h2>UAE Court &amp; Ancillary Fees: What You Pay Beyond the Lawyer</h2>
-        <p>Government court fees are set by each emirate’s fee legislation and are modest. The ancillary items around them, translation, legalisation, interpreters and expert reports, are where a disputed case gets expensive. The table below lists the official amounts we could verify for Dubai Courts and the Abu Dhabi Judicial Department (ADJD), and marks the items that are priced case by case.</p>
+        <p>Government court fees are set by each emirate’s fee legislation and are modest. The ancillary items around them, translation, legalisation, interpreters and expert reports, are where a disputed case gets expensive. The table below lists the amounts set out in the Dubai judicial fees law and published by the Abu Dhabi Judicial Department (ADJD), and marks the items that are priced case by case. Courts show the amount due before you pay.</p>
 
         <div class="table-wrapper">
           <table class="cost-table">
@@ -200,13 +245,13 @@ const faqItems = [
             </tbody>
           </table>
         </div>
-        <p class="table-note">Dubai figures: Dubai Law No. 21 of 2015 on Judicial Fees of the Dubai Courts. Under the federal Civil Procedure Code, a court fee must be paid within 3 business days of the payment notice or the registration is void (Article 47 of Federal Decree-Law No. 42 of 2022). Dubai also has a committee that can defer or waive fees for people who cannot pay, and victims of domestic violence can be exempted on a request from the Dubai Foundation for Women and Children (Articles 9 and 10 of the Dubai law).</p>
+        <p class="table-note">Dubai amounts are not listed here because the court shows the current fee for each application when you register. They are set by <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Law%20No.%20(21)%20of%202015%20Concerning%20Judicial%20Fees%20of%20the%20Dubai%20Courts.html" target="_blank" rel="noopener noreferrer">Dubai Law No. 21 of 2015 on Judicial Fees of the Dubai Courts</a>. Abu Dhabi amounts are from the <a href="https://www.adjd.gov.ae/EN/Pages/FAQs_.aspx" target="_blank" rel="noopener noreferrer">ADJD court FAQ</a> and the Civil Family Court regulation. Under the federal Civil Procedure Code, a court fee must be paid within 3 business days of the payment notice or the registration is void (Article 47 of Federal Decree-Law No. 42 of 2022). The Dubai law also provides for a committee that can defer or waive fees for people who cannot pay, and for exempting victims of domestic violence on a request from the Dubai Foundation for Women and Children.</p>
       </section>
 
       <!-- Lawyer fees: summary and hand-off -->
       <section class="content-section" id="lawyer-fees">
         <h2>Lawyer Fees: The Biggest Cost Variable</h2>
-        <p>The lawyer is usually the largest cost in a UAE divorce, and no fee schedule fixes it. The Legal Profession Law sets the ground rules instead: the fee contract must be in writing before the work starts (Article 46 of Federal Decree-Law No. 34 of 2022), fees may be agreed by the type of work or under the firm’s hourly system (Article 48), and the court that heard the case can reduce an agreed fee it finds exaggerated for the effort involved and the benefit to the client (Article 52). Article 47 lists what a fee should reflect:</p>
+        <p>The lawyer is usually the largest cost in a UAE divorce, and no fee schedule fixes it. The Legal Profession Law sets the ground rules instead: the fee contract must be in writing before the work starts (Article 46 of Federal Decree-Law No. 34 of 2022), fees may be agreed by the type of work or under the firm’s hourly system (Article 48), and the court that heard the case can, at the client’s request, reduce an agreed fee it finds excessive for the effort involved and the benefit to the client (Article 52). Article 47 lists what a fee should reflect:</p>
         <ul class="bullets">
           <li>the type and nature of the work, and the effort and skill it needs;</li>
           <li>the time the work is expected to take;</li>
@@ -214,7 +259,7 @@ const faqItems = [
           <li>the lawyer’s experience, standing and seniority, and the firm’s reputation;</li>
           <li>the firm’s own expenses for research and costs.</li>
         </ul>
-        <p>In divorce terms: an agreed settlement drafted and filed in one step costs far less than a case with custody, alimony or property claims running through several hearings, an appeal and cassation. For current indicative fee ranges, the fixed, per-hearing and hourly billing models and how to compare quotes, see our guide to <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees in the UAE</a>. What the first meeting costs, and when it is free, is covered in the guide to the <a href="/en/divorce-lawyer-consultation-fee-uae/">divorce lawyer consultation fee</a>. If the budget is tight, our page on <a href="/en/divorce-legal-aid-uae/">affordable divorce lawyers and legal aid</a> sets out the cheaper routes.</p>
+        <p>In divorce terms: an agreed settlement drafted and filed in one step costs far less than a case with custody, alimony or property claims running through several hearings, an appeal and cassation. For what drives the fee, the fixed, per-hearing and hourly billing models and how to compare quotes, see our guide to <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees in the UAE</a>. What the first meeting costs, and when it is free, is covered in the guide to the <a href="/en/divorce-lawyer-consultation-fee-uae/">divorce lawyer consultation fee</a>. If the budget is tight, our page on <a href="/en/divorce-legal-aid-uae/">affordable divorce lawyers and legal aid</a> sets out the cheaper routes.</p>
         <p class="table-note">Location matters for fees and court practice too: compare <a href="/en/divorce-lawyer-dubai/">divorce lawyers in Dubai</a> and <a href="/en/divorce-lawyer-abu-dhabi/">divorce lawyers in Abu Dhabi</a>.</p>
       </section>
 
@@ -230,11 +275,11 @@ const faqItems = [
 
         <h3 class="subhead">ADJD Personal Status Court (Muslims)</h3>
         <p>Muslim divorces in Abu Dhabi go through the ADJD, where the judge may first refer the couple to Family Guidance (Article 8 of Federal Decree-Law No. 41 of 2024). The ADJD Family Guidance Department holds its sessions by video call, and a settlement signed there is approved by the judge and enforceable, which is the cheapest way to close a dispute. On fees, the ADJD says they depend on the case type and are shown before you complete registration, and it lists alimony and family mediation and guidance cases as fee-exempt. Interim personal status orders cost AED 100 (alimony requests are exempt) and a court interpreter costs AED 100 per hour, because Arabic is the official language of these courts. Most hearings are held remotely, which saves time off work.</p>
-        <p>For the step-by-step filing process, see <a href="/en/how-to-file-for-divorce-in-abu-dhabi/">how to file for divorce in Abu Dhabi</a>, and for the choice between emirates, <a href="/en/dubai-vs-abu-dhabi-divorce/">Dubai vs Abu Dhabi divorce</a>.</p>
+        <p>For the step-by-step filing process, see <a href="/en/how-to-file-for-divorce-in-abu-dhabi/">how to file for divorce in Abu Dhabi</a>, and for the choice between emirates, <a href="/en/dubai-vs-abu-dhabi-divorce/">Dubai vs Abu Dhabi divorce</a>. To confirm a Dubai fee before you pay, the call centre and service-centre numbers are in our <a href="/en/family-court-dubai/">Dubai court contact guide</a>.</p>
       </section>
 
       <!-- DLD property transfer -->
-      <section class="content-section">
+      <section class="content-section" id="property-transfer">
         <h2>Dubai Land Department Property-Transfer Fees</h2>
         <p>If you own a home in Dubai, the largest number in your divorce may not be the lawyer or the court, it is the DLD fee, and it turns on timing. While you are still married, your spouse is a first-degree relative, so a transfer <strong>without compensation</strong> can be registered as a gift at <strong>0.125% of the DLD valuation</strong> (minimum AED 2,000). Once the divorce is final that route closes, and a transfer registered as a sale costs <strong>4% of the value</strong> (the DLD lists 2% for the seller and 2% for the buyer). On a AED 2,000,000 flat, the gift route costs about AED 7,220 in total (AED 2,500 plus about AED 520 in fixed DLD fees plus a AED 4,000 service partner fee and 5% VAT on it), against about AED 84,720 as a sale, a difference of roughly AED 77,500.</p>
 
@@ -258,7 +303,7 @@ const faqItems = [
             </tbody>
           </table>
         </div>
-        <p class="table-note">Figures from the DLD “Property Gift Registration” and “Property Sale Registration” service pages, October 2026. The gift fee is calculated on the DLD valuation, not a price you declare, and for land a valuation request must be made at a Real Estate Trustee Center first. There is no automatic 50/50 split of property in the UAE: registered ownership is the starting point, and any claim to a share has to be made and proved. For how this works in practice, see <a href="/en/property-division-divorce-uae/">property division in UAE divorce</a> and <a href="/en/divorce-property-sale-uae/">selling property during a UAE divorce</a>.</p>
+        <p class="table-note">Figures from the DLD “Property Gift Registration” and “Property Sale Registration” service pages, checked 19 December 2026. The gift fee is calculated on the DLD valuation, not a price you declare, and for land a valuation request must be made at a Real Estate Trustee Center first. There is no automatic 50/50 split of property in the UAE: registered ownership is the starting point, and any claim to a share has to be made and proved. For how this works in practice, see <a href="/en/property-division-divorce-uae/">property division in UAE divorce</a> and <a href="/en/divorce-property-sale-uae/">selling property during a UAE divorce</a>.</p>
 
         <div class="info-box info-box--warning">
           <h3>Timing Warning</h3>
@@ -274,45 +319,51 @@ const faqItems = [
         <p><strong>Non-Muslim divorce (Federal Decree-Law No. 41 of 2022).</strong> Either spouse can ask for a divorce without proving harm or blame (Articles 7 and 8), the case is not referred to Family Guidance, and the court can rule at the first hearing (Article 3). Fewer stages mean fewer hearings and lower lawyer fees for an agreed split. Non-Muslims may instead ask for their home-country law to apply (Article 1), which can add legal work and cost.</p>
 
         <h3 class="subhead">Dubai vs. Abu Dhabi for Non-Muslims</h3>
-        <p>Venue matters. The <strong>Abu Dhabi Civil Family Court</strong> runs bilingual Arabic and English proceedings for a flat AED 5,000 application fee, and expats do not have to translate their English documents into Arabic. In Dubai, the federal civil law is applied by Dubai Courts, whose published family fee schedule is AED 100 per application, capped at AED 2,000 (confirm the fee for a civil case at registration), and proceedings are generally in Arabic, so budget for certified translation of foreign documents. Despite marketing claims, the DIFC and ADGM courts do <strong>not</strong> grant divorces; personal status matters sit with the onshore family courts and the Abu Dhabi Civil Family Court. To compare the filing routes, see <a href="/en/how-to-file-for-divorce-in-dubai/">how to file for divorce in Dubai</a> and <a href="/en/non-muslim-divorce-uae/">non-Muslim divorce in the UAE</a>.</p>
+        <p>Venue matters. The <strong>Abu Dhabi Civil Family Court</strong> runs bilingual Arabic and English proceedings for a flat AED 5,000 application fee, and expats do not have to translate their English documents into Arabic. In Dubai, the federal civil law is applied by Dubai Courts, which charge family cases per application up to a cap (confirm the fee for a civil case at registration), and proceedings are generally in Arabic, so budget for certified translation of foreign documents. Despite marketing claims, the DIFC and ADGM courts do <strong>not</strong> grant divorces; personal status matters sit with the onshore family courts and the Abu Dhabi Civil Family Court. To compare the filing routes, see <a href="/en/how-to-file-for-divorce-in-dubai/">how to file for divorce in Dubai</a> and <a href="/en/non-muslim-divorce-uae/">non-Muslim divorce in the UAE</a>.</p>
         <p>Before you set a budget, three guides are worth reading: <a href="/en/online-divorce-uae/">online divorce in the UAE</a> (which steps you can file, attend and track without going to court), <a href="/en/divorce-notice-format-uae/">what you actually file in court</a>, and <a href="/en/divorce-financial-planning-uae/">financial planning for a UAE divorce</a>.</p>
       </section>
 
       <!-- Worked examples -->
-      <section class="content-section">
+      <section class="content-section" id="examples">
         <h2>Worked Examples: What a Typical Divorce Actually Costs</h2>
-        <p>These examples use only official fees. The lawyer’s fee is shown as a separate line because it depends on your written fee agreement; see <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees</a> for indicative ranges.</p>
+        <p>These examples use only official fees. The lawyer’s fee is shown as a separate line because it depends on your written fee agreement; see <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees</a> for how those fees are set and how to compare quotes.</p>
 
         <div class="example-card">
           <h3>Example 1: Agreed civil divorce, no property (Abu Dhabi Civil Family Court)</h3>
+          <p class="example-assume"><strong>Assumptions:</strong> two non-Muslim Abu Dhabi residents who both want the divorce, documents in English, no children’s or money claims filed with it, no property to transfer, and both appear in person. Fees as in the official text of Regulation No. 8 of 2022, checked 19 December 2026.</p>
           <ul>
             <li>Civil divorce application fee: <strong>AED 5,000</strong> (Article 13 of the 2022 Regulation)</li>
             <li>Arabic translation of English documents: <strong>not required of you</strong>; the court’s translation section charges a service fee if it translates or enters data (Article 44)</li>
             <li>Lawyer: <strong>optional</strong>, you may appear in person (Article 45); if you instruct one, the agreed fee</li>
           </ul>
-          <p class="example-total">Official outlay: <strong>AED 5,000</strong> plus any ADJD translation service fee. The hearing is set at least 30 days after approval.</p>
+          <p class="example-total">Total you can fix in advance: <strong>AED 5,000</strong> (the application fee, counted once). Not in that total: any ADJD translation service fee, and a lawyer’s fee if you choose to instruct one. The hearing is set at least 30 days after approval.</p>
         </div>
 
         <div class="example-card">
           <h3>Example 2: Agreed Muslim divorce in Dubai with a property transfer</h3>
+          <p class="example-assume"><strong>Assumptions:</strong> a married Muslim couple in Dubai who agree on everything; the wife keeps a flat that the Dubai Land Department (DLD) values at AED 2,000,000; it is transferred to her without payment and with no mortgage on it, while the couple are still married. The total below is DLD fees only, taken from the DLD gift and sale registration pages, checked 19 December 2026.</p>
           <ul>
-            <li>Dubai Courts family fees: <strong>AED 100 per application</strong>, capped at AED 2,000</li>
-            <li>Certified Arabic translation and legalisation of any foreign documents: <strong>quote-based</strong></li>
-            <li>DLD gift registration of a AED 2,000,000 flat to the spouse keeping it, while still married and without payment: <strong>about AED 7,220</strong></li>
-            <li>Lawyer to draft or review the settlement: <strong>agreed fee</strong></li>
+            <li>Gift registration fee, 0.125% of AED 2,000,000: <strong>AED 2,500</strong></li>
+            <li>Title deed certificate: <strong>AED 250</strong></li>
+            <li>Apartment fee: <strong>AED 250</strong></li>
+            <li>Knowledge and innovation fees, AED 10 + AED 10: <strong>AED 20</strong></li>
+            <li>Service partner fee of AED 4,000 (value of AED 2,000,000 or more) plus 5% VAT: <strong>AED 4,200</strong></li>
           </ul>
-          <p class="example-total">The same transfer registered as a sale after the divorce would cost <strong>about AED 84,720</strong> in DLD fees, about AED 77,500 more.</p>
+          <p class="example-total">DLD total as a gift: 2,500 + 250 + 250 + 20 + 4,200 = <strong>AED 7,220</strong>. The same flat registered as a sale after the divorce: 4% of AED 2,000,000 (AED 80,000) + 250 + 250 + 20 + 4,200 = <strong>AED 84,720</strong>, which is AED 77,500 more.</p>
+          <p class="example-assume"><strong>Not in that total:</strong> the Dubai Courts family fees (charged per application up to a cap, see the <a href="#court-fees">fee table</a>), certified Arabic translation and legalisation of any foreign documents, a mortgage release or new mortgage registration if the flat is financed, and the lawyer’s agreed fee for drafting or reviewing the settlement. The DLD sets the fee on its own valuation, which can differ from the price you have in mind.</p>
         </div>
 
         <div class="example-card">
           <h3>Example 3: Contested divorce with a custody dispute (Dubai)</h3>
+          <p class="example-assume"><strong>Scenario:</strong> one spouse files in Dubai, the other disputes custody and alimony, and the losing side appeals. No reliable total exists for a case like this, because the cost follows the number of stages and each stage is priced by a different party. Use it as a checklist of what to budget for and who to ask, not as a figure.</p>
           <ul>
-            <li>First-instance family fees: <strong>AED 100 per application</strong>, capped at AED 2,000</li>
-            <li>Appeal: <strong>AED 100</strong> (alimony appeals free); cassation: <strong>AED 2,000</strong></li>
-            <li>Expert, welfare or valuation reports: <strong>set by the court case by case</strong></li>
-            <li>Lawyer through several hearings, an appeal and possibly cassation: <strong>the largest cost by far</strong></li>
+            <li><strong>Court fees, set by law:</strong> a fee per application at first instance, then separate fees for an appeal, a cassation appeal and enforcement. How they are set is in the <a href="#court-fees">fee table</a>. They are the smallest part of this bill.</li>
+            <li><strong>Reports, set by the court case by case:</strong> an expert, valuation or welfare report where money or the children’s arrangements are disputed. Ask your lawyer who pays the deposit and when.</li>
+            <li><strong>Documents, quote-based:</strong> certified Arabic translation of foreign documents and evidence, and legalisation of a foreign marriage certificate.</li>
+            <li><strong>Lawyer, by written agreement:</strong> usually the largest item. Ask whether the fee covers first instance only, and what an appeal, a cassation appeal and enforcement would each add.</li>
+            <li><strong>Interim applications:</strong> a travel ban or an order on petition is a separate application with its own fee and its own lawyer time.</li>
           </ul>
-          <p class="example-total">The court fees stay small. What makes custody battles the most expensive cases in the UAE system is time: more hearings, expert reports and appeals, each billed by the lawyer.</p>
+          <p class="example-total">What you can fix in advance: the court fees for each stage, and a lawyer’s fee for the stages named in your agreement. What you cannot: how many hearings, reports and appeals the dispute will need. Ask for a written quote stage by stage, so each new stage is a decision you make and not a surprise.</p>
         </div>
         <p class="table-note">Whether your case is contested or agreed is the biggest single lever on all of the above. See <a href="/en/contested-vs-uncontested-divorce-uae/">contested vs uncontested divorce in the UAE</a> and the <a href="/en/divorce-timeline-uae/">UAE divorce timeline</a> for how duration maps to cost.</p>
       </section>
@@ -373,7 +424,7 @@ const faqItems = [
       <!-- CTA -->
       <div class="cta-box">
         <h2>Get a Clear Cost Estimate for Your Case</h2>
-        <p>Every divorce is different. A brief consultation with a UAE-licensed family lawyer gives you a clear picture of likely costs, timeline and first steps, with no obligation to proceed. We are a referral service, not a law firm.</p>
+        <p>Every divorce is different. A brief consultation with a family lawyer gives you a clear picture of likely costs, timeline and first steps, with no obligation to proceed. We are a referral service, not a law firm.</p>
         <LeadForm source="divorce-cost-uae" />
       </div>
 
@@ -386,7 +437,7 @@ const faqItems = [
             <span>Divorce statistics and trends across the UAE</span>
           </a>
           {[
-            { title: 'Divorce Lawyer Fees UAE', href: '/en/divorce-lawyer-fees-uae/', desc: 'Indicative fee ranges, fixed, per-hearing and hourly pricing, and how to compare quotes.' },
+            { title: 'Divorce Lawyer Fees UAE', href: '/en/divorce-lawyer-fees-uae/', desc: 'Fixed, per-hearing and hourly pricing, what drives the fee, and how to compare quotes.' },
             { title: 'Divorce Lawyer Consultation Fee', href: '/en/divorce-lawyer-consultation-fee-uae/', desc: 'What a first meeting costs, when it is free and what to bring.' },
             { title: 'How to File for Divorce in Dubai', href: '/en/how-to-file-for-divorce-in-dubai/', desc: 'Step-by-step guide to the filing process in Dubai courts.' },
             { title: 'How to File for Divorce in Abu Dhabi', href: '/en/how-to-file-for-divorce-in-abu-dhabi/', desc: 'Filing at the Abu Dhabi Civil Family Court and the ADJD.' },
@@ -427,6 +478,12 @@ const faqItems = [
   .example-card h3 { font-size: 1rem; font-weight: 700; color: #0a1628; margin-bottom: 0.75rem; }
   .example-card ul { margin: 0 0 0.75rem 1.25rem; }
   .example-card li { font-size: 0.88rem; color: #445; line-height: 1.7; margin-bottom: 0.25rem; }
+  section[id], :global(#contact) { scroll-margin-top: 84px; }
+  .example-assume { font-size: 0.85rem; color: #445; line-height: 1.65; margin: 0 0 0.75rem; }
+  .jump-links { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+  .jump-links a { font-size: 0.85rem; padding: 0.4rem 0.8rem; border: 1px solid #e8d89a; border-radius: 999px; background: #f9f4e8; color: #0a1628; text-decoration: none; font-weight: 600; }
+  .jump-links a:hover, .jump-links a:focus-visible { border-color: #c9a84c; }
+  .cost-table .td-label a { color: #0a1628; text-decoration: underline; }
   .example-total { font-size: 0.92rem; color: #0a1628; background: #f9f4e8; border-left: 3px solid #c9a84c; padding: 0.6rem 0.9rem; border-radius: 0 0.4rem 0.4rem 0; margin: 0; }
   .content-section a { color: #b7770d; font-weight: 600; text-decoration: underline; }
   .table-note a, .summary-note-footer a, .tip-content a { color: #b7770d; font-weight: 600; text-decoration: underline; }

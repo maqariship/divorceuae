@@ -6,7 +6,7 @@ import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
 const title = 'How to Choose a Divorce Lawyer in UAE (2026 Guide)';
 const description =
-  'How to choose the right divorce lawyer in the UAE: licensing to verify, case-type experience, languages, questions to ask in the free consultation, and red flags.';
+  'How to choose the right divorce lawyer in the UAE: licensing to verify, case-type experience, languages, questions to ask in the first consultation, and red flags.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/how-to-choose-a-divorce-lawyer-uae/',
@@ -39,7 +39,7 @@ const faqItems = [
   {
     question: 'How do I check if a divorce lawyer is licensed in the UAE?',
     answer:
-      'Ask for the advocate registration or licence number and the emirate that issued it, then confirm it with the relevant authority, such as Dubai Legal Affairs Department (the DLA) in Dubai or the Ministry of Justice register federally. Only a UAE-licensed advocate can represent you in the Personal Status Court. Legal consultants can advise but cannot always appear in court, so confirm rights of audience before you sign.',
+      'Ask for the advocate registration or licence number and the emirate that issued it, then confirm it with the relevant authority, such as Dubai Legal Affairs Department (the DLA) in Dubai or the Ministry of Justice register federally. Apart from you and the relatives the law allows, only a licensed lawyer can appear for you in court (Articles 6 and 8 of Federal Decree-Law No. 34 of 2022). A legal consultant works through the firm and cannot plead or represent anyone before the courts (Article 59), so ask who will appear before you sign.',
   },
   {
     question: 'What should I ask a divorce lawyer in the first consultation?',
@@ -54,7 +54,7 @@ const faqItems = [
   {
     question: 'Do I need a lawyer who speaks my language?',
     answer:
-      'Court proceedings run in Arabic, so your lawyer must be comfortable in Arabic regardless of your own language. For your own understanding, choose a lawyer or firm that can advise you fluently in English or your first language and keep you updated in writing. In Abu Dhabi, the Civil Family Court for non-Muslims operates in both Arabic and English.',
+      'Court proceedings run in Arabic, so your lawyer must be comfortable in Arabic regardless of your own language. For your own understanding, choose a lawyer or firm that can advise you fluently in English or your first language and keep you updated in writing. In Abu Dhabi, the Civil Family Court operates in both Arabic and English.',
   },
   {
     question: 'What are the warning signs of a bad divorce lawyer?',
@@ -69,7 +69,7 @@ const faqItems = [
   {
     question: 'How is DivorceU.AE different from a law firm?',
     answer:
-      'DivorceU.AE is a referral and guidance service, not a law firm. We help you understand the process and connect you with qualified, UAE-licensed family lawyers suited to your case. The information here is for guidance only and does not replace advice from your own lawyer.',
+      'DivorceU.AE is a referral and guidance service, not a law firm. We help you understand the process, and your enquiry may be passed to a family law firm in our network. The information here is for guidance only and does not replace advice from your own lawyer.',
   },
 ];
 ---
@@ -87,10 +87,10 @@ const faqItems = [
       <div class="hero__content">
         <Breadcrumb items={breadcrumbs} lang="en" />
         <h1 class="hero__h1">How to Choose a Divorce Lawyer in the UAE</h1>
-        <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated September 2026</p>
+        <p class="byline">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated December 2026</p>
         <p class="hero__sub">
           A practical guide to picking the right divorce lawyer in the UAE: the licensing you must
-          verify, the case-type experience that actually matters, the questions to ask in the free
+          verify, the case-type experience that actually matters, the questions to ask in the first
           consultation, the red flags to avoid, and why the "best" or "cheapest" lawyer is really
           about fit and track record. For prices, see our
           <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees guide</a>.
@@ -99,16 +99,45 @@ const faqItems = [
           <li>✓ Muslim &amp; non-Muslim case types</li>
           <li>✓ Dubai, Abu Dhabi &amp; all emirates</li>
           <li>✓ Licensing checks explained</li>
-          <li>✓ Free lawyer matching</li>
+          <li>✓ No obligation to proceed</li>
         </ul>
       </div>
       <div class="hero__form">
-        <LeadForm lang="en" variant="hero" heading="Free Lawyer Matching" />
+        <LeadForm lang="en" variant="hero" heading="Request a Consultation" />
       </div>
     </div>
   </header>
 
   <main class="container main-content">
+
+    <!-- Compare two firms -->
+    <section class="section" aria-labelledby="compare-heading">
+      <h2 id="compare-heading">Compare Two Firms on the Same Five Points</h2>
+      <p>
+        Copy these five prompts into your own notes and write down each firm’s answer side by side. If a
+        firm cannot answer one, that is useful to know before you sign.
+      </p>
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr><th scope="col">Compare both firms</th><th scope="col">Record the answer for each</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Identity</th><td>Name, firm, registration authority and where you checked (<a href="#license-heading">step 1</a>)</td></tr>
+            <tr><th scope="row">Responsibility</th><td>Who advises, who appears if needed, who sends updates</td></tr>
+            <tr><th scope="row">Experience</th><td>How the firm would handle the one disputed issue in your case (<a href="#casetype-heading">step 2</a>)</td></tr>
+            <tr><th scope="row">Deliverables</th><td>What you will receive, by when and in which language</td></tr>
+            <tr><th scope="row">Extra charges</th><td>What triggers a new quote, including extra hearings or revisions (<a href="#fees-heading">step 5</a>)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Fee structures themselves are explained in our
+        <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees guide</a>. For a specific city, see
+        <a href="/en/divorce-lawyer-dubai/">divorce lawyer in Dubai</a> or
+        <a href="/en/divorce-lawyer-abu-dhabi/">divorce lawyer in Abu Dhabi</a>.
+      </p>
+    </section>
 
     <!-- Intro / what best means -->
     <section class="section" aria-labelledby="intro-heading">
@@ -134,8 +163,8 @@ const faqItems = [
         <p>
           DivorceU.AE is a referral and guidance service, not a law firm. We do not rank or endorse
           specific lawyers on this page, and we do not name firms. What we do is help you understand
-          how to judge one, and connect you with qualified, UAE-licensed family lawyers suited to
-          your case. Treat everything here as guidance, not legal advice.
+          how to judge one. Your enquiry may be passed to a family law firm in our network.
+          Treat everything here as guidance, not legal advice.
         </p>
       </div>
     </section>
@@ -144,42 +173,33 @@ const faqItems = [
     <section class="section" aria-labelledby="license-heading">
       <h2 id="license-heading">Step 1: Verify Licensing and the Right to Represent You</h2>
       <p>
-        This is the part most people skip, and it is the most important. In the UAE, only a
-        registered, UAE-licensed advocate can represent you in the Personal Status Court. There is a
-        practical difference between an advocate (who has rights of audience before the court) and a
-        legal consultant (who can advise and draft, but may not always appear in court). For a
-        contested divorce with hearings, you need someone who can actually stand up in front of the
-        judge, or a firm that pairs you with an advocate who will.
+        This is the part most people skip. Only a lawyer licensed in the UAE may practise law, which
+        includes appearing for you in court and giving legal advice (Article 6 of Federal Decree-Law
+        No. 34 of 2022). A legal consultant or researcher works only through the firm that employs
+        them and cannot plead or represent anyone before the courts (Article 59), or sign a statement
+        of claim or a fee agreement (Article 61). The law also lets you appear yourself, or through a
+        relative or in-law up to the fourth degree (Article 8(1)). So for a case with hearings, ask
+        who exactly will appear, and check that person.
       </p>
       <p>
-        Licensing is issued at emirate and federal level. In Dubai, advocates are regulated through
-        the Dubai Legal Affairs Department (the DLA); federally, lawyers are registered with the
-        Ministry of Justice. Do not treat a slick website as proof of anything. Ask directly for the
-        advocate registration or licence number and the issuing authority, and confirm it against the
-        official register before you sign an engagement.
+        In Dubai, the Government of Dubai Legal Affairs Department (the DLA) registers advocates and
+        legal consultants and publishes an
+        <a href="https://legal.dubai.gov.ae/en/Services/Pages/Legal-Directory.aspx?ServiceID=19" rel="noopener" target="_blank">Advocates and Legal Consultants Directory</a>
+        that you can search by name or firm. Federally, lawyers are registered with the Ministry of
+        Justice. Ask directly for the registration number and the issuing authority, and confirm it
+        against the official register before you sign an engagement.
       </p>
-      <div class="two-col">
-        <div class="info-box info-box--blue">
-          <h3>What to confirm</h3>
-          <p>
-            A current UAE advocate licence or registration number; the emirate or authority that
-            issued it (for example the DLA in Dubai); whether the person will personally appear in
-            court or delegate to a licensed advocate; and that the firm is registered to practise in
-            the emirate where you will file.
-          </p>
-        </div>
-        <div class="info-box info-box--gold">
-          <h3>Why it matters</h3>
-          <p>
-            An unlicensed advisor cannot represent you at a hearing, which can stall your case and
-            cost you money and time. A power of attorney granted to someone without rights of audience
-            is of limited use. Verify first, engage second.
-          </p>
-        </div>
+      <div class="info-box info-box--blue">
+        <h3>What to confirm</h3>
+        <p>
+          The registration number and the authority that issued it (for example the DLA in Dubai);
+          whether the person you meet is a lawyer or a legal consultant; who will sign the fee
+          agreement; and who will personally appear in court if there is a hearing.
+        </p>
       </div>
       <p>
-        If you are filing outside Dubai, the same principle applies through the local judicial
-        department. Location-specific pointers are in our guides to a
+        If you are filing outside Dubai, ask the lawyer which body holds their registration and check
+        with it. Location-specific pointers are in our guides to a
         <a href="/en/divorce-lawyer-dubai/">divorce lawyer in Dubai</a> and a
         <a href="/en/divorce-lawyer-abu-dhabi/">divorce lawyer in Abu Dhabi</a>.
       </p>
@@ -216,7 +236,7 @@ const faqItems = [
         </div>
         <div class="card">
           <h3>Uncontested / mutual</h3>
-          <p>If you agree on everything, a settlement-focused lawyer who drafts a clean agreement is the right fit, and usually the cheapest route.</p>
+          <p>If you agree on everything, look for a lawyer who will quote for drafting or reviewing the agreement alone.</p>
         </div>
       </div>
       <p>
@@ -269,7 +289,7 @@ const faqItems = [
         leaving you guessing between hearings.
       </p>
       <p>
-        In Abu Dhabi, the Civil Family Court for non-Muslims runs in both Arabic and English, with
+        In Abu Dhabi, the Civil Family Court runs in both Arabic and English, with
         bilingual forms, which many expats find easier to follow. Wherever you file, agree at the
         start how often you will be updated and through which channel. Poor communication is one of
         the most common complaints in divorce cases, and it is entirely avoidable if you set the
@@ -306,25 +326,23 @@ const faqItems = [
         </div>
       </div>
       <p>
-        As a rough sense of scale only, uncontested divorces tend to fall in the lower ranges while
-        contested custody or asset disputes cost far more. We keep the detailed numbers, hourly rates
-        and worked examples in our
+        We do not publish fee ranges we cannot source. How fees are set and how to read a quote are in our
         <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees guide</a> and the broader
         <a href="/en/divorce-cost-uae/">cost of divorce in the UAE</a> guide, so this page does not
         repeat them. What matters when choosing is that the lawyer gives you a clear written quote,
         explains what is and is not included, and does not dodge the question.
       </p>
       <div class="cta-inline">
-        <p>Want quotes from matched lawyers?</p>
-        <a href="#contact" class="btn btn--primary">Get Matched Free</a>
+        <p>Want to speak to a family lawyer?</p>
+        <a href="#contact" class="btn btn--primary">Request a Consultation</a>
       </div>
     </section>
 
     <!-- Questions checklist -->
     <section class="section" aria-labelledby="questions-heading">
-      <h2 id="questions-heading">Questions to Ask in the Free Consultation</h2>
+      <h2 id="questions-heading">Questions to Ask in the First Consultation</h2>
       <p>
-        Most UAE family lawyers offer a free initial consultation (our
+        Some firms do not charge for a first meeting; ask before you book (our
         <a href="/en/divorce-lawyer-consultation-fee-uae/">consultation fee guide</a> explains when a paid
         session is worth it). Treat it as an interview, not a formality. Bring the key facts of your marriage and any documents, and work through these
         questions. The quality of the answers tells you as much as the answers themselves.
@@ -459,7 +477,7 @@ const faqItems = [
       <p>
         Equally, the most expensive firm is not automatically the best. Big fees buy seniority and
         capacity, which you may not need for a straightforward mutual divorce. The sensible approach
-        is to collect two or three written quotes on a like-for-like basis, then weigh price
+        is to collect two or three written quotes for the same work, line them up on the <a href="#compare-heading">five points above</a>, then weigh price
         alongside licensing, relevant experience, communication and fit. That is how you find genuine
         value rather than just a low number or a big name.
       </p>
@@ -478,18 +496,17 @@ const faqItems = [
     <section class="section" aria-labelledby="location-heading">
       <h2 id="location-heading">Where You File Shapes Who You Choose</h2>
       <p>
-        You file in the emirate where you reside, and that affects your shortlist. Dubai and Abu
-        Dhabi run the busiest family courts and have the deepest pool of specialist family lawyers,
-        including many with strong English-language service. Abu Dhabi additionally runs a dedicated
-        Civil Family Court for non-Muslims that works in Arabic and English, so a lawyer familiar
-        with that venue can be an advantage if you qualify for it.
+        Where your case is heard affects your shortlist. Abu Dhabi runs a dedicated
+        Civil Family Court that works in Arabic and English, so if your case is covered by it, ask
+        whether the lawyer has appeared there.
       </p>
       <p>
         Pick a lawyer who regularly practises in the court where your case will actually be heard.
         Familiarity with the local judicial department, its procedures and its expectations is worth
         a great deal. Our location guides go into the specifics for a
-        <a href="/en/divorce-lawyer-dubai/">divorce lawyer in Dubai</a> and a
-        <a href="/en/divorce-lawyer-abu-dhabi/">divorce lawyer in Abu Dhabi</a>.
+        <a href="/en/divorce-lawyer-dubai/">divorce lawyer in Dubai</a>, a
+        <a href="/en/divorce-lawyer-abu-dhabi/">divorce lawyer in Abu Dhabi</a> and a
+        <a href="/en/divorce-lawyer-sharjah/">divorce lawyer in Sharjah</a>.
       </p>
     </section>
 
@@ -539,8 +556,8 @@ const faqItems = [
     <FAQSection items={faqItems} lang="en" />
 
     <section class="section section--cta" aria-labelledby="bottom-cta-heading" id="contact">
-      <h2 id="bottom-cta-heading">Get Matched With the Right UAE Divorce Lawyer</h2>
-      <p>Tell us about your case and we will connect you with a qualified, UAE-licensed family lawyer suited to it. Free, confidential, English and Arabic support.</p>
+      <h2 id="bottom-cta-heading">Request a Consultation</h2>
+      <p>Send your enquiry in English or Arabic. It comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.</p>
       <LeadForm lang="en" variant="inline" />
     </section>
 
@@ -566,6 +583,12 @@ const faqItems = [
   .byline { font-size: 0.85rem; opacity: 0.8; margin-bottom: 20px; }
   .hero__sub { font-size: 1.05rem; opacity: 0.9; margin-bottom: 24px; line-height: 1.7; }
   .hero__sub a { color: #fff; text-decoration: underline; }
+  .cmp-wrap { overflow-x: auto; margin: 14px 0 20px; }
+  .cmp-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  .cmp-table th, .cmp-table td { text-align: left; vertical-align: top; padding: 12px 14px; border: 1px solid #e5e7eb; line-height: 1.55; color: #374151; }
+  .cmp-table thead th { background: #1e3a5f; color: #fff; }
+  .cmp-table tbody th { background: #f8fafc; color: #1e3a5f; width: 28%; }
+  #compare-heading, #license-heading, #casetype-heading, #fees-heading { scroll-margin-top: 90px; }
   .hero__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.9rem; }
   .hero__trust li { opacity: 0.9; }
 

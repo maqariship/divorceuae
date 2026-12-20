@@ -4,6 +4,17 @@
 // those were verified in a real browser (2026-09-25). Never paste a source URL
 // into a page: add it here first, then let the trigger rules attach it to the
 // guides that name the law or topic.
+//
+// 2026-12-20: sjd.ae and og.shj.ae (Sharjah) were read in a real browser. The two
+// dc.gov.ae entries could NOT be opened that day (the site timed out). The contact
+// page was read as archived on 10 March 2026. The services directory page itself
+// was not read at all; only its address is known. Open both on dc.gov.ae and
+// confirm them before this file is deployed.
+//
+// 2026-12-20: the Dubai Legal Affairs Department directory (dla-directory) could
+// NOT be opened either: legal.dubai.gov.ae timed out in the browser and from
+// scripts. The address and page title come from a search-engine listing only.
+// Open it and confirm it before this file is deployed.
 
 export interface Source {
   title: string;
@@ -70,6 +81,40 @@ export const SOURCES: Record<string, Source> = {
     publisher: 'Dubai Legislation Portal, Government of Dubai',
     publisherAr: 'بوابة تشريعات دبي، حكومة دبي',
     url: 'https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Law%20No.%20(21)%20of%202015%20Concerning%20Judicial%20Fees%20of%20the%20Dubai%20Courts.html',
+  },
+  'dc-contact': {
+    title: 'Dubai Courts: Contact Us (court locations, working hours and call centre)',
+    titleAr: 'محاكم دبي: اتصل بنا (مواقع المحاكم وساعات العمل ومركز الاتصال)',
+    publisher: 'Dubai Courts, Government of Dubai',
+    publisherAr: 'محاكم دبي، حكومة دبي',
+    url: 'https://www.dc.gov.ae/PublicServices/ContactUs.aspx?lang=en',
+  },
+  'dc-services': {
+    title: 'Dubai Courts: Services Directory',
+    titleAr: 'محاكم دبي: دليل الخدمات',
+    publisher: 'Dubai Courts, Government of Dubai',
+    publisherAr: 'محاكم دبي، حكومة دبي',
+    url: 'https://www.dc.gov.ae/PublicServices/ServicesDirectory.aspx',
+  },
+  'dla-directory': {
+    title: 'Advocates and Legal Consultants Directory',
+    publisher: 'Legal Affairs Department, Government of Dubai',
+    url: 'https://legal.dubai.gov.ae/en/Services/Pages/Legal-Directory.aspx?ServiceID=19',
+  },
+  'shj-decision-27-2026': {
+    title: 'Sharjah Judicial Council Chairman’s Decision No. 27 of 2026 on the Family Guidance Regulation (in Arabic)',
+    titleAr: 'قرار رئيس مجلس القضاء في إمارة الشارقة رقم 27 لسنة 2026 بشأن لائحة التوجيه الأسري',
+    publisher: 'Sharjah Official Gazette, Government of Sharjah',
+    publisherAr: 'الجريدة الرسمية لإمارة الشارقة',
+    url: 'https://og.shj.ae/TashView.aspx?I=1754074',
+  },
+  'sjd-platform': {
+    title: 'Sharjah Judiciary Platform: contact details, headquarters and working hours',
+    titleAr: 'منصة قضاء الشارقة: بيانات الاتصال والمقر وساعات العمل',
+    publisher: 'Sharjah Judicial Council, Judicial Department and Public Prosecution',
+    publisherAr: 'مجلس القضاء ودائرة القضاء والنيابة العامة في الشارقة',
+    url: 'https://sjd.ae/en/contactUs',
+    urlAr: 'https://sjd.ae/ar/contactUs',
   },
   'law-34-2022': {
     title: 'Federal Decree-Law No. 34 of 2022 Regulating the Legal Profession and Legal Consultation Profession',
@@ -166,11 +211,20 @@ export const TRIGGERS: Array<[string, RegExp[]]> = [
   ['law-41-2022', [/\b41 of 2022\b/, /\b41 2022\b/, /41 لسنة 2022/, /(?<![\d٠-٩])٤١ لسنة ٢٠٢٢/]],
   ['bd-mflo-1961', [/^(?=.*bangladesh)(?=.*muslim family laws ordinance)/, /^(?=.*بنغلاديش)(?=.*قانون الأسرة الإسلامي)/]],
   ['bd-family-courts-2023', [/^(?=.*bangladesh)(?=.*family courts act 2023)/]],
+  // Official pages a guide sends readers to. Kept narrow and placed high so the
+  // few pages that name them list them; the second pattern set for the Dubai fees
+  // law keeps that law on those same pages (its general rule is further down).
+  ['dc-contact', [/dubai courts contact page/]],
+  ['dc-services', [/dubai courts services directory/]],
+  ['dubai-law-21-2015', [/^(?=.*\b21 of 2015\b)(?=.*dubai courts (contact page|services directory))/]],
+  ['shj-decision-27-2026', [/\b27 of 2026\b/, /(?<![\d٠-٩])27 لسنة 2026/]],
+  ['sjd-platform', [/^(?=.*sharjah judiciary platform)(?=.*al khan)/]],
   ['ad-law-14-2021', [/\b14 of 2021\b/, /\b14 2021\b/, /14 لسنة 2021/, /(?<![\d٠-٩])١٤ لسنة ٢٠٢١/]],
   ['adjd-civil-family-court', [/civil family court/, /الأسرة المدنية/]],
   ['dv-law-13-2024', [/\b13 of 2024\b/, /13 لسنة 2024/, /domestic violence/, /العنف الأسري/, /(?<![\d٠-٩])١٣ لسنة ٢٠٢٤/]],
   ['cabinet-122-2023', [/\b122 of 2023\b/, /(?<![\d٠-٩])122 لسنة 2023/, /(?<![\d٠-٩])١٢٢ لسنة ٢٠٢٣/]],
   ['dubai-law-21-2015', [/\b21 of 2015\b/, /(?<![\d٠-٩])21 لسنة 2015/, /(?<![\d٠-٩])٢١ لسنة ٢٠١٥/]],
+  ['dla-directory', [/advocates and legal consultants directory/]],
   ['law-34-2022', [/\b34 of 2022\b/, /(?<![\d٠-٩])34 لسنة 2022/, /(?<![\d٠-٩])٣٤ لسنة ٢٠٢٢/]],
   ['law-31-2021', [/\b31 of 2021\b/, /(?<![\d٠-٩])31 لسنة 2021/, /(?<![\d٠-٩])٣١ لسنة ٢٠٢١/]],
   ['law-42-2022', [/\b42 of 2022\b/, /\b42 2022\b/, /42 لسنة 2022/, /(?<![\d٠-٩])٤٢ لسنة ٢٠٢٢/]],
@@ -189,7 +243,7 @@ export function pickSources(normalizedText: string, max = MAX_SOURCES): string[]
   const keys: string[] = [];
   for (const [key, patterns] of TRIGGERS) {
     if (!SOURCES[key]) throw new Error(`Source trigger references unknown key: ${key}`);
-    if (patterns.some((re) => re.test(normalizedText))) keys.push(key);
+    if (!keys.includes(key) && patterns.some((re) => re.test(normalizedText))) keys.push(key);
     if (keys.length >= max) break;
   }
   return keys;

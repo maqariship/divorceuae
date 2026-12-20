@@ -35,49 +35,49 @@ const articleSchema = {
     url: 'https://divorceu.ae',
   },
   datePublished: '2025-11-10',
-  dateModified: '2026-10-12',
+  dateModified: '2026-12-20',
   mainEntityOfPage: 'https://divorceu.ae/en/alimony-uae/',
 };
 
 const alimonyTypes = [
   {
     type: 'Iddah Maintenance (Nafaqat Al-Iddah)',
-    who: 'Muslim wives',
+    who: 'Wives whose case is under the 2024 Personal Status Law',
     duration: 'The iddah: three periods of purity, three lunar months, or until delivery (Articles 84, 85)',
-    basis: 'Muslim law (41/2024)',
+    basis: '2024 Personal Status Law (41/2024)',
     detail: 'Whether iddah maintenance is owed depends on the type of divorce. Under Article 101 of Federal Decree-Law No. 41 of 2024, it is owed during the iddah after a revocable divorce. After an irrevocable divorce it is owed only if the wife is pregnant, until she gives birth, and after khul\' there is no iddah maintenance at all. Housing for the iddah, in the marital home or a suitable alternative, is owed in every case. The iddah is three periods of purity, three lunar months if she does not menstruate, or until the birth of the child if the wife is pregnant (Articles 84 and 85). Iddah does not apply to non-Muslim divorces.',
   },
   {
     type: "Mut'a (Consolation Payment)",
-    who: 'Muslim wives divorced by the husband without their request or fault',
+    who: 'Wives under the 2024 law, divorced by the husband without their request or fault',
     duration: 'One-time payment',
-    basis: 'Muslim law (41/2024)',
+    basis: '2024 Personal Status Law (41/2024)',
     detail: "Mut'a is a one-time consolation payment, separate from iddah maintenance, owed after a consummated marriage when the husband divorces his wife of his own will without a request or cause from her, or when the divorce or annulment was due to him (Article 102 of Federal Decree-Law No. 41 of 2024). The court sets it according to the husband's means and the harm she suffered, and it cannot exceed one year's maintenance for a woman of her standing. The court can order it in instalments.",
   },
   {
     type: 'Child Support (Nafaqat Al-Awlad)',
     who: 'The custodial parent, usually the mother',
-    duration: 'Muslim track: a daughter until she marries or works, a son until he can earn a living, longer while studying (Article 106)',
-    basis: 'Muslim and civil law',
+    duration: 'Under the 2024 law: a daughter until she marries or works, a son until he can earn a living, longer while studying (Article 106)',
+    basis: '2024 law and civil law',
     detail: 'Child support is separate from any support paid to the wife. It covers the direct needs of the children: food, clothing, schooling, medical care, and their share of housing. Under Article 106 of Federal Decree-Law No. 41 of 2024 the father maintains a child who has no money of their own, regardless of who holds custody, and a claim for past child maintenance is not heard for more than one year before filing (Article 111). Courts set amounts based on the father’s means and the children’s reasonable needs.',
   },
   {
     type: 'Housing for the Custodian',
     who: 'The custodial parent, usually the mother',
     duration: 'For the duration of the custody period',
-    basis: 'Muslim law (41/2024)',
+    basis: '2024 Personal Status Law (41/2024)',
     detail: "Under Article 119 of Federal Decree-Law No. 41 of 2024, whoever owes the child's maintenance must pay the custodian's housing rent, unless she owns a home she lives in or one is allotted for her to live in, and the judge can award housing rent large enough to cover the children living with her. Because custody now runs to 18 (Article 123), this can last far longer than iddah support.",
   },
   {
-    type: 'Court-Ordered Spousal Support (Non-Muslims)',
-    who: 'Non-Muslim ex-wives',
+    type: 'Court-Ordered Spousal Support (Civil Law)',
+    who: 'Ex-wives whose case is under the 2022 civil law',
     duration: 'A period set by the court, reviewable yearly or when circumstances change',
     basis: 'Civil law (41/2022)',
-    detail: "For non-Muslim couples under Federal Decree-Law No. 41 of 2022, a divorced woman may apply for alimony after the divorce judgment, and the judge decides whether to grant it and for how long using the factors listed in Article 9 (unless the marriage contract already covers it). There is no iddah in the civil track, so support is not limited to an iddah period. Article 9 also says alimony lapses if she remarries and that a new application to change it can be made after each year or when circumstances change. Separately, the court can award lump-sum compensation after a civil divorce (Article 6 of Cabinet Resolution No. 122 of 2023).",
+    detail: "For non-Muslim couples under Federal Decree-Law No. 41 of 2022, a divorced woman may apply for alimony after the divorce judgment, and the judge decides whether to grant it and for how long using the factors listed in Article 9 (unless the marriage contract already covers it). There is no iddah in the civil track, so support is not limited to an iddah period. Article 9 also says alimony lapses if she remarries or if her custody of the children ends, and that a new application to change it can be made after each year or when circumstances change. Separately, the court can award lump-sum compensation after a civil divorce (Article 6 of Cabinet Resolution No. 122 of 2023).",
   },
   {
-    type: 'Financial Settlement of Property (Non-Muslims)',
-    who: 'Either non-Muslim spouse',
+    type: 'Financial Settlement of Property (Civil Law)',
+    who: 'Either spouse in a civil-law case',
     duration: 'One-time on divorce',
     basis: 'Civil law (41/2022)',
     detail: 'There is no automatic community-property split under the civil law. The UAE has no default 50/50 division of marital assets. Property is generally held by whoever holds legal title, and the court assesses each spouse\'s financial and non-financial contributions, needs, and any agreement between them. A spouse who contributed can raise a claim, and jointly owned property may be sold or one share bought out. See the property division guide below for the detail.',
@@ -95,10 +95,10 @@ const calculationFactors = [
 ];
 
 const indicativeAmounts = [
-  { item: 'Iddah maintenance (Muslim)', range: 'AED 3,000 to 15,000 per month for about 3 months', note: 'Only after a revocable divorce, or an irrevocable one if she is pregnant; none after khul\'. Scales with the husband\'s income.' },
-  { item: "Mut'a consolation (Muslim)", range: 'Legal ceiling of one year\'s maintenance for a woman of her standing', note: 'One-time payment. Within the cap the court weighs the husband\'s means and the harm she suffered (Article 102).' },
-  { item: 'Child support per child', range: 'Commonly 15 to 30 percent of the father\'s verified income', note: 'Rises with school fees, medical needs, and housing.' },
-  { item: 'Non-Muslim spousal support (civil)', range: 'No fixed range; set case by case under Article 9', note: 'Assessed by a court-appointed accountant, reviewable annually.' },
+  { item: 'Iddah maintenance (2024 law)', range: 'No amount in the law. Set from the payer\'s means, her condition and the cost of living (Article 96)', note: 'Only after a revocable divorce, or an irrevocable one if she is pregnant; none after khul\' (Article 101).' },
+  { item: "Mut'a compensation (2024 law)", range: 'Legal ceiling of one year\'s maintenance for a woman of her standing', note: 'One-time payment. Within the cap the court weighs the husband\'s means and the harm she suffered (Article 102).' },
+  { item: 'Child support', range: 'No amount or percentage in the law. Estimated from the father\'s means and the child\'s condition (Article 96)', note: 'A separate claim from support for a former spouse. See the child support guide.' },
+  { item: 'Alimony under the 2022 civil law', range: 'No fixed range; set case by case under Article 9', note: 'Finances assessed by a court-appointed accounting expert; a new application can be made after each year.' },
   { item: 'Abu Dhabi civil benchmark', range: 'A guide of no less than 25 percent of the husband’s last monthly income multiplied by years of marriage', note: 'Article 18 of the 2022 Regulation (ADJD Chairman’s Decision No. 8 of 2022) for estimating financial compensation after divorce, Abu Dhabi Civil Family Court only. A guide, not a cap: the court can go higher or lower.' },
 ];
 
@@ -119,7 +119,7 @@ const faqItems = [
   {
     question: 'How much alimony does a wife get in UAE?',
     answer:
-      "There is no fixed formula, and amounts vary with the payer's income, the length of the marriage, and the number of children. As an indicative guide only, iddah maintenance for a Muslim wife, where it is owed (after a revocable divorce, or an irrevocable one if she is pregnant), often ranges from AED 3,000 to 15,000 per month for about three months. Mut'a, where the husband ended a consummated marriage by his own will without her request or cause, cannot exceed one year's maintenance for a woman of her standing under Article 102 of Federal Decree-Law No. 41 of 2024. Law-firm guides put child support at roughly 15 to 30 percent of the father's verified income per child, but no law sets a percentage. For non-Muslim couples the court sets spousal support case by case under the Article 9 factors of Federal Decree-Law No. 41 of 2022, assessed by a court-appointed accountant.",
+      "There is no fixed amount or formula. Under Federal Decree-Law No. 41 of 2024 the court estimates maintenance from the payer's means, the condition of the person maintained and the cost of living at the time and place (Article 96). Iddah maintenance is owed only after a revocable divorce, or after an irrevocable one if she is pregnant (Article 101). Mut'a, where the husband ended a consummated marriage by his own will without her request or cause, cannot exceed one year's maintenance for a woman of her standing (Article 102). Under the civil law, Federal Decree-Law No. 41 of 2022, the judge decides alimony case by case on the Article 9 factors, with each spouse's finances assessed by a court-appointed accounting expert. Percentages quoted online are not in any federal law.",
   },
   {
     question: 'How long does alimony last in UAE under Muslim law?',
@@ -161,7 +161,7 @@ const faqItems = [
   dir="ltr"
   hreflang={hreflang}
   schema={articleSchema}
-  lastmod="2026-10-12"
+  lastmod="2026-12-20"
 >
   <header class="hero">
     <div class="container hero__inner">
@@ -170,7 +170,7 @@ const faqItems = [
         <h1 class="hero__h1">
           Alimony in UAE:<br />What Are You Entitled to?
         </h1>
-        <p class="byline" style="font-size:0.85rem;opacity:0.8;margin-bottom:20px;">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated October 2026</p>
+        <p class="byline" style="font-size:0.85rem;opacity:0.8;margin-bottom:20px;">By Aleksi Suon, UAE Expat &amp; Legal Consultant · Updated December 2026</p>
         <p class="hero__sub">
           UAE alimony law works differently for Muslim and non-Muslim couples, and it was reshaped by the 2022 civil law
           and the 2024 Muslim personal status law. This guide explains every type of financial entitlement after divorce
@@ -179,10 +179,9 @@ const faqItems = [
         <ul class="hero__trust">
           <li>✓ Muslim &amp; non-Muslim rules</li>
           <li>✓ 2022 and 2024 laws explained</li>
-          <li>✓ Free first consultation</li>
-          <li>✓ 100% confidential</li>
+          <li>✓ No obligation to proceed</li>
         </ul>
-        <p class="hero__author">Guide by <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant. Last updated 12 October 2026.</p>
+        <p class="hero__author">Guide by <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant. Last updated 20 December 2026.</p>
       </div>
       <div class="hero__form">
         <LeadForm lang="en" variant="hero" />
@@ -191,6 +190,62 @@ const faqItems = [
   </header>
 
   <main class="container main-content">
+
+    <!-- Stage chooser -->
+    <section class="section" aria-labelledby="stage-heading">
+      <h2 id="stage-heading">Which support question are you trying to answer?</h2>
+      <p>
+        Start with the stage of your case. Are you trying to cover expenses while proceedings continue, understand a
+        payment after divorce, or collect money already ordered? Keep a child's expenses separate from support for a
+        former spouse: they are different claims with different rules.
+      </p>
+      <div class="stage-wrap" tabindex="0" role="region" aria-label="Support questions by stage">
+        <table class="stage-table">
+          <thead>
+            <tr><th>Your situation</th><th>Where to read</th><th>Record to check first</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>My case is still open</td>
+              <td><a href="/en/temporary-alimony-uae/">Temporary alimony in the UAE</a></td>
+              <td>Any order already made, and your monthly expenses</td>
+            </tr>
+            <tr>
+              <td>The divorce judgment has been issued</td>
+              <td><a href="#types-heading">Types of payment after divorce</a>, on this page</td>
+              <td>The judgment, any settlement and the payment terms in them</td>
+            </tr>
+            <tr>
+              <td>A payment has been missed</td>
+              <td><a href="/en/unpaid-alimony-enforcement-uae/">Enforcing unpaid alimony</a></td>
+              <td>The order and a dated history of what was paid</td>
+            </tr>
+            <tr>
+              <td>My case is in Abu Dhabi</td>
+              <td><a href="/en/alimony-abu-dhabi/">Alimony in Abu Dhabi</a></td>
+              <td>The name of the court and the stage of the case</td>
+            </tr>
+            <tr>
+              <td>The question is about the children's costs</td>
+              <td><a href="/en/child-support-uae/">Child support in the UAE</a></td>
+              <td>Invoices and receipts for school, medical care and rent</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 id="abu-dhabi-civil">Where do I check financial support after an Abu Dhabi civil divorce?</h3>
+      <p>
+        If your divorce went through the Abu Dhabi Civil Family Court, the financial claims are decided by that court
+        after the divorce, where the spouses cannot settle them. The 2022 Regulation under Abu Dhabi Law No. 14 of 2021 gives the court discretion to
+        approve, assess and amend the financial rights arising from the divorce, relying on an accounting expert's report
+        (Article 15), and lets a divorced woman apply for temporary alimony until those rights are decided (Article 21).
+        The forms belong to the court: the
+        <a href="https://www.adjd.gov.ae/en/Pages/CivilFamilyCourt.aspx" rel="noopener" target="_blank">ADJD Civil Family Court page</a>
+        answers frequently asked questions and lists the court's forms, including the "Post-Divorce Application for a
+        Financial Order". That is a court service. The form on this page is a private enquiry to DivorceU and files nothing with any
+        court. The detail for Abu Dhabi is in our <a href="/en/alimony-abu-dhabi/">Abu Dhabi alimony guide</a>.
+      </p>
+    </section>
 
     <!-- What is alimony in UAE -->
     <section class="section" aria-labelledby="what-heading">
@@ -202,8 +257,9 @@ const faqItems = [
         a woman may hold more than one at the same time.
       </p>
       <p>
-        The rules depend on whether the couple is Muslim or non-Muslim, because the UAE now runs a dual system. Muslim
-        couples are governed by <strong>Federal Decree-Law No. 41 of 2024</strong>, the Muslim personal status law that
+        The rules depend on which law governs your case, and religion is only part of that answer: nationality, the
+        emirate and the choices the spouses make also count. Muslim
+        couples are generally governed by <strong>Federal Decree-Law No. 41 of 2024</strong>, the personal status law that
         came into force on 15 April 2025 and replaced the older 2005 law in full. Non-Muslim residents are generally
         governed by <strong>Federal Decree-Law No. 41 of 2022</strong> on civil personal status, in force since 1 February
         2023 across all seven emirates, unless a party elects to apply the law of their home country. If you want the wider
@@ -227,7 +283,7 @@ const faqItems = [
             <ul>
               <li>Court-ordered spousal support (Article 9)</li>
               <li>No iddah, so support is not limited to an iddah period</li>
-              <li>Reviewable annually, forfeited on remarriage</li>
+              <li>Reviewable annually; lapses on remarriage or when her custody of the children ends</li>
               <li>Child support (ongoing)</li>
               <li>No automatic 50/50 property split</li>
             </ul>
@@ -312,7 +368,7 @@ const faqItems = [
         <div class="compare-row">
           <span>Ends on remarriage</span>
           <span>Iddah maintenance is short by design</span>
-          <span>Spousal support is forfeited on remarriage</span>
+          <span>Alimony lapses if she remarries or her custody of the children ends (Article 9)</span>
         </div>
         <div class="compare-row">
           <span>Property</span>
@@ -371,7 +427,7 @@ const faqItems = [
       </p>
 
       <div class="cta-inline">
-        <p>Want a rough figure before you speak to a lawyer?</p>
+        <p>The calculator shows an illustration only. It is not a court figure or an official formula.</p>
         <a href="/en/alimony-calculator-uae/" class="btn btn--primary">Try the Alimony Calculator</a>
       </div>
     </section>
@@ -403,16 +459,16 @@ const faqItems = [
 
     <!-- Indicative amounts -->
     <section class="section" aria-labelledby="amounts-heading">
-      <h2 id="amounts-heading">Indicative Alimony Amounts in the UAE</h2>
+      <h2 id="amounts-heading">Alimony Amounts: What the Law Fixes and What It Leaves to the Court</h2>
       <p>
-        The figures below are indicative ranges drawn from UAE law-firm guides, not an official schedule. Actual awards
-        vary widely by income, emirate, and the facts of each case. Use them to frame a conversation with a lawyer, not as
-        a promise of what a court will order.
+        No UAE law sets a monthly alimony figure, and this guide does not quote typical awards because we have no
+        official source for them. What the legislation does fix is a small number of limits and guides, set out below.
+        Everything else depends on the evidence of income and costs in your own case.
       </p>
       <div class="amounts-table">
         <div class="amounts-row amounts-row--head">
           <span>Entitlement</span>
-          <span>Indicative range</span>
+          <span>What the law says</span>
           <span>Notes</span>
         </div>
         {indicativeAmounts.map((row) => (
@@ -676,7 +732,7 @@ const faqItems = [
       <h2 id="cta-heading">Speak to a UAE Family Lawyer About Your Entitlements</h2>
       <p>
         Alimony entitlements in the UAE are time-sensitive, so file your claim during proceedings, not after.
-        Get a free confidential consultation with a qualified UAE family lawyer today.
+        Your enquiry comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.
       </p>
       <LeadForm lang="en" variant="inline" />
     </section>
@@ -697,6 +753,13 @@ const faqItems = [
 
 <style>
   .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  h2[id], h3[id] { scroll-margin-top: 90px; }
+  .stage-wrap { overflow-x: auto; margin: 20px 0 28px; border: 1.5px solid #e5e7eb; border-radius: 12px; }
+  .stage-table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: 0.95rem; }
+  .stage-table th, .stage-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid #e5e7eb; vertical-align: top; line-height: 1.5; }
+  .stage-table th { background: #f8faff; font-weight: 700; }
+  .stage-table tr:last-child td { border-bottom: 0; }
+  .stage-table a { display: inline-block; padding: 4px 0; }
 
   .hero {
     background: linear-gradient(135deg, #1e3a5f 0%, #2563eb 100%);

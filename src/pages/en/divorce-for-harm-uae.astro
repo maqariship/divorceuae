@@ -51,7 +51,7 @@ const faqSchema = {
       name: 'How long does judicial divorce for harm take in UAE?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'A well-documented case typically takes 3–9 months. Cases with strong evidence (police reports, medical records) are often resolved faster. Contested cases where the husband challenges every claim can run 12–18 months. Mediation is mandatory and takes 4–8 weeks before the court hears the substantive case.',
+        text: 'A well-documented case typically takes 3–9 months. Cases with strong evidence (police reports, medical records) are often resolved faster. Contested cases where the husband challenges every claim can run 12–18 months. Where the judge refers the case to Family Guidance first (Article 8 of Federal Decree-Law No. 41 of 2024), that stage comes before the court hears the substantive case, and there is no fixed statutory period for it.',
       },
     },
     {
@@ -86,7 +86,7 @@ const steps = [
   { num: '01', title: 'Document the harm first', detail: 'Before filing, gather all evidence: police reports, hospital records, threatening messages, witness names. Your lawyer will tell you what additional documentation is needed for your specific ground.' },
   { num: '02', title: 'Consult a lawyer', detail: 'Judicial divorce for harm is litigated, the husband has the right to contest. Legal representation is strongly recommended. A lawyer assesses the strength of your evidence and the realistic timeline.' },
   { num: '03', title: 'File at Personal Status Court', detail: 'Your lawyer files the petition at the Personal Status Court in the emirate where you reside. Dubai residents file at the Dubai Courts Family Department. Attach certified copies of your marriage certificate, passport, and evidence.' },
-  { num: '04', title: 'Mandatory mediation', detail: 'UAE law requires the Family Guidance Section to attempt reconciliation before the court hears the case. Sessions typically run 4–8 weeks. If reconciliation fails, a certificate is issued and the case proceeds.' },
+  { num: '04', title: 'Family Guidance, if the judge refers the case', detail: 'Before the case goes to court, the supervising judge may refer the spouses to the Family Guidance Section to attempt a settlement (Article 8 of Federal Decree-Law No. 41 of 2024). Urgent and temporary orders on alimony and custody are not referred. There is no fixed statutory period for this stage. If reconciliation fails, a certificate is issued and the case proceeds.' },
   { num: '05', title: 'Court hearings', detail: 'The judge hears both sides. The husband may deny the harm allegations. Your lawyer presents the evidence, calls witnesses, and counters the husband\'s defence. In abuse cases, a welfare officer may be appointed if children are involved.' },
   { num: '06', title: 'Judgment and divorce decree', detail: 'If the court accepts the harm grounds, it issues a divorce decree (tatliq). The husband keeps no right to revoke it. You receive an official divorce certificate. Update your UAE residency status within 30 days if your visa was dependent on the marriage.' },
 ];
@@ -219,6 +219,7 @@ const faqItems = [
             </div>
           ))}
         </div>
+        <p>Our guide to the <a href="/en/grounds-for-divorce-uae/">grounds for divorce in the UAE</a> compares these with talaq, khula and the civil-law route. <a href="/en/adultery-divorce-uae/">Adultery and divorce</a> explains how an affair can be put to the court as harm.</p>
       </section>
 
       <!-- Evidence -->

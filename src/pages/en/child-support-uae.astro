@@ -6,7 +6,7 @@ import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
 const title = 'Child Support UAE, How Much, Who Pays & How to Claim';
 const description =
-  'Child support in the UAE: the father pays whatever the custody arrangement. What it covers, how courts estimate it, until what age, temporary orders and enforcement.';
+  'Child support in the UAE: who pays and what can change that, what it covers, how courts estimate it, until what age, temporary orders and enforcement.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/child-support-uae/',
@@ -57,7 +57,7 @@ const calculationFactors = [
   { factor: 'Cost of living at the time and place', weight: 'High', detail: 'Article 96 refers to the economic situation of the time and place. Living costs in the emirate where the child lives are part of the assessment, and a later change in them can support a request to vary the amount (Article 97).' },
   { factor: 'What the child had before', weight: 'Medium', detail: 'For Muslim families the test is custom (Article 95). In Abu Dhabi civil cases, Regulation Article 23 ties the duty to the education, residence fees, treatment and other daily or periodic expenses the father was providing before the divorce.' },
   { factor: 'Number of children', weight: 'Medium', detail: 'Each child is entitled to maintenance, and the total still has to fit the father’s means (Article 96). There is no per-child percentage in the law.' },
-  { factor: 'The mother’s finances', weight: 'Low', detail: 'The duty sits with the father. A solvent mother pays only if the father is missing or unable, and can claim it back from him later (Article 106). In Abu Dhabi civil cases her solvency can reduce or remove the housing allowance (Regulation Article 19).' },
+  { factor: 'The mother’s finances', weight: 'Low', detail: 'The duty sits with the father. A solvent mother pays only if the father is missing with no property or unable to provide, and can claim it back if he later becomes solvent and the spending was permitted by him or the court (Article 106). In Abu Dhabi civil cases her solvency can reduce or remove the housing allowance (Regulation Article 19).' },
 ];
 
 const durations = [
@@ -76,7 +76,7 @@ const faqItems = [
   {
     question: 'Does the father pay child support if the mother has custody?',
     answer:
-      'Yes. Under Article 106 of Federal Decree-Law No. 41 of 2024 the father maintains a child who has no money of their own, whoever the child lives with. If the mother has custody, the father pays maintenance for the children’s needs. Only if the father is missing or unable to pay does the duty fall on a solvent mother, and she can then claim it back from him later.',
+      'Yes. Under Article 106 of Federal Decree-Law No. 41 of 2024 the father maintains a child who has no money of their own, whoever the child lives with. If the mother has custody, the father pays maintenance for the children’s needs. The duty moves to a solvent mother only if the father is missing with no property or is unable to provide, and she can claim it back if he later becomes solvent and the spending was permitted by him or by the court. In federal civil-law cases the father supports the children after the divorce unless the spouses agreed otherwise in the marriage contract (Article 11 of Cabinet Resolution No. 122 of 2023).',
   },
   {
     question: 'At what age does child support stop in UAE?',
@@ -91,7 +91,7 @@ const faqItems = [
   {
     question: 'Is child support different for non-Muslim expats in UAE?',
     answer:
-      'The framework is different. The federal civil law for non-Muslims, Federal Decree-Law No. 41 of 2022, deals with the wife’s alimony after the divorce judgment (Article 9), and Cabinet Resolution No. 122 of 2023 lets a divorcee ask for temporary alimony until her financial rights are decided (Article 10). In Abu Dhabi, the 2022 Regulation under Abu Dhabi Law No. 14 of 2021 is specific: the father must keep paying the children’s education, residence fees, treatment and other daily or periodic expenses he was providing before the divorce (Article 23), and the court sets the amount from an accounting expert’s report (Article 24).',
+      'The framework is different. The federal civil law for non-Muslims, Federal Decree-Law No. 41 of 2022, deals with the wife’s alimony after the divorce judgment (Article 9), and Cabinet Resolution No. 122 of 2023 says the father financially supports his children after the divorce, including education, housing and treatment, unless the spouses agreed otherwise in the marriage contract (Article 11), with the amount estimated by the court (Article 12). In Abu Dhabi, the 2022 Regulation under Abu Dhabi Law No. 14 of 2021 is specific: the father must keep paying the children’s education, residence fees, treatment and other daily or periodic expenses he was providing before the divorce (Article 23), and the court sets the amount from an accounting expert’s report (Article 24).',
   },
   {
     question: 'Can child support be increased after it is set?',
@@ -112,7 +112,7 @@ const faqItems = [
   lang="en"
   dir="ltr"
   hreflang={hreflang}
-  lastmod="2026-10-12"
+  lastmod="2026-12-20"
 >
   <header class="hero">
     <div class="container hero__inner">
@@ -123,17 +123,17 @@ const faqItems = [
         </h1>
         <p class="hero__sub">
           Under UAE law the father maintains a child who has no money of their own, whoever the child
-          lives with (Article 106 of Federal Decree-Law No. 41 of 2024). There is no fixed percentage:
+          lives with (Article 106 of Federal Decree-Law No. 41 of 2024). A solvent mother pays only if
+          he is missing or unable to provide. There is no fixed percentage:
           the court estimates the amount from his means, the child’s needs and the cost of living, and
           it can order temporary support while the case is heard.
         </p>
         <ul class="hero__trust">
           <li>✓ Muslim &amp; non-Muslim rules</li>
           <li>✓ Enforcement options</li>
-          <li>✓ Free first consultation</li>
-          <li>✓ 100% confidential</li>
+          <li>✓ No obligation to proceed</li>
         </ul>
-        <p class="hero__author">Guide by <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant · Updated October 2026</p>
+        <p class="hero__author">Guide by <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant · Updated December 2026</p>
       </div>
       <div class="hero__form">
         <LeadForm lang="en" variant="hero" />
@@ -145,10 +145,14 @@ const faqItems = [
 
     <!-- Key principle -->
     <section class="section" aria-labelledby="principle-heading">
-      <h2 id="principle-heading">The Fundamental Rule: Father Pays, Regardless of Custody</h2>
+      <h2 id="principle-heading">Who pays child support, and what can affect the answer?</h2>
       <p>
-        The most important thing to understand about child support in UAE: <strong>the father's obligation
-        to maintain his children exists regardless of who has custody.</strong>
+        Start with the law your case runs under. Under Federal Decree-Law No. 41 of 2024,
+        <strong>the father maintains a child who has no money of their own, whoever the child lives
+        with</strong> (Article 106). Three things can change the answer: the child has money of their
+        own; the father is missing with no property, or is unable to provide, in which case a solvent
+        mother pays and can claim it back if he later becomes solvent and the spending was permitted
+        by him or the court; or a different set of rules applies to your case.
       </p>
       <p>
         Under Article 106 of the Muslim personal status law, and in Abu Dhabi civil cases under Article 23
@@ -194,7 +198,7 @@ const faqItems = [
         </div>
         <div class="duration-row">
           <div class="duration-who">Who pays</div>
-          <div class="duration-until">The father, for a child without money of their own. If the father is missing or unable, a solvent mother pays and can claim it back from him later.</div>
+          <div class="duration-until">The father, for a child without money of their own. If the father is missing with no property or unable to provide, a solvent mother pays, and she can claim it back if he later becomes solvent and the spending was permitted by him or the court.</div>
           <div class="duration-note">Article 106</div>
         </div>
         <div class="duration-row">
@@ -264,8 +268,13 @@ const faqItems = [
 
       <h3>Non-Muslim parents</h3>
       <p>
-        In the federal civil law for non-Muslims, Federal Decree-Law No. 41 of 2022, the post-divorce
-        money rules we have verified are framed around the wife's claims. Under Article 9 she applies for
+        In federal civil-law cases under Federal Decree-Law No. 41 of 2022, the father financially
+        supports his children after the divorce, including education, housing, treatment and the other
+        daily or periodic expenses he was responsible for before it, unless the spouses agreed
+        otherwise in the marriage contract (Article 11 of Cabinet Resolution No. 122 of 2023). The
+        court estimates the amount, can raise or lower it, and relies on an accounting expert's report
+        so that the children are provided for without costs beyond the father's means (Article 12).
+        The wife's own claims are separate. Under Article 9 of the law she applies for
         alimony after the divorce judgment and the judge decides on listed factors such as the years of
         marriage, her age and each spouse's finances as found by an accounting expert. Under Article 10
         of Cabinet Resolution No. 122 of 2023, a divorcee can ask for temporary alimony until her
@@ -380,6 +389,15 @@ const faqItems = [
             with no home in the UAE, Article 4 still lets UAE courts hear a maintenance claim for a wife
             or minor child who lives here.
           </p>
+          <p class="step-sub">
+            <strong>Abu Dhabi:</strong> first work out which of three things you need: a first claim
+            for the children's costs, a change to an existing order, or collection of payments already
+            ordered and missed. They are different applications. Abu Dhabi has two family courts, and
+            in its civil cases the father's duty and the court's power to estimate and change
+            the amount are in Articles 23 and 24 of its 2022 Regulation. Check with the court handling
+            your case which application and form apply; our
+            <a href="/en/alimony-abu-dhabi/">Abu Dhabi alimony guide</a> explains the two courts.
+          </p>
         </li>
         <li>
           <h3>Gather financial evidence</h3>
@@ -387,6 +405,24 @@ const faqItems = [
             The court needs evidence of the father's income (salary certificate, bank statements, business
             records) and evidence of the child's current costs (school fee invoices, medical bills, rent,
             tuition receipts). The more documentation you have, the stronger your case.
+          </p>
+          <p class="step-sub">
+            Keep one line per expense so that nothing is counted twice. A fictional example:
+          </p>
+          <div class="ledger-wrap">
+            <table class="ledger-table">
+              <thead>
+                <tr><th>Record</th><th>Total invoiced</th><th>Paid directly</th><th>Unpaid balance</th><th>Evidence</th></tr>
+              </thead>
+              <tbody>
+                <tr><td data-label="Record">One school term</td><td data-label="Total invoiced">AED 3,000</td><td data-label="Paid directly">AED 2,000</td><td data-label="Unpaid balance">AED 1,000</td><td data-label="Evidence">Invoice and receipt</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="step-sub">
+            This is bookkeeping only. The arithmetic says nothing about a likely award, what can be
+            recovered or which parent owes it. Send records like these to your lawyer or the court,
+            not through the enquiry form on this page.
           </p>
         </li>
         <li>
@@ -418,7 +454,7 @@ const faqItems = [
       </ol>
       <div class="cta-inline">
         <p>Need help filing a child support claim?</p>
-        <a href="#contact" class="btn btn--primary">Get Free Consultation</a>
+        <a href="#contact" class="btn btn--primary">Request a Consultation</a>
       </div>
     </section>
 
@@ -461,7 +497,7 @@ const faqItems = [
       <h2 id="cta-heading">Speak to a UAE Family Lawyer About Child Support</h2>
       <p>
         Child support claims are time-sensitive: past maintenance only reaches back one year, and
-        temporary maintenance can be ordered while the case is heard. Get a free confidential consultation today.
+        temporary maintenance can be ordered while the case is heard. Your enquiry comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.
       </p>
       <LeadForm lang="en" variant="inline" />
     </section>
@@ -556,6 +592,21 @@ const faqItems = [
   }
   .steps li h3 { font-size: 1rem; font-weight: 700; color: #1e3a5f; margin-bottom: 6px; }
   .steps li p { font-size: 0.9rem; color: #374151; margin: 0; line-height: 1.7; }
+  .steps li p.step-sub { margin-top: 10px; }
+  h2[id], h3[id] { scroll-margin-top: 90px; }
+  .ledger-wrap { overflow-x: auto; margin: 10px 0 4px; border: 1.5px solid #e5e7eb; border-radius: 10px; background: #fff; }
+  .ledger-table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 0.88rem; }
+  .ledger-table th, .ledger-table td { text-align: left; padding: 9px 12px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+  .ledger-table th { background: #f8faff; font-weight: 700; }
+  .ledger-table tr:last-child td { border-bottom: 0; }
+  @media (max-width: 640px) {
+    .ledger-table { min-width: 0; }
+    .ledger-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .ledger-table tr, .ledger-table td { display: block; }
+    .ledger-table td { white-space: normal; display: flex; justify-content: space-between; gap: 12px; }
+    .ledger-table td::before { content: attr(data-label); font-weight: 700; color: #1e3a5f; }
+    .ledger-table tr:last-child td:not(:last-child) { border-bottom: 1px solid #e5e7eb; }
+  }
 
   .cta-inline { display: flex; align-items: center; gap: 20px; margin-top: 32px; flex-wrap: wrap; }
   .cta-inline p { margin: 0; font-weight: 600; color: #1e3a5f; }

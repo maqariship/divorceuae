@@ -6,7 +6,7 @@ import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
 const title = 'Contested vs Uncontested Divorce UAE, What Is the Difference?';
 const description =
-  'A contested divorce in UAE is fought in court. An uncontested divorce is agreed by both parties. The difference affects cost, timeline, and stress. This guide explains both paths and which applies to you.';
+  'Contested means a disagreement remains. Uncontested means the spouses agree on the divorce and the issues to settle. See how partial agreement works in the UAE.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/contested-vs-uncontested-divorce-uae/',
@@ -19,15 +19,13 @@ const breadcrumbs = [
 ];
 
 const comparison = [
-  { factor: 'Both parties agree',      contested: 'No, one party opposes',            uncontested: 'Yes, mutual agreement' },
-  { factor: 'Court hearings required', contested: 'Multiple (3–10+ sessions)',        uncontested: 'Minimal (1–2 sessions)' },
-  { factor: 'Timeline',                contested: '6 months – 2+ years',              uncontested: '1–4 months' },
-  { factor: 'Legal cost',              contested: 'AED 15,000 – 80,000+',             uncontested: 'AED 3,000 – 15,000' },
-  { factor: 'Stress level',            contested: 'High, adversarial process',        uncontested: 'Low, cooperative process' },
-  { factor: 'Control over outcome',    contested: 'Judge decides, limited control',   uncontested: 'Parties keep full control' },
-  { factor: 'Privacy',                 contested: 'Lower, court proceedings',         uncontested: 'Higher, minimal hearings' },
-  { factor: 'Child custody',           contested: 'Court decides if no agreement',    uncontested: 'Parents agree in advance' },
-  { factor: 'Asset division',          contested: 'Court rules on disputed assets',   uncontested: 'Agreed between parties' },
+  { factor: 'Agreement',           contested: 'At least one point is still disputed',          uncontested: 'Spouses agree on the divorce and the issues to settle' },
+  { factor: 'What the court does', contested: 'Decides the disputed points on the evidence',   uncontested: 'Reviews and approves what was agreed' },
+  { factor: 'Evidence',            contested: 'Each side has to prove its claims',             uncontested: 'The signed agreement is the record' },
+  { factor: 'Child custody',       contested: 'Court decides if no agreement',                 uncontested: 'Parents agree arrangements in advance' },
+  { factor: 'Asset division',      contested: 'Court rules on disputed assets',                uncontested: 'Agreed between the spouses' },
+  { factor: 'Question to ask',     contested: 'Which point is disputed, and what proof exists?', uncontested: 'Is every point written down and signed?' },
+  { factor: 'Next decision',       contested: 'Narrow the dispute, or let the court decide',   uncontested: 'Which court or service takes the agreement' },
 ];
 
 const contestedSteps = [
@@ -37,7 +35,7 @@ const contestedSteps = [
   },
   {
     step: 'Family Guidance and reconciliation',
-    detail: 'In Muslim cases the judge usually refers the spouses to the Family Guidance and Reconciliation Centre, where a counsellor meets both parties. The stage has no fixed statutory length and usually takes a few weeks. In a contested harm claim the court can also appoint two arbitrators to attempt a reconciliation, and they have up to 60 days from their appointment to report (the old law allowed 90). In practice reconciliation rarely succeeds in contested cases, but these steps add time.'
+    detail: 'In Muslim cases the judge usually refers the spouses to the Family Guidance and Reconciliation Centre, where a counsellor meets both parties. There is no fixed statutory period for this stage (Article 8 of Federal Decree-Law No. 41 of 2024). If a claim of harm is not proven the court dismisses it. If the discord continues and a new case follows, arbitrators can be appointed, for no more than 60 days from their appointment (Article 72)'
   },
   {
     step: 'Filing of claims and evidence',
@@ -45,34 +43,34 @@ const contestedSteps = [
   },
   {
     step: 'Court hearings',
-    detail: 'The judge hears arguments from both lawyers across multiple sessions. UAE courts can take months between hearings due to case loads. Complex cases with international assets, business interests, or custody disputes can run for 12–24 months.'
+    detail: 'The judge hears both sides. How many hearings there are, and how far apart, depends on the court, the number of disputed issues and whether experts are appointed.'
   },
   {
     step: 'Judgment and enforcement',
-    detail: 'The judge issues a ruling on all contested matters. Either party may appeal within the allowed window. Once final, the judgment is legally enforceable, and the court can compel compliance through asset freezes, travel bans, and wage garnishment.'
+    detail: 'The judge rules on the disputed matters. Under Federal Decree-Law No. 41 of 2024 either party has 30 days to appeal (Article 9). Once the judgment is final it can be enforced through the court.'
   },
 ];
 
 const uncontestSteps = [
   {
-    step: 'Reach agreement on all key issues',
-    detail: 'Before filing, both parties must agree on grounds for divorce, child custody and visitation, financial support and alimony, division of shared assets, and who retains the marital home. A family lawyer can help structure this agreement in a legally enforceable format.'
+    step: 'Write down what is agreed',
+    detail: 'List the points you need to settle: the divorce itself, where the children live and how contact works, financial support, the home and other assets. Mark each one as agreed or still open.'
   },
   {
-    step: 'Draft and sign a settlement agreement',
-    detail: 'Your lawyer drafts a full settlement agreement covering all agreed terms. Both parties review and sign. For Muslim couples this is often done through the court\'s reconciliation office; for non-Muslims through a legal agreement submitted to the court.'
+    step: 'Put the agreement in writing',
+    detail: 'The agreed terms are written up and signed. Each spouse can have the draft checked by their own lawyer; one lawyer cannot advise both sides of the same dispute (Article 45(1)(f) of Federal Decree-Law No. 34 of 2022).'
   },
   {
-    step: 'File at the Personal Status Court',
-    detail: 'The divorce petition and settlement agreement are filed together. The court reviews the agreement to ensure it meets legal requirements and does not violate either party\'s rights, particularly children\'s welfare requirements.'
+    step: 'Submit it through the court or service for your case',
+    detail: 'The route depends on the emirate and on which law applies to you. In a Muslim case, a settlement reached at Family Guidance and approved by the supervising judge has the force of a writ of execution (Article 8(2) of Federal Decree-Law No. 41 of 2024).'
   },
   {
-    step: 'Single court hearing',
-    detail: 'Both parties attend one (sometimes two) hearing where the judge reviews and confirms the agreement. This is typically a brief procedural session rather than an adversarial hearing. The judge may ask clarifying questions but does not adjudicate disputes.'
+    step: 'The court reviews the agreement',
+    detail: 'The court reviews what you have agreed before approving it. How many attendances this takes is not fixed, so ask the court or your lawyer what to expect.'
   },
   {
-    step: 'Divorce decree issued',
-    detail: 'The court issues the official divorce decree. The settlement agreement becomes legally binding and enforceable from this point. Timeline from filing to decree: typically 4–8 weeks for straightforward uncontested cases.'
+    step: 'Divorce documented',
+    detail: 'Once the agreement is approved and the divorce is documented, you can request the certificate. Processing time varies by court and case, and we do not publish a standard figure.'
   },
 ];
 
@@ -85,32 +83,32 @@ const faqItems = [
   {
     question: 'How long does a contested divorce take in UAE?',
     answer:
-      'A contested divorce in UAE typically takes 6 months to 2 years from filing to final judgment. The timeline depends on the number of disputed issues, how quickly the court schedules hearings, whether either party appeals, and whether international assets or international custody is involved. Cases with multiple contested issues (custody plus assets plus alimony) routinely take 12–18 months.',
+      'There is no fixed duration, and we do not publish a typical figure. It depends on how many issues are disputed, how the court schedules hearings, whether experts are appointed and whether either side appeals. Some limits are set by law: under Federal Decree-Law No. 41 of 2024, arbitrators appointed under Article 72, in a new case after an unproven harm claim, have no more than 60 days from their appointment, and a judgment can be appealed within 30 days (Article 9 of Federal Decree-Law No. 41 of 2024). Ask a lawyer who has seen your file what is realistic.',
   },
   {
     question: 'Can a Muslim husband get an uncontested divorce through talaq?',
     answer:
-      'Yes. A Muslim husband can pronounce talaq (divorce initiated by the husband), which does not require the wife\'s agreement. However, the talaq must still be registered with the Personal Status Court to be legally valid in UAE. If the wife has no financial claims and custody is agreed, this can proceed as an uncontested matter. If there are disputed financial or custody issues, those must still be resolved by the court regardless of the talaq.',
+      'A husband can pronounce talaq without the wife’s agreement (Articles 53 and 54 of Federal Decree-Law No. 41 of 2024). He must document it before the competent court within 15 days; if he does not, without an excuse the court accepts, the wife is entitled to compensation, and she can also file a case to prove the divorce (Article 58). Whether the matter is uncontested depends on the rest: if financial rights and the children’s arrangements are agreed, there is nothing left to dispute. If they are not, the court decides them.',
   },
   {
     question: 'What is Khula divorce and is it contested or uncontested?',
     answer:
-      'Khula is a divorce initiated by the wife in exchange for returning the mahr (dowry) to the husband. Under UAE law, if the husband agrees to the khula, it proceeds as an uncontested matter. If the husband refuses, the wife must apply to the court, which can grant a judicial khula, but this requires court proceedings and is therefore a form of contested divorce. See our guide on UAE divorce law for the full khula procedure.',
+      'Khula is a separation at the wife’s request in which the husband accepts a consideration offered by the wife or by someone else (Article 65 of Federal Decree-Law No. 41 of 2024). If the consideration is the dowry, giving back what she received is enough, and it can never be a waiver of the children’s rights, maintenance or custody (Article 66). Where the husband accepts, khula is an agreed route, and the spouses must document it before the competent court within 15 days (Article 68). If the husband stubbornly refuses the consideration, the court orders khula for a consideration it sets (Article 66), which means a court case.',
   },
   {
     question: 'How much cheaper is uncontested divorce vs contested in UAE?',
     answer:
-      'Significantly cheaper. An uncontested divorce in UAE typically costs AED 3,000 to 15,000 in total legal fees (lawyer plus court fees). A contested divorce typically costs AED 15,000 to 80,000+ depending on complexity and duration. Cases with international assets, contested custody, or business interests can cost AED 100,000+. The reconciliation attempts, multiple hearings, and potential appeals all add legal fees in contested cases.',
+      'There is no official figure. Court fees are set by law and do not depend on which lawyer you use. Lawyer fees have no tariff: the fee is agreed in writing before work starts (Article 46(2) of Federal Decree-Law No. 34 of 2022) and reflects the work, the time and the importance of the case (Article 47). Fewer disputed points usually means less work to pay for, so ask each firm to quote for the specific points that are still open.',
   },
   {
     question: 'Does UAE require a reason (grounds) for divorce?',
     answer:
-      'For Muslim couples, a husband can divorce through talaq without stating a reason. A wife must either obtain her husband\'s agreement (khula) or prove grounds to the court (harm, desertion, failure to provide maintenance, imprisonment). For non-Muslim expats under the 2022 civil law, no-fault divorce is available and neither party needs to prove wrongdoing. This makes uncontested divorce significantly easier for non-Muslim expats.',
+      'It depends on the route. Under Federal Decree-Law No. 41 of 2024, a husband can divorce by talaq without stating a reason, and khula rests on a consideration, not a reason: the court can order it if the husband stubbornly refuses (Articles 65 and 66). A court-ordered divorce needs a ground: either spouse can ask for divorce for harm (Article 71), and the law also covers failure to provide maintenance (Article 77), desertion (Article 78), absence or imprisonment (Article 79) and addiction (Article 80). Under the 2022 civil law for non-Muslims, either spouse can ask for divorce without giving a reason (Article 7). Not having to prove a reason is not the same as agreeing on money or children.',
   },
   {
     question: 'Is a non-Muslim divorce under the 2022 civil law always uncontested?',
     answer:
-      'Usually, but not automatically. Federal Decree-Law No. 41 of 2022 lets either non-Muslim spouse end the marriage without proving fault and without the other spouse\'s consent, and it removes the mandatory reconciliation period. That means most civil divorces run as uncontested matters even when only one spouse wants out. A civil case can still be contested if the parties argue over how much financial support is owed or how custody is shared, but the framework is built to keep those disputes short.',
+      'No. No-fault and uncontested are different things. Under Federal Decree-Law No. 41 of 2022 it is enough for either spouse to say they wish to end the marriage, without giving a reason or proving harm (Article 7), and the divorce takes place by court decision after the other spouse is served (Article 8). That settles whether the marriage ends. Alimony and other financial claims after divorce are decided by the court where there is no agreement (Article 9), and arrangements for children can still be disputed. A civil divorce is uncontested only if you also agree on those points.',
   },
   {
     question: 'Can a UAE court force my spouse to disclose hidden assets?',
@@ -125,7 +123,7 @@ const faqItems = [
   {
     question: 'Can we agree on some issues and let the court decide the rest?',
     answer:
-      'Yes, and it is often the smartest approach. Partial agreements let you settle the easy points, such as that the divorce goes ahead and how household items split, then leave only one or two genuinely disputed issues, such as custody, for the judge. Every issue removed shortens the hearing list and lowers cost. A file with a single remaining dispute resolves far faster than one contesting everything at once.',
+      'Yes. You can settle some points and leave the rest for the court. Write down what is agreed, for example that the divorce goes ahead and where the children live, and list what is still open, for example school fees. The court then deals with the open points. Fewer open points generally means less to argue about; it does not guarantee a faster or cheaper case.',
   },
 ];
 ---
@@ -142,18 +140,17 @@ const faqItems = [
       <div class="hero__content">
         <Breadcrumb items={breadcrumbs} lang="en" />
         <h1 class="hero__h1">
-          Contested vs Uncontested<br />Divorce in UAE
+          Contested vs Uncontested <br />Divorce in UAE
         </h1>
         <p class="hero__sub">
-          The difference between a 6-week divorce and a 2-year court battle comes down to one question:
-          can both parties agree on the key issues? This guide explains both paths, what each costs,
-          and how to choose the right approach for your situation.
+          Contested means there is still a disagreement. Uncontested generally means the spouses agree
+          on the divorce and the issues they need to settle. The terms are descriptive and court
+          procedures vary. Ask which part is disputed and which points are already agreed.
         </p>
         <ul class="hero__trust">
           <li>✓ Muslim &amp; non-Muslim rules</li>
-          <li>✓ Cost &amp; timeline comparison</li>
-          <li>✓ Free first consultation</li>
-          <li>✓ 100% confidential</li>
+          <li>✓ Partial agreement explained</li>
+          <li>✓ No obligation to proceed</li>
         </ul>
         <p class="hero__author">Guide by <strong>Aleksi Suon</strong>, UAE Expat &amp; Legal Consultant</p>
       </div>
@@ -172,31 +169,47 @@ const faqItems = [
         <div class="def-card def-card--contested">
           <h3>Contested Divorce</h3>
           <p>
-            One or both parties dispute the divorce itself, or cannot agree on the terms such as custody,
-            finances, assets, or alimony. The court must resolve these disputes. The judge decides
-            what neither party could agree on.
+            Contested means there is still a disagreement. It may be about the divorce itself, or about
+            terms such as custody, financial support or assets. The court decides the points the
+            spouses could not agree on.
           </p>
           <ul>
-            <li>6 months – 2+ years</li>
-            <li>AED 15,000 – 80,000+ in legal costs</li>
-            <li>Multiple court hearings</li>
-            <li>High emotional cost</li>
+            <li>Ask: which part is disputed?</li>
+            <li>Ask: what evidence exists for it?</li>
+            <li>Ask: can the dispute be narrowed?</li>
           </ul>
         </div>
         <div class="def-card def-card--uncontested">
           <h3>Uncontested Divorce</h3>
           <p>
-            Both parties agree to divorce and reach agreement on all key terms before going to court.
-            The court confirms the agreement rather than adjudicating disputes. Faster, cheaper,
-            and significantly less stressful.
+            Uncontested generally means the spouses agree on the divorce and on the issues they need to
+            settle. The court reviews and approves the agreement and does not have to decide a dispute.
           </p>
           <ul>
-            <li>4–12 weeks</li>
-            <li>AED 3,000 – 15,000 in legal costs</li>
-            <li>1–2 court appearances</li>
-            <li>Low conflict process</li>
+            <li>Ask: which points are already agreed?</li>
+            <li>Ask: is each one written down?</li>
+            <li>Ask: which court or service takes it?</li>
           </ul>
         </div>
+      </div>
+      <p class="def-note">
+        Both words are descriptions, not legal categories, and procedures vary by court. No-fault is also
+        a different idea: it means nobody has to prove wrongdoing, not that the spouses agree on
+        everything.
+      </p>
+      <div class="example-box">
+        <h3 id="partial-agreement">Example: agreed on most things, not all</h3>
+        <p>
+          Both spouses want to end the marriage. They agree where the children will live but disagree
+          about school fees. Write down what is settled and what still needs discussion.
+        </p>
+        <p>
+          For the paperwork once you agree, see
+          <a href="/en/mutual-consent-divorce-uae/">mutual consent divorce in the UAE</a>. To decide what
+          help to seek for the open point, see
+          <a href="/en/do-you-need-a-lawyer-for-divorce-uae/">do you need a lawyer for divorce in the UAE</a>.
+          This is an illustration, not legal advice.
+        </p>
       </div>
     </section>
 
@@ -240,9 +253,10 @@ const faqItems = [
           For Muslim couples, Family Guidance is usually the first step. Under Federal Decree-Law No. 41
           of 2024 on Personal Status the judge decides whether to refer the case (it was mandatory under
           the 2005 law), and in practice many contested cases in Dubai and Abu Dhabi still start there.
-          There is no statutory time limit for this stage; it usually takes a few weeks. In a contested
-          harm claim the court may also appoint two arbitrators, who have up to 60 days from their
-          appointment to try to reconcile the spouses and report (the old law allowed 90). Non-Muslim
+          There is no fixed statutory period for this stage (Article 8). If a claim of harm
+          is not proven, the court dismisses it. If the discord continues, a new case can follow after
+          the judgment is final or six months, whichever is longer, and arbitrators can then be
+          appointed for no more than 60 days (Article 72). Non-Muslim
           couples under the civil law do not face these steps.
         </p>
       </div>
@@ -252,8 +266,8 @@ const faqItems = [
     <section class="section" aria-labelledby="uncontested-heading">
       <h2 id="uncontested-heading">The Uncontested Divorce Process in UAE</h2>
       <p>
-        An uncontested divorce is faster because the court only needs to confirm your agreed terms
-        rather than resolve disputes. The key is reaching complete agreement before you file. If both
+        In an uncontested divorce the court reviews your agreed terms and does not have to resolve a
+        dispute. The key is reaching agreement on each point before you file. If both
         sides already agree, our guide on <a href="/en/mutual-consent-divorce-uae/">mutual consent divorce in UAE</a>
         walks through the paperwork step by step.
       </p>
@@ -267,7 +281,7 @@ const faqItems = [
       </ol>
       <div class="cta-inline">
         <p>Want help negotiating an agreement before court?</p>
-        <a href="#contact" class="btn btn--primary">Get Free Consultation</a>
+        <a href="#contact" class="btn btn--primary">Request a Consultation</a>
       </div>
     </section>
 
@@ -305,8 +319,8 @@ const faqItems = [
         case onto the contested track and lengthens it.
       </p>
       <p>
-        Any one of these is enough to move a file from the fast, cheap uncontested path onto the slow,
-        adversarial one. Most contested cases involve two or more at once.
+        Any one of these is enough to make a case contested. Write down which of them apply to you
+        and which points are already agreed.
       </p>
       <div class="trigger-grid">
         <div class="trigger-item">
@@ -336,15 +350,12 @@ const faqItems = [
     <section class="section" aria-labelledby="settle-heading">
       <h2 id="settle-heading">Turning a Contested Case Into an Uncontested Settlement</h2>
       <p>
-        A case that starts contested does not have to stay contested. A large share of UAE divorces are
-        filed as disputes and then settled before judgment, which converts them into effectively
-        uncontested outcomes. Three routes make this happen.
+        A case that starts contested does not have to stay contested. Cases filed as disputes can be
+        settled before judgment. Three routes make this possible.
       </p>
       <p>
         <strong>Direct negotiation between lawyers.</strong> Each side instructs a family lawyer, and the
-        lawyers exchange proposals on custody, maintenance, and assets. Because both know roughly how a
-        UAE judge would rule, settlement offers tend to cluster around the likely court outcome, minus the
-        years of cost and stress.
+        lawyers exchange proposals on custody, maintenance, and assets.
       </p>
       <p>
         <strong>Mediation.</strong> The court-appointed reconciliation stage is itself a form of
@@ -356,14 +367,12 @@ const faqItems = [
         <strong>Partial agreements.</strong> You do not have to settle everything at once. Couples often
         agree on the easy points first, for example that the divorce will go ahead and how the household
         goods split, then narrow the fight to one or two genuinely disputed issues such as custody. Every
-        issue you take off the table shortens the hearing list and lowers the bill. A file with a single
-        remaining dispute resolves far faster than one contesting five.
+        issue you take off the table is one less for the court to decide.
       </p>
       <p>
         The practical takeaway is to shrink the disagreement rather than try to win every point. A signed
-        settlement, submitted to the court, is reviewed and confirmed in a short hearing rather than
-        argued across many. If you can convert even part of your dispute, you move measurably toward the
-        cheaper uncontested timeline. See our note on structuring a
+        settlement, submitted to the court, is reviewed for approval and does not have to be argued
+        point by point. See our note on structuring a
         <a href="/en/divorce-settlement-uae/">divorce settlement in UAE</a> for what a binding agreement
         needs to contain.
       </p>
@@ -399,20 +408,17 @@ const faqItems = [
       <p>
         Weak or missing evidence is the most common reason a claim fails, not because the underlying
         position was wrong, but because it could not be substantiated. This is also why documented
-        settlements are attractive: they replace a contest of proof with an agreed record. It is one of
-        the biggest factors behind the wide <a href="/en/divorce-cost-uae/">difference in divorce cost</a>
-        between contested and uncontested cases.
+        settlements are attractive: they replace a contest of proof with an agreed record. What drives the
+        bill is covered in our <a href="/en/divorce-cost-uae/">divorce cost guide</a>.
       </p>
     </section>
 
     <!-- Non-Muslim civil fast track -->
     <section class="section" aria-labelledby="civil-heading">
-      <h2 id="civil-heading">The Non-Muslim Civil Fast Track (Federal Decree-Law 41 of 2022)</h2>
+      <h2 id="civil-heading">The Non-Muslim Civil Route (Federal Decree-Law No. 41 of 2022)</h2>
       <p>
-        Non-Muslim residents have a separate, faster route that most Muslim couples do not. Federal
-        Decree-Law No. 41 of 2022 on Civil Personal Status created a civil divorce framework for
-        non-Muslims in the UAE, and it is built around exactly the cooperative, low-conflict process this
-        page describes.
+        Non-Muslim residents have a separate route. Federal Decree-Law No. 41 of 2022 on Civil Personal
+        Status created a civil divorce framework for non-Muslims in the UAE.
       </p>
       <p>
         <strong>No-fault and no reason required.</strong> Either spouse can request divorce without
@@ -421,28 +427,26 @@ const faqItems = [
         establish grounds.
       </p>
       <p>
-        <strong>No mandatory reconciliation period.</strong> The civil law does not impose the
-        reconciliation stage that applies to Muslim divorces, so a straightforward civil divorce can be
-        granted quickly, sometimes in a single hearing or a small number of sessions once paperwork is in
-        order.
+        <strong>No Family Guidance stage.</strong> The civil law does not use the
+        reconciliation stage that a judge may refer Muslim divorces to: divorce cases under it are not
+        referred to Family Guidance and go straight to the court for judgment at the first hearing
+        (Article 3). The divorce takes place by court decision after the other spouse is served (Article 8).
       </p>
       <p>
-        <strong>Predictable financial and custody rules.</strong> The civil law sets out clearer, more
-        equal default rules on post-divorce financial support and on joint custody, which gives both sides
-        a known baseline to settle against. When spouses agree, the court largely confirms their
-        arrangement.
+        <strong>Financial and custody rules.</strong> Custody is a joint and equal right of both
+        parents after divorce (Article 10). Alimony and other financial claims are decided by the court
+        where the spouses have no agreement (Article 9).
       </p>
       <p>
-        The result is that a non-Muslim civil divorce is usually uncontested in practice, even when only
-        one spouse wants it, because neither consent nor fault is needed and there is little to argue
-        procedurally. Contested civil cases still happen, typically over how much support is owed or how
-        custody is shared, but the framework is designed to keep them short. You can compare the two paths
+        No-fault does not mean uncontested. The law settles whether the marriage ends; it does not
+        settle money or the children. A civil case is contested if the spouses argue over how much support
+        is owed or how custody is shared, and uncontested only if they agree on those points too. You can compare the two paths
         end to end in our <a href="/en/divorce-timeline-uae/">UAE divorce timeline guide</a>.
       </p>
       <p>
         Muslim divorces, by contrast, fall under Federal Decree-Law No. 41 of 2024 on Personal Status,
-        where the judge can refer the spouses to Family Guidance (usually a few weeks) and, in contested
-        harm claims, appoint arbitrators with up to 60 days to report before the divorce is decided. Specific article numbers under both laws should be confirmed with a lawyer
+        where the judge can refer the spouses to Family Guidance and, in a new case after an unproven
+        harm claim, arbitrators can be appointed for no more than 60 days (Article 72). Specific article numbers under both laws should be confirmed with a lawyer
         against the current published text.
       </p>
     </section>
@@ -453,7 +457,7 @@ const faqItems = [
       <div class="service-links">
         <a href="/en/mutual-consent-divorce-uae/" class="service-link">
           <strong>Mutual Consent Divorce UAE</strong>
-          <span>The fastest agreed route, step by step</span>
+          <span>The agreed route, step by step</span>
         </a>
         <a href="/en/mediated-divorce-uae/" class="service-link">
           <strong>Mediated Divorce in UAE</strong>
@@ -497,8 +501,7 @@ const faqItems = [
     <section id="contact" class="section section--cta" aria-labelledby="cta-heading">
       <h2 id="cta-heading">Not Sure Which Path Your Case Will Take?</h2>
       <p>
-        Speak to a UAE family lawyer in a free confidential consultation.
-        We will assess your situation and advise on the most cost-effective approach.
+        Your enquiry comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.
       </p>
       <LeadForm lang="en" variant="inline" />
     </section>
@@ -528,6 +531,11 @@ const faqItems = [
   .hero__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
   .hero__h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
   .hero__sub { font-size: 1.05rem; opacity: 0.9; margin-bottom: 24px; line-height: 1.7; }
+  .def-note { margin-top: 18px; }
+  .example-box { margin-top: 18px; padding: 20px 22px; border-left: 4px solid #1e3a5f; background: #f3f6fa; border-radius: 0 10px 10px 0; }
+  .example-box h3 { margin: 0 0 8px; font-size: 1.05rem; color: #1e3a5f; scroll-margin-top: 90px; }
+  .example-box p { margin-bottom: 10px; }
+  .example-box p:last-child { margin-bottom: 0; }
   .hero__trust { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 0.9rem; }
   .hero__trust li { opacity: 0.9; }
   .hero__author { font-size: 0.85rem; opacity: 0.7; margin-top: 16px; margin-bottom: 0; }

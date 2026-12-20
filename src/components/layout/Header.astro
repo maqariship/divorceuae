@@ -2,9 +2,11 @@
 export interface Props {
   lang?: 'en' | 'ar';
   hreflang?: { en?: string; ar?: string };
+  /** Where the header button goes; pages without the enquiry form pass the home page form. */
+  ctaHref?: string;
 }
 
-const { lang = 'en', hreflang } = Astro.props;
+const { lang = 'en', hreflang, ctaHref = '#contact' } = Astro.props;
 
 const altLangUrl = lang === 'en' ? hreflang?.ar : hreflang?.en;
 const altLangLabel = lang === 'en' ? 'عربي' : 'EN';
@@ -28,8 +30,7 @@ const nav = lang === 'en'
     ];
 
 const homeHref = lang === 'en' ? '/en/' : '/ar/';
-const ctaLabel = lang === 'en' ? 'Free Advice' : 'استشارة مجانية';
-const ctaHref = '#contact';
+const ctaLabel = lang === 'en' ? 'Request a Consultation' : 'اطلب استشارة';
 ---
 
 <header class="site-header" id="siteHeader">

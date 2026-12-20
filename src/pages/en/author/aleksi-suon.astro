@@ -6,7 +6,7 @@ import Breadcrumb from '../../../components/seo/Breadcrumb.astro';
 
 const title = 'Aleksi Suon, UAE Expat and Legal Consultant';
 const description =
-  'Aleksi Suon is a UAE expat and legal consultant who researches UAE divorce and family law and works with licensed UAE lawyers to review the guidance.';
+  'Aleksi Suon is a UAE expat and legal consultant who researches and writes about UAE divorce and family law against primary UAE legal sources.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/author/aleksi-suon/',
@@ -24,7 +24,7 @@ const schema = {
   name: 'Aleksi Suon',
   jobTitle: 'UAE Expat and Legal Consultant',
   description:
-    'UAE expat and legal consultant who researches UAE divorce and family law in plain English and works with independent UAE-licensed lawyers who review the content. Not a practising lawyer.',
+    'UAE expat and legal consultant who researches UAE divorce and family law in plain English. Not a practising lawyer.',
   url: 'https://divorceu.ae/en/author/aleksi-suon/',
   image: 'https://divorceu.ae/images/aleksi-suon.webp',
   worksFor: {
@@ -44,17 +44,17 @@ const faqItems = [
   {
     question: 'Is Aleksi Suon a lawyer?',
     answer:
-      'No. Aleksi is a UAE expat and legal consultant who researches and writes about UAE family law in plain English. He is not a practising lawyer and does not represent clients. Independent UAE-licensed lawyers review the guidance for accuracy, and the content is general information, not legal advice.',
+      'No. Aleksi is a UAE expat and legal consultant who researches and writes about UAE family law in plain English. He is not a practising lawyer and does not represent clients. The content is general information, not legal advice.',
   },
   {
     question: 'How is the content on this site kept accurate?',
     answer:
-      'Every guide is researched against primary UAE legal sources, including Federal Decree-Law No. 41 of 2024 for Muslim personal status and Federal Decree-Law No. 41 of 2022 for non-Muslim civil divorce. Independent UAE-licensed lawyers review the material, and pages are updated when the law changes.',
+      'Every guide is researched against primary UAE legal sources, including Federal Decree-Law No. 41 of 2024 for Muslim personal status and Federal Decree-Law No. 41 of 2022 for non-Muslim civil divorce. Pages are updated when the law changes.',
   },
   {
     question: 'Can Aleksi give me legal advice on my divorce?',
     answer:
-      'No. The articles here are general information for expats and residents, not advice on your specific case. For advice you can rely on, speak to a licensed UAE family lawyer. You can request a free consultation through the form on this page.',
+      'No. The articles here are general information for expats and residents, not advice on your specific case. For advice you can rely on, speak to a licensed UAE family lawyer. You can request a consultation through the form on this page.',
   },
 ];
 ---
@@ -77,18 +77,16 @@ const faqItems = [
         <p class="hero__sub">
           Aleksi is a long-term UAE expat who researches and writes about divorce and family law in
           plain English for other expats and residents. He is not a lawyer. His work pairs a lived
-          expat perspective with careful research against primary UAE legal sources, checked by
-          independent UAE-licensed lawyers before it goes live.
+          expat perspective with careful research against primary UAE legal sources.
         </p>
         <ul class="hero__trust">
           <li>✓ Long-term UAE resident</li>
           <li>✓ Research against primary sources</li>
-          <li>✓ Reviewed by licensed UAE lawyers</li>
           <li>✓ General information, not legal advice</li>
         </ul>
       </div>
       <div class="hero__form">
-        <LeadForm lang="en" variant="hero" heading="Free Divorce Consultation" />
+        <LeadForm lang="en" variant="hero" heading="Request a Consultation" />
       </div>
     </div>
   </header>
@@ -118,8 +116,8 @@ const faqItems = [
         <p>
           Aleksi is a researcher and writer, not an attorney. Nothing on this site is legal advice
           for your situation, and reading it does not create a lawyer-client relationship. For advice
-          you can act on, you need a licensed UAE family lawyer, and this site can connect you with
-          one.
+          you can act on, you need a licensed UAE family lawyer, and you can send an enquiry
+          through this site.
         </p>
       </div>
     </section>
@@ -181,7 +179,7 @@ const faqItems = [
       <p>
         UAE family law is not static, and getting it wrong on a legal site can genuinely hurt someone.
         So the editorial approach is deliberately careful. Every guide is built from primary UAE legal
-        sources first, then reviewed by independent UAE-licensed lawyers before publication, then
+        sources first, then
         updated whenever the underlying law moves.
       </p>
       <div class="two-col">
@@ -194,9 +192,9 @@ const faqItems = [
           </p>
         </div>
         <div class="info-box info-box--gold">
-          <h3>Reviewed and updated</h3>
+          <h3>Flagged and updated</h3>
           <p>
-            Licensed UAE lawyers review the guidance for accuracy, and where a figure comes from
+            Where a figure comes from
             law-firm estimates rather than an official source, it is flagged as indicative. When the
             law changes, the affected pages are revised.
           </p>
@@ -219,21 +217,21 @@ const faqItems = [
         lawyer who can look at your specific facts.
       </p>
       <p>
-        You can request a free, confidential consultation using the form below, and the site will
-        connect you with a qualified lawyer. In the meantime, a good place to start reading is the
+        You can request a consultation using the form below. Your enquiry comes to DivorceU and may be passed to a family law firm in our network so
+        that a lawyer can contact you. In the meantime, a good place to start reading is the
         overview of <a href="/en/divorce-in-uae/">divorce in the UAE</a>.
       </p>
       <div class="cta-inline">
         <p>Ready to talk to a lawyer?</p>
-        <a href="#contact" class="btn btn--primary">Get a Free Consultation</a>
+        <a href="#contact" class="btn btn--primary">Request a Consultation</a>
       </div>
     </section>
 
     <FAQSection items={faqItems} lang="en" />
 
     <section class="section section--cta" aria-labelledby="bottom-cta-heading" id="contact">
-      <h2 id="bottom-cta-heading">Speak to a Licensed UAE Family Lawyer</h2>
-      <p>Request a free consultation and a qualified UAE family lawyer will get back to you within 24 hours. Completely confidential. English and Arabic support.</p>
+      <h2 id="bottom-cta-heading">Speak to a UAE Family Lawyer</h2>
+      <p>Send your enquiry in English or Arabic. It comes to DivorceU and may be passed to a family law firm in our network so that a lawyer can contact you.</p>
       <LeadForm lang="en" variant="inline" />
     </section>
 

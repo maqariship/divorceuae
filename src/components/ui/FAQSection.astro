@@ -10,7 +10,8 @@ export interface Props {
   heading?: string;
 }
 
-const { items, lang = 'en', heading } = Astro.props;
+const pageLang = decodeURI(Astro.url.pathname).startsWith('/ar/') ? 'ar' : 'en';
+const { items, lang = pageLang, heading } = Astro.props;
 
 const defaultHeading = lang === 'ar' ? 'الأسئلة الشائعة' : 'Frequently Asked Questions';
 

@@ -4,9 +4,10 @@ import LeadForm from '../../components/ui/LeadForm.astro';
 import FAQSection from '../../components/ui/FAQSection.astro';
 import Breadcrumb from '../../components/seo/Breadcrumb.astro';
 
-const title = 'Sharjah Family Court and Divorce Lawyers: 2026 Guide';
+const title = 'Sharjah Family Court and Divorce Lawyers: Visitor Guide';
+const h1 = 'Sharjah Family Court and Divorce Lawyers: Court Services and Choosing a Lawyer';
 const description =
-  'Divorce lawyer in Sharjah and the Sharjah family court: location, hours, how cases run under Sharjah’s own judiciary, documents, fees and Dubai differences.';
+  'Check where to find Sharjah court services, how to confirm visiting hours and what to ask a divorce lawyer about fees and representation.';
 
 const hreflang = {
   en: 'https://divorceu.ae/en/divorce-lawyer-sharjah/',
@@ -39,7 +40,7 @@ const lawyerChecklist = [
 const faqItems = [
   {
     question: 'Which court handles divorce in Sharjah?',
-    answer: 'Family cases are heard by the Sharjah Courts, which now belong to Sharjah’s own judiciary rather than the federal court system. An Emiri Decree of 23 October 2024 created the Sharjah Judicial Department, and Law No. 7 of 2025 on the Regulation of Judicial Authority took effect in June 2025. The Sharjah Judiciary Platform lists the address as the Al Layyah (Al Khan) area, near Khalid Port. First-instance rulings can be appealed to the Court of Appeal, and points of law go to the Sharjah Court of Cassation, which held its first session on 7 July 2025.',
+    answer: 'Family cases are heard by the Sharjah Courts, which now belong to Sharjah’s own judiciary rather than the federal court system. An Emiri Decree of 23 October 2024 created the Sharjah Judicial Department, and Law No. 7 of 2025 on the Regulation of Judicial Authority took effect in June 2025. The Sharjah Judiciary Platform gives its headquarters as the Al Layyah (Al Khan) area, near Khalid Port, but does not say which building hears each family case, so follow the address on your notice. First-instance rulings can be appealed to the Court of Appeal, and points of law go to the Sharjah Court of Cassation, which held its first session on 7 July 2025.',
   },
   {
     question: 'What are the Sharjah family court’s working hours?',
@@ -55,7 +56,7 @@ const faqItems = [
   },
   {
     question: 'Is there a reconciliation period I have to wait through in Sharjah?',
-    answer: 'No fixed one. In Muslim cases the supervising judge may refer the couple to Family Guidance if a settlement looks feasible (Article 8 of Federal Decree-Law No. 41 of 2024), and the law sets no minimum period for that stage. Urgent and temporary orders on alimony and custody, and cases to prove a divorce, are not referred. A settlement reached there is signed, approved by the judge and enforceable. Civil divorces of non-Muslims under Federal Decree-Law No. 41 of 2022 are not referred at all (Article 3). A separate 60-day limit applies to arbitrators in contested harm cases, counted from their appointment (Article 72).',
+    answer: 'No fixed waiting period. In Muslim cases the supervising judge may refer the couple to Family Guidance if a settlement looks feasible (Article 8 of Federal Decree-Law No. 41 of 2024). The federal law sets no period for that stage; Sharjah’s Family Guidance Regulation (Judicial Council Chairman’s Decision No. 27 of 2026) gives the counsellor up to 30 days from referral, which the supervising judge may extend once (Article 26). Urgent and temporary orders on alimony and custody, and cases to prove a divorce, are not referred. A settlement reached there is signed, approved by the judge and enforceable. Civil divorces of non-Muslims under Federal Decree-Law No. 41 of 2022 are not referred at all (Article 3). A separate 60-day limit applies to arbitrators in contested harm cases, counted from their appointment (Article 72).',
   },
   {
     question: 'Do I need a lawyer for divorce in Sharjah?',
@@ -63,7 +64,7 @@ const faqItems = [
   },
   {
     question: 'How long does divorce take in Sharjah?',
-    answer: 'There is no official published timeline. As an indicative guide only, an uncontested divorce with a signed settlement can finish within a few months, while contested cases over money or custody often take a year or more, longer if experts are appointed or the judgment is appealed. The appeal window is 30 days (Article 9 of Federal Decree-Law No. 41 of 2024).',
+    answer: 'There is no official published timeline, and the length depends on whether you agree, what is disputed, how quickly the other spouse is served and whether experts are appointed or the judgment is appealed. Some steps have limits: a Family Guidance counsellor in Sharjah has up to 30 days from referral, extendable once (Article 26 of Decision No. 27 of 2026), court-appointed arbitrators in contested harm cases have up to 60 days (Article 72 of Federal Decree-Law No. 41 of 2024), and the appeal window is 30 days (Article 9).',
   },
   {
     question: 'What is the Sharjah Family Guidance section?',
@@ -86,7 +87,7 @@ const faqItems = [
   canonical="https://divorceu.ae/en/divorce-lawyer-sharjah/"
   {hreflang}
   lang="en"
-  lastmod="2026-10-12"
+  lastmod="2026-12-20"
 >
   <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
     <Breadcrumb items={breadcrumbs} />
@@ -94,12 +95,16 @@ const faqItems = [
 
   <section class="hero-section">
     <div class="hero-inner">
-      <p class="hero-tag">Divorce Guide · Sharjah 2026</p>
-      <h1>{title}</h1>
+      <p class="hero-tag">Divorce Guide · Sharjah</p>
+      <h1>{h1}</h1>
       <p class="hero-desc">
-        Divorcing in Sharjah follows the UAE’s federal personal status laws, the same ones used in Dubai and Abu Dhabi, but the courts now belong to Sharjah’s own judiciary and there is no English-language civil family court. This guide covers where the Sharjah family court is, its hours, how cases are handled, the step-by-step process, documents and costs, and how Sharjah differs from Dubai and Abu Dhabi.
+        If you need to visit a court in Sharjah, confirm the service and building before you travel. If you’re looking for legal representation, use the questions below to compare what each lawyer will do and how they charge.
       </p>
-      <p class="hero-author">By <strong>Aleksi Suon</strong> · UAE Expat &amp; Legal Consultant · Updated October 2026</p>
+      <nav class="jump-links" aria-label="On this page">
+        <a href="#court-services">Find court services</a>
+        <a href="#choose-lawyer">Choose a divorce lawyer</a>
+      </nav>
+      <p class="hero-author">By <strong>Aleksi Suon</strong> · UAE Expat &amp; Legal Consultant · Updated December 2026</p>
     </div>
   </section>
 
@@ -110,17 +115,37 @@ const faqItems = [
         <h2>Quick summary of divorcing in Sharjah</h2>
         <p>
           Divorce in Sharjah is governed by <strong>UAE federal personal status law</strong>: the Muslim track under <strong>Federal Decree-Law No. 41 of 2024</strong> and the non-Muslim civil track under <strong>Federal Decree-Law No. 41 of 2022</strong>.
-          Cases are heard by the <strong>Sharjah Courts</strong>, part of Sharjah’s own judiciary since 2025, in the Al Layyah (Al Khan) area near Khalid Port; listed hours are Monday to Thursday, 7:30 am to 3:30 pm.
+          Cases are heard by the <strong>Sharjah Courts</strong>, part of Sharjah’s own judiciary since 2025. Its platform lists a headquarters in the Al Layyah (Al Khan) area near Khalid Port and working hours of Monday to Thursday, 7:30 am to 3:30 pm.
           In Muslim cases the judge may refer you to Family Guidance first; it is no longer mandatory, and civil divorces of non-Muslims are not referred.
-          Lawyer fees vary widely with complexity (indicative ranges below).
           Appeals must be filed within <strong>30 days</strong> of the judgment.
         </p>
       </div>
 
       <section class="content-section">
-        <h2>Sharjah family court: where it is, hours and how cases are handled</h2>
+        <h2 id="court-services">Where can I find Sharjah Family Court?</h2>
         <p>
-          Sharjah family cases are heard by the Sharjah Courts, which since 2025 belong to the emirate's own judiciary rather than the federal court system. The Sharjah Judiciary Platform, the official site of Sharjah's Judicial Council, Judicial Department and Public Prosecution, gives the address as the <strong>Al Layyah (Al Khan) area, near Khalid Port, Sharjah</strong>, and the working hours as <strong>Monday to Thursday, 7:30 am to 3:30 pm</strong>. Individual counters and courts outside Sharjah city can keep different hours, so check the platform or call before you go.
+          Sharjah family cases are heard by the Sharjah Courts, which since 2025 belong to the emirate's own judiciary rather than the federal court system. The Sharjah Judiciary Platform, the official site of Sharjah's Judicial Council, Judicial Department and Public Prosecution, publishes one address, its headquarters: <strong>Al Layyah (Al Khan) area, near Khalid Port, Sharjah</strong>. It lists working hours of <strong>Monday to Thursday, 7:30 am to 3:30 pm</strong>, and does not publish separate hours for each service.
+        </p>
+        <ul class="gov-list">
+          <li><span class="gov-list__label">Sharjah Judiciary call line (government)</span><a href="tel:600506666">600 506 666</a></li>
+          <li><span class="gov-list__label">Email for inquiries</span><a href="mailto:support@sjd.ae">support@sjd.ae</a></li>
+          <li><span class="gov-list__label">Address, map and contact options</span><a href="https://sjd.ae/en/contactUs" target="_blank" rel="noopener noreferrer">Sharjah Judiciary contact page</a></li>
+          <li><span class="gov-list__label">Family court services online</span><a href="https://sjd.ae/en/services" target="_blank" rel="noopener noreferrer">Sharjah Judiciary services</a></li>
+        </ul>
+        <p class="private-note">
+          <strong>These are government contacts, not ours.</strong> Divorce UAE is a private referral service. The enquiry form and WhatsApp button on this page reach Divorce UAE, not the court, and we cannot see or update a court file.
+        </p>
+        <h3>Is the Al Khan office the right place for my appointment?</h3>
+        <p>
+          Not necessarily. Three things are easy to mix up:
+        </p>
+        <ul class="doc-list">
+          <li><strong>The headquarters.</strong> The Al Layyah (Al Khan) address is the one the platform publishes for the judiciary as a whole. It does not say which court, counter or Family Guidance office sits there.</li>
+          <li><strong>Services you can do without a visit.</strong> The platform groups its family services, such as registering a personal status case, registering a marital separation and asking for proof of divorce, in a digital Family Court package. You sign in with UAE PASS.</li>
+          <li><strong>Your hearing or session.</strong> The place and time are on the notice the court sends you. Sharjah also has courts outside Sharjah city, and the platform does not publish their addresses, so do not assume a hearing is at the headquarters.</li>
+        </ul>
+        <p>
+          If your notice does not name a building, call 600 506 666 or use the contact page before you travel. Online directories give different street addresses for the Sharjah courts, so rely on your notice or the judiciary itself.
         </p>
         <h3>Who runs the Sharjah courts now</h3>
         <p>
@@ -183,7 +208,7 @@ const faqItems = [
           All three now run their own local judiciaries: Abu Dhabi through the Abu Dhabi Judicial Department, Dubai through the Dubai Courts, and Sharjah through its Judicial Department since 2025. Abu Dhabi went furthest for non-Muslims: under Abu Dhabi Law No. 14 of 2021 it runs a <a href="/en/family-court-abu-dhabi/">Civil Family Court</a> with bilingual Arabic and English forms and proceedings. Dubai hears non-Muslim divorces in the Dubai Courts. The English-language DIFC Courts are sometimes described as an alternative, but they have no family jurisdiction and cannot grant a divorce. Sharjah has no separate civil family court for non-Muslims. Non-Muslim residents in Sharjah still use the federal civil law, but before the ordinary Sharjah Courts and in Arabic, which makes a competent local lawyer and translator more important.
         </p>
         <p>
-          Local practice also differs from court to court, for example in how often judges refer Muslim cases to Family Guidance and how many sessions a contested case needs. None of this changes your legal rights. Where you can file is decided by residence, work and the marital home (Article 3 of the 2024 law), not by preference, so if you are weighing Sharjah against Dubai, read our <a href="/en/family-court-dubai/">Dubai family court guide</a> and check where you can actually file.
+          Where you can file is decided by residence, work and the marital home (Article 3 of the 2024 law), not by preference, so if you are weighing Sharjah against Dubai, read our <a href="/en/family-court-dubai/">Dubai family court guide</a> and check where you can actually file.
         </p>
       </section>
 
@@ -192,7 +217,7 @@ const faqItems = [
         <ol class="steps">
           <li><strong>Filing the claim.</strong> You or your lawyer register the case with the Sharjah Courts, online through the Sharjah Judiciary Platform or in person, pay the fee shown at registration and submit the translated, attested documents. Under the Civil Procedure Code the fee must be paid within 3 business days of the payment notice or the registration is void (Article 47).</li>
           <li><strong>Family Guidance, if the judge refers you.</strong> In a Muslim case the supervising judge may refer the spouses to Family Guidance, where a counsellor tries to help them settle. A settlement is recorded, approved by the judge and enforceable; if there is none, the case goes back to court (Article 8 of the 2024 law). Civil divorces of non-Muslims are not referred.</li>
-          <li><strong>Service and first hearing.</strong> The other spouse is formally served, which can be by recorded call, SMS, email or smart applications as well as by hand (Article 9 of the Civil Procedure Code), and the first hearing is scheduled. Uncontested cases where both sides sign an agreement can be concluded quickly.</li>
+          <li><strong>Service and first hearing.</strong> The other spouse is formally served, which can be by recorded call, SMS, email or smart applications as well as by hand (Article 9 of the Civil Procedure Code), and the first hearing is scheduled.</li>
           <li><strong>Response and evidence.</strong> In a contested case the respondent files a defence, normally within 10 business days of service (Article 48 of the Civil Procedure Code). The court may hear the case over several sessions and appoint experts, for example on finances, or arbitrators in a harm case (up to 60 days from appointment, Article 72 of the 2024 law).</li>
           <li><strong>Judgment.</strong> The judge rules on the divorce and on connected claims such as alimony (nafaqa), the deferred dowry, custody and child maintenance.</li>
           <li><strong>Appeal window.</strong> Either party can appeal within 30 days (Article 9 of the 2024 law). Our step-by-step <a href="/en/how-to-file-for-divorce-in-dubai/">filing guide for Dubai courts</a> mirrors most of these stages if you want a second worked example.</li>
@@ -203,7 +228,7 @@ const faqItems = [
       <section class="content-section">
         <h2>Reconciliation in Sharjah: when Family Guidance applies</h2>
         <p>
-          Family Guidance applies only if the judge refers a Muslim case to it. Under Article 8 of Federal Decree-Law No. 41 of 2024 the supervising judge may refer the spouses for an amicable settlement if he or she thinks it feasible; under the 2005 law this was mandatory. The law sets no fixed period for the stage. Urgent and temporary orders on alimony, custody and guardianship are exempt, and so are cases where reconciliation is not foreseeable, such as cases to prove a marriage or a divorce. If you settle, the agreement is signed by both spouses and the counsellor, approved by the judge and has the force of an execution writ. In contested harm cases a separate 60-day limit applies to the arbitrators the court appoints, counted from their appointment (Article 72). Civil divorces of non-Muslims under Federal Decree-Law No. 41 of 2022 are not referred at all (Article 3). Going in with a clear, documented position, and a lawyer who can present it in Arabic, helps either way.
+          Family Guidance applies only if the judge refers a Muslim case to it. Under Article 8 of Federal Decree-Law No. 41 of 2024 the supervising judge may refer the spouses for an amicable settlement if he or she thinks it feasible; under the 2005 law this was mandatory. The federal law sets no fixed period for the stage. In Sharjah, the Family Guidance Regulation (Judicial Council Chairman’s Decision No. 27 of 2026) gives the counsellor up to 30 days from the referral, and the supervising judge may extend that once (Article 26). Urgent and temporary orders on alimony, custody and guardianship are exempt, and so are cases where reconciliation is not foreseeable, such as cases to prove a marriage or a divorce. If you settle, the agreement is signed by both spouses and the counsellor, approved by the judge and has the force of an execution writ. In contested harm cases a separate 60-day limit applies to the arbitrators the court appoints, counted from their appointment (Article 72). Civil divorces of non-Muslims under Federal Decree-Law No. 41 of 2022 are not referred at all (Article 3). Going in with a clear, documented position, and a lawyer who can present it in Arabic, helps either way.
         </p>
       </section>
 
@@ -224,7 +249,19 @@ const faqItems = [
       </section>
 
       <section class="content-section">
-        <h2>What to Look for in a Sharjah Divorce Lawyer</h2>
+        <h2 id="choose-lawyer">How do I choose a divorce lawyer in Sharjah?</h2>
+        <p>
+          Ask every lawyer you speak to the same three questions, and compare the answers:
+        </p>
+        <ol class="steps">
+          <li><strong>Who will handle my case?</strong> Ask for the name of the lawyer who will appear in the Sharjah Courts, and check that he or she is licensed to appear there. Only lawyers licensed in the UAE can represent you in court (Article 6 of Federal Decree-Law No. 34 of 2022).</li>
+          <li><strong>What is included, in writing?</strong> Ask for a written fee agreement that says which stages it covers, for example Family Guidance, the first-instance case, an appeal and enforcement, and what is charged separately, such as translation and court fees.</li>
+          <li><strong>How is extra work approved?</strong> Ask how you will be told before any work outside the agreement starts, and whether you must approve the cost first.</li>
+        </ol>
+        <p>
+          Our guides to <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees in the UAE</a> and <a href="/en/how-to-choose-a-divorce-lawyer-uae/">how to choose a divorce lawyer</a> go through fee structures and the checks to make.
+        </p>
+        <h3>What to look for in a Sharjah divorce lawyer</h3>
         <ul class="checklist">
           {lawyerChecklist.map(item => (
             <li>{item}</li>
@@ -235,40 +272,18 @@ const faqItems = [
       <section class="content-section">
         <h2>When to hire a Sharjah-based family lawyer</h2>
         <p>
-          You are not legally required to use a lawyer, but a few situations make one close to essential in Sharjah. Hire representation early if your case is contested, if children and custody are involved, if there are assets in more than one country, or if you and your spouse follow different personal status tracks, one Muslim and one non-Muslim. Only lawyers licensed in the UAE can represent you in court (Article 6 of Federal Decree-Law No. 34 of 2022), and a lawyer who regularly appears in the Sharjah Courts will know local practice and the new court structure, which a Dubai-only firm may not. You can also authorise your spouse, an in-law or a blood relative up to the fourth degree to appear for you (Article 8 of the same law).
+          You are not legally required to use a lawyer, but a few situations make one close to essential in Sharjah. Hire representation early if your case is contested, if children and custody are involved, if there are assets in more than one country, or if you and your spouse follow different personal status tracks, one Muslim and one non-Muslim. Only lawyers licensed in the UAE can represent you in court (Article 6 of Federal Decree-Law No. 34 of 2022), so ask whether the lawyer regularly appears in the Sharjah Courts. You can also authorise your spouse, an in-law or a blood relative up to the fourth degree to appear for you (Article 8 of the same law).
         </p>
         <p>
-          For a simple mutual-consent divorce with no children you may only need a lawyer to draft and file the agreement. For anything contested, engage one before the first reconciliation session, not after, because positions taken early shape the rest of the case. Our guide to <a href="/en/divorce-lawyer-fees-uae/">divorce lawyer fees in the UAE</a> explains how to compare quotes so you are not overcharged.
+          For a simple mutual-consent divorce with no children you may only need a lawyer to draft and file the agreement. For anything contested, speak to one before you file or attend Family Guidance, because a settlement approved there is binding.
         </p>
       </section>
 
       <section class="content-section">
         <h2>Divorce Lawyer Fees in Sharjah</h2>
         <p>
-          There is no official tariff for lawyers' fees. The ranges below are indicative market figures only; what you pay depends on the firm, the number of hearings, experts and whether there is an appeal.
+          There is no official tariff for lawyers' fees, and we do not publish price ranges because quotes depend on the firm, the number of hearings, experts and whether there is an appeal. Ask two or three firms for a written quote that answers the three questions above.
         </p>
-        <div class="fee-grid">
-          <div class="fee-card">
-            <p class="fee-type">Uncontested / Mutual Consent</p>
-            <p class="fee-amount">AED 3,000 to 8,000</p>
-            <p class="fee-detail">Both spouses agree on all terms. Lawyer prepares and files the agreement.</p>
-          </div>
-          <div class="fee-card">
-            <p class="fee-type">Contested (no children)</p>
-            <p class="fee-amount">AED 8,000 to 25,000</p>
-            <p class="fee-detail">Asset disputes, alimony disagreements. Multiple hearings likely.</p>
-          </div>
-          <div class="fee-card">
-            <p class="fee-type">Contested with custody</p>
-            <p class="fee-amount">AED 20,000 to 50,000+</p>
-            <p class="fee-detail">Custody cases are the most expensive and time-intensive.</p>
-          </div>
-          <div class="fee-card">
-            <p class="fee-type">Khula (wife-initiated)</p>
-            <p class="fee-amount">AED 5,000 to 15,000</p>
-            <p class="fee-detail">Depends on whether the husband agrees the consideration or the court has to order khula (Article 66).</p>
-          </div>
-        </div>
         <p class="cost-note">
           Beyond the lawyer's fee, budget for court and administrative costs: the court fee, which is shown when you register the case and must be paid within 3 business days of the payment notice (Article 47 of the Civil Procedure Code), legal translation and attestation of foreign documents, which depend on how many pages you have, and the fees of any court-appointed expert in a contested financial or custody matter. Ask for a written estimate that lists each of these separately. For a full breakdown across the country, see our <a href="/en/divorce-cost-uae/">UAE divorce cost guide</a>.
         </p>
@@ -323,6 +338,7 @@ const faqItems = [
     </aside>
   </div>
 </BaseLayout>
+
 
 <style>
   .hero-section { background: #0a1628; color: #fff; padding: 3rem 1rem; }
@@ -390,4 +406,14 @@ const faqItems = [
   @media (max-width: 640px) {
     .fee-grid, .related-grid { grid-template-columns: 1fr; }
   }
+  .jump-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 6px; }
+  .jump-links a { padding: 10px 18px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; text-decoration: none; background: #fff; color: #1e3a5f; border: 1.5px solid #fff; }
+  .jump-links a + a { background: transparent; color: #fff; border-color: rgba(255,255,255,0.6); }
+  .gov-list { list-style: none; margin: 18px 0; padding: 0; border: 1.5px solid #e5e7eb; border-radius: 12px; }
+  .gov-list li { align-items: center; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 14px 20px; border-bottom: 1px solid #e5e7eb; }
+  .gov-list li:last-child { border-bottom: none; }
+  .gov-list__label { color: #6b7280; font-size: 0.92rem; }
+  .gov-list a { font-weight: 700; overflow-wrap: anywhere; display: inline-block; padding: 10px 0; }
+  .private-note { background: #fff8e6; border-left: 4px solid #c9a84c; padding: 14px 18px; border-radius: 0 8px 8px 0; font-size: 0.93rem; }
+  h2[id] { scroll-margin-top: 84px; }
 </style>

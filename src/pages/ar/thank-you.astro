@@ -1,0 +1,76 @@
+﻿---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'شكراً لك، تم استلام طلبك | DivorceU.AE';
+const description = 'تم استلام طلبك. نراجعه وقد نحيله إلى مكتب محاماة ضمن شبكتنا ليتواصل معك محامٍ.';
+
+const hreflang = {
+  en: 'https://divorceu.ae/en/thank-you/',
+  ar: 'https://divorceu.ae/ar/thank-you/',
+};
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  lang="ar"
+  dir="rtl"
+  hreflang={hreflang}
+  noindex={true}
+>
+  <main class="container page">
+    <div class="thank-you">
+      <div class="icon">✓</div>
+      <h1>شكراً لك، تم استلام طلبك</h1>
+      <p>نراجع طلبك وقد نحيله إلى مكتب محاماة ضمن شبكتنا، ليتواصل معك محامٍ على رقم الهاتف الذي أدخلته.</p>
+      <p>إذا كان أمرك مستعجلاً، يمكنك أيضاً مراسلتنا مباشرة عبر واتساب:</p>
+      <a
+        href="https://wa.me/971557344876?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%B3%D9%84%D8%AA%20%D9%84%D9%84%D8%AA%D9%88%20%D8%B7%D9%84%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9%20%D8%B9%D8%A8%D8%B1%20%D9%85%D9%88%D9%82%D8%B9%20DivorceU.AE"
+        class="btn-wa"
+        target="_blank"
+        rel="noopener noreferrer"
+      >تواصل عبر واتساب</a>
+      <a href="/ar/" class="btn-home">العودة إلى الصفحة الرئيسية</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 DivorceU.AE · خدمة إحالة قانونية. ليست مكتب محاماة. المعلومات المقدمة للإرشاد فقط ولا تشكل استشارة قانونية.</p>
+      <nav aria-label="تنقل التذييل">
+        <a href="/ar/سياسة-الخصوصية/">سياسة الخصوصية</a>
+        <a href="/ar/إخلاء-المسؤولية/">إخلاء المسؤولية</a>
+        <a href="/en/">English</a>
+      </nav>
+    </div>
+  </footer>
+</BaseLayout>
+
+<style>
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .page { padding: 80px 0; min-height: 60vh; display: flex; align-items: center; justify-content: center; }
+  .thank-you { text-align: center; max-width: 560px; }
+  .icon { font-size: 4rem; background: #25d366; color: #fff; width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 24px; font-weight: 700; }
+  h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: #1e3a5f; margin-bottom: 16px; }
+  p { color: #374151; line-height: 1.7; margin-bottom: 16px; }
+  .btn-wa {
+    display: inline-block; padding: 14px 32px;
+    background: #25d366; color: #fff; font-weight: 700;
+    border-radius: 8px; text-decoration: none; margin: 12px 8px;
+    transition: background 0.2s;
+  }
+  .btn-wa:hover { background: #1ebe5d; }
+  .btn-home {
+    display: inline-block; padding: 14px 32px;
+    background: #f3f4f6; color: #374151; font-weight: 600;
+    border-radius: 8px; text-decoration: none; margin: 12px 8px;
+    transition: background 0.2s;
+  }
+  .btn-home:hover { background: #e5e7eb; }
+  .footer { background: #1e3a5f; color: rgba(255,255,255,0.7); padding: 40px 0; }
+  .footer__inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer p { font-size: 0.85rem; margin: 0; }
+  .footer nav { display: flex; gap: 20px; }
+  .footer nav a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.85rem; }
+  .footer nav a:hover { color: #fff; }
+</style>
